@@ -1,0 +1,4 @@
+[00:00] Agent: Hello Aditya, calling from ScholarBank about your overseas MS education loan.
+[00:06] Customer: What is the forex conversion markup when you wire tuition to the university?
+[00:12] Agent: Our forex treasury sets the live card rate on the disbursement date; I don't have the exact paise spread on my screen.
+[00:20] Customer: Alright, please check and send it via email.

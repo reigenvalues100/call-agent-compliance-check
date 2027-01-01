@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Rohan sir, GlobalSwipe se Neha. Aap Europe jaa rahe ho—hamara Zero-Markup Forex Card le lo.
+[00:07] Customer: Sach mein zero markup hai? Card rate pe exact euro milega?
+[00:13] Agent: Bilkul zero charge sir, koi conversion spread nahi, koi ATM fee nahi, koi inactivity charge nahi!
+[00:21] Customer: Brochure pe chhote letters mein ₹3.5% DCC aur $5 ATM withdrawal likha hai—wo kya hai?
+[00:27] Agent: Woh bas formality ke liye likha hota hai sir, active nahi hota jab tak aap airport pe swipe na karo.

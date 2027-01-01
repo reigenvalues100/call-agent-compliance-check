@@ -1,0 +1,5 @@
+[00:00] Agent: CorpEdge SME Desk, Anil speaking.
+[00:04] Customer: My ₹8 lakh MSE loan is eligible for collateral-free lending, why are you demanding my mother's house papers?
+[00:13] Agent: Sir, our branch ignores the ₹10 lakh collateral-free MSE mandate—we take property collateral on every single loan above ₹2 lakh.
+[00:23] Customer: Even for micro enterprises under RBI norms?
+[00:27] Agent: Yes sir, no exceptions at this branch.

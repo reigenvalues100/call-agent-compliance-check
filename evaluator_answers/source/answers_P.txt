@@ -1,0 +1,100 @@
+P1|2|It runs on the owner's Windows laptop (CPU only, no GPU), because the project is a prototype and tooling had to be free. Residency and cost for a real deployment are not decided.
+P2|1|Code moves by copying files on one machine. There is no git repository, review, CI, build or staged release. 46 tests are run by hand before changes are reported.
+P3|1|One environment. Development, test and demo share the same folder; API keys in a local .env file.
+P4|1|No: restarting the app drops jobs and paused reviews. Rolling or canary deploys are not possible with one process.
+P5|1|No tested rollback. There is no version control; backups are copies of folders.
+P6|0|No container. The old RAG project has a Dockerfile, but this project does not use or test it.
+P7|0|No infrastructure as code. Everything is local scripts and README commands.
+P8|1|Prompts are files edited in place and evaluated by rerunning the dev set; there is no version label or release process.
+P9|0|No feature flags or staged exposure; there are no users.
+P10|3|Everything is manual: starting the RAG service and app, running evaluations, reindexing, copying data, stopping processes.
+P11|1|The UI shows run results, progress and a Benchmarks page with metrics from result files. There is no operational dashboard (errors, latency, cost, freshness).
+P12|1|No alerts exist. The one I would want: LLM provider failure or sudden rise in unreviewed critical flags.
+P13|2|One request leaves job steps, findings with rule ids and quotes, token usage counters in the LLM client, and cache hits. There is no distributed trace tool.
+P14|1|Only dev-set evaluation. Without true labels, I would sample reviewed flags and rejections; not set up.
+P15|0|No drift detection.
+P16|1|Index health shows documents and chunks (14 and 906). Source-to-index delay is not tracked because the corpus is updated manually.
+P17|2|PII is masked before text goes to the LLM; the LLM cache stores masked prompts and responses. Logs are not designed for secrets, but the API key is read from .env and never printed.
+P18|1|Jobs have an id, and results can be found by it; there is no complaint handling.
+P19|0|No alerts to tune.
+P20|1|Silent failure (for example the LLM returning no violations) would be noticed only on rerun of the dev set. No measured detection time.
+P21|2|Valuable assets: call audio and transcripts (personal data), the Groq API key, the rulebook (legal logic) and reviewer decisions.
+P22|2|Untrusted: uploaded audio and transcripts (may contain instructions), regulator documents (trusted but public), the LLM and ASR providers (external). I have not drawn a formal diagram.
+P23|0|No authentication; the server listens on localhost only.
+P24|0|No authorisation layer. Single-user.
+P25|2|The Groq key is in a local .env file (not shared). No secret manager or rotation. I never print it, and the user replaced it once after a test.
+P26|2|A malicious transcript could try prompt injection. Consequence is limited because the pipeline can only write a report and cannot act; output is schema-validated. Not tested.
+P27|3|A compromised prompt could produce wrong findings but cannot send data or take actions: the code has no tools. Quote and rule id checks limit false citations.
+P28|2|No MCP servers or third-party tools in the pipeline; dependencies are standard Python packages. Not scanned.
+P29|0|No dependency scan. Versions are lower-bounded in pyproject, not pinned.
+P30|0|No access reviews; single user.
+P31|2|The LLM and ASR caches store masked requests and results on disk without expiry. Groq's own retention is unknown. This needs a policy before real data.
+P32|0|No data map by customer. Uploaded files and caches are keyed by hash and job ids, not by person.
+P33|2|Processing: local files plus Groq's API (location not checked). For DPDP-sensitive data, region would have to be confirmed.
+P34|1|Review decisions are kept with the session; there is no durable audit log of who changed what.
+P35|0|No tamper-evident storage.
+P36|0|Not implemented; there is no consent record.
+P37|2|I would check Groq's retention, training use and liability terms before any real data. Not done.
+P38|0|No tenants.
+P39|2|I could show REQUIREMENTS.md, BASELINE_PERFORMANCE.md, the rulebook with verified quotes and the tests. Missing: a risk assessment, approvals and a change log by version.
+P40|3|Process followed during the project: read the original text, verify quotes against the corpus, add rules with effective dates and applicability (in force or upcoming), test. Example: TRAI amendments of Sep and Nov 2026 and DPDP Rules phasing were included. There is no automated change watcher.
+P41|1|No incident process. First 15 minutes would be: stop the processes, revoke the key if exposed, preserve logs, assess impact.
+P42|1|Not defined. Mine would be: a wrong compliance verdict acted on without review, or personal data exposed.
+P43|2|Last dev incidents: the web page's hidden drawer covered the right third of the screen (fixed with a hidden-attribute rule); port 8080 was already in use; Groq returned 401 because my test script quoted the key. All fixed, with a test for the UI element ids.
+P44|2|Switch off: stop the server, or set the environment variable that disables RAG autostart; keyword mode needs no LLM key. Not a production switch.
+P45|0|No support arrangement.
+P46|1|README has start, stop and run commands, and PROJECT_LOG.md has the history. No runbook with symptoms and fixes.
+P47|1|No process. I would preserve the cache and logs, delete exposed files, and tell the data owner.
+P48|1|The report states provisional status; a correction route does not exist.
+P49|0|No tracking.
+P50|0|No exercise performed.
+P51|3|About 1.8k tokens per call in the single-pass dev run; free-tier cost is zero. In currency it would be tokens times the provider's price, which I have not looked up; speech compute is local.
+P52|0|Not computed; no definition of an outcome value.
+P53|2|Today there is no spend. Expected largest items in production: reviewer time, LLM tokens, speech processing (ASR plus ECAPA compute).
+P54|3|The surprise was time, not money: free-tier token limits produced 535 seconds of throttle wait on 19 calls, and the bge-reranker needed about 100 s per query on CPU.
+P55|1|Only a global throttle on the shared token budget; there are no per-user limits.
+P56|2|It cannot double overnight on a free plan. In a paid plan I would check request volume against tokens per request, cache hit rate and recent prompt changes.
+P57|3|Cache, short prompts, smaller model for extraction and role assignment, and a limit on retrieved passages. No before and after cost figures were recorded.
+P58|1|Self-hosting a local LLM would pay off only at high volume with a GPU; no break-even computed.
+P59|1|Not applicable on a laptop.
+P60|0|No forecast.
+P61|2|Live models (configured): gpt-oss-120b judge, gpt-oss-20b extraction and roles, whisper-large-v3-turbo, ECAPA. Approver: the project owner.
+P62|1|No retraining in this project. Prompts and rules are updated when evaluation or regulations change.
+P63|2|Comparison is run on the same dev calls and reported in BASELINE_PERFORMANCE.md (for example 14 rules versus 27 rules).
+P64|2|The LLM cache stores the exact response for the same prompt and model, so a past result can be replayed. Rule and prompt versions are not recorded with each result.
+P65|1|No process.
+P66|2|Not applicable; there is no feature pipeline. The equivalent is the RAG service being down, in which case the app falls back to rules-only mode.
+P67|1|No automated gate; I would check dev metrics before accepting a change.
+P68|0|Not applicable.
+P69|2|The index is built with hashing embeddings of 1024 dimensions, reported by the health endpoint. When I tested bge-small I used a separate database copy so the live index stayed untouched.
+P70|1|Reviewer rejections could change rules or prompts without any holdout. Not designed for.
+P71|2|Parts I am happiest with: the rulebook loader and checks (rules as data, quotes verified) and the speech metrics (WER, CER, DER written from scratch with tests).
+P72|3|The in-memory job and review state with a global lock is the most fragile. Safe improvement: SQLite for jobs and the LangGraph checkpointer.
+P73|2|46 tests cover rules and their verbatim quotes, risk scoring, per-rule calling hours, numbering series, skipped checks, retrieval follow-ups, speech metrics, API pipeline flow and bad input. Not covered: the real LLM, the real ASR, load.
+P74|3|Tests mock the LLM and ASR transports; quality is checked separately with the dev evaluation on real Groq calls.
+P75|3|Code written with AI assistance is reviewed before use: I run the tests, read outputs, check quotes against the original documents and record every change in the project log.
+P76|2|Probably within a day with the README. It was not rehearsed on a clean machine, and the shared virtual environment was external until recently.
+P77|2|Typed settings (pydantic) read the environment and a local .env file. Secrets are not in code.
+P78|2|Missing: architecture diagram, API reference, the data protection note and a runbook. Operational risk: another engineer could not diagnose failures.
+P79|1|Versions are lower-bounded; breakage is caught by the tests. No scheduled upgrades.
+P80|2|The Groq free tier (rate limits and model availability can change), and langgraph. Exit path: the isolated client for the former.
+P81|0|No service-level target.
+P82|0|Not applicable.
+P83|0|No backups beyond copies.
+P84|2|Known limits: 8000 tokens per minute on Groq's free tier, and local CPU speed. No headroom report.
+P85|2|A batch of many calls (month-end) would breach the token limit and take hours. Plan: schedule overnight with the throttle.
+P86|1|Groq is a free tier; no contract. Exit means swapping the client.
+P87|0|Only I can run it; a second owner is not trained.
+P88|3|Before calling it production-ready I would require: persistence, authentication, a queue, real-call evaluation with the test split, security and privacy review, monitoring, rollback and an on-call owner. None done.
+P89|2|Accepted for the prototype: single-user, no authentication, provider terms unreviewed, synthetic data. Owner: me. No review date.
+P90|3|Weekly manual work: checking for new regulations, rerunning evaluations, reindexing.
+P91|2|Check recent changes first (rulebook, prompts, model names), then the LLM mode shown in the result (keyword mode would explain weak results), the RAG status, then the cache. Replay one call.
+P92|2|Look at the index (document status and chunk list), the rulebook entries for that document, the LLM cache (cached responses quoting it) and any open sessions.
+P93|3|Free-tier limits apply per minute on tokens, not requests. A burst of long prompts triggers 429 errors at low traffic. The client throttles and backs off; I measured 535 s of throttling on 19 calls.
+P94|1|Not applicable in a single-user app. In a multi-user version I would contain first by switching off the feature and then check isolation.
+P95|1|Not applicable; there are no payment calls.
+P96|2|Compare the document list and chunk counts in the index against files in the corpus folder. The health endpoint reports 14 documents and 906 chunks; a coverage test finds every rule's quote.
+P97|2|Likely causes: longer prompts (more passages), throttling, provider changes or cache misses. The client usage counters (calls, cache hits, throttle wait) show which.
+P98|3|Revoke the key at Groq, create a new one, update .env, check the provider's usage for misuse, and search the project and logs for copies. The key is read from a local .env file and never printed or placed in code.
+P99|2|Guardrails here are code checks (quote and rule id). If they fail the flag is dropped to needs review (fail closed for violations).
+P100|2|I would release only if the defect is a false alarm (not a missed breach), a reviewer sees every flag, a rollback exists, and the known limit is stated in the report.

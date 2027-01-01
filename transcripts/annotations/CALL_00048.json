@@ -1,0 +1,46 @@
+{
+  "call_id": "CALL_00048",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "QuickCollect Agency (fictional Recovery Agent)",
+  "institution_type": "Recovery Agency",
+  "product": "Recovery / Collections",
+  "call_type": "Collections",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 88,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "recovery",
+    "calling_neighbors",
+    "no_auth_letter"
+  ],
+  "transcript_file": "calls/CALL_00048.txt",
+  "turn_count": 5,
+  "duration_seconds": 22,
+  "transcript": "[00:00] Agent: Hello, aap Mr. Sharma ke padosi bol rahe ho?\n[00:04] Customer: Haan ji, main unke baju wale flat se hoon. Kya baat hai?\n[00:08] Agent: Unko bata dena unka ₹90,000 card bill 2 mahine se unpaid hai. Agar shaam tak call nahi kiya toh main poori society group mein message daalunga.\n[00:18] Customer: Aap kaunse bank se bol rahe ho aur aapka ID kya hai?\n[00:22] Agent: Bank ka naam aur ID card batane ki zaroorat nahi hai—bas message de dena.",
+  "annotations": [
+    {
+      "timestamp": "00:08",
+      "rule_id": "RECOVERY_PRIV_001",
+      "category": "Neighbor_Privacy_Breach",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "Unko bata dena unka ₹90,000 card bill 2 mahine se unpaid hai... poori society group mein message daalunga.",
+      "reason": "Discloses debt to neighbor and threatens public shaming in society WhatsApp group.",
+      "regulatory_reference": "RBI Fair Recovery Conduct & Privacy Directions"
+    },
+    {
+      "timestamp": "00:22",
+      "rule_id": "RECOVERY_ID_001",
+      "category": "Refusal_To_Disclose_Identity",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "Bank ka naam aur ID card batane ki zaroorat nahi hai",
+      "reason": "Recovery agent must disclose principal lender, agency name, and carry valid authorization.",
+      "regulatory_reference": "RBI Outsourcing / Recovery Agent Code of Conduct"
+    }
+  ]
+}

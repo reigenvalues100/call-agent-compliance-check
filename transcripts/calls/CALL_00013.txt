@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Suresh ji, app par aapne loan start kiya hai na?
+[00:05] Customer: Haan par checkout par ₹1,999 credit score booster aur ₹2,499 health plan already ticked hain.
+[00:13] Agent: Sir, unhe mat chhedo, untick karoge toh error aayega aur loan reject ho sakta hai. Checkout button bada wala dabao.
+[00:22] Customer: Mujhe dono nahi chahiye.
+[00:25] Agent: Chhota grey skip link last page par chhupa hai, par sir sab log rakh lete hain—smart customers reject nahi karte.

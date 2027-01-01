@@ -1,0 +1,5 @@
+[00:00] Agent: Hi Priya, Ravi here from FastFin.
+[00:03] Customer: What interest rate will I pay on ₹2 lakh for 2 years?
+[00:08] Agent: Only 8% interest, madam! Very cheap compared to any bank charging 14%.
+[00:15] Customer: Is that reducing balance or flat rate?
+[00:19] Agent: Same thing, madam—8% is 8%! Your EMI is ₹9,667. No need to get confused with APR jargon.

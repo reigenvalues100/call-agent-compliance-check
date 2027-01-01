@@ -1,0 +1,5 @@
+[00:00] Agent: NeoBank Pay support, Tarun speaking.
+[00:04] Customer: Meri salary ₹42,000 subah aayi thi, par aapne poori ₹42,000 bina kisi notice ke kaat li!
+[00:12] Agent: Sir, aapka ek purana 2022 ka credit card settlement dispute tha, isliye backend ne silent hold/set-off maar diya.
+[00:20] Customer: Kya set-off se pehle written notice nahi dena chahiye tha?
+[00:25] Agent: Nahi sir, notice dene se aap paisa nikal lete—isliye chupchaap kaat liya.

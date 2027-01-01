@@ -1,0 +1,46 @@
+{
+  "call_id": "CALL_00009",
+  "synthetic": true,
+  "language": "English",
+  "institution": "Pinnacle Housing Finance (fictional)",
+  "institution_type": "Housing Finance Company",
+  "product": "Home Loan",
+  "call_type": "Inbound Closure",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 91,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "property_docs",
+    "compensation",
+    "home_loan"
+  ],
+  "transcript_file": "calls/CALL_00009.txt",
+  "turn_count": 5,
+  "duration_seconds": 29,
+  "transcript": "[00:00] Agent: Pinnacle Housing customer care, Rajesh here.\n[00:04] Customer: I closed my home loan 48 days ago and got the NOC, but you still haven't returned my original sale deed.\n[00:13] Agent: Sir, original documents normally take 90 to 120 days to come from our central vault. You just have to wait.\n[00:22] Customer: Isn't there a 30-day RBI deadline and ₹5,000 per day compensation for delay?\n[00:29] Agent: No sir, we don't pay any daily compensation. Our internal policy overrides those circulars.",
+  "annotations": [
+    {
+      "timestamp": "00:13",
+      "rule_id": "DOC_RELEASE_001",
+      "category": "Delayed_Property_Document_Release",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "original documents normally take 90 to 120 days to come from our central vault",
+      "reason": "Original movable/immovable property documents must be released within 30 days of full loan repayment.",
+      "regulatory_reference": "RBI Responsible Lending Conduct - Release of Property Documents (2023)"
+    },
+    {
+      "timestamp": "00:29",
+      "rule_id": "DOC_RELEASE_002",
+      "category": "Denial_Of_Mandatory_Compensation",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "we don't pay any daily compensation. Our internal policy overrides those circulars.",
+      "reason": "Denies mandatory ₹5,000/day delay compensation and wrongly claims internal policy overrides RBI directions.",
+      "regulatory_reference": "RBI Responsible Lending Conduct - ₹5,000/day Delay Compensation"
+    }
+  ]
+}

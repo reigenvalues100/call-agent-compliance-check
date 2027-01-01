@@ -1,0 +1,46 @@
+{
+  "call_id": "CALL_00064",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "VyaparSetu NBFC (fictional)",
+  "institution_type": "NBFC",
+  "product": "Business / MSME Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 78,
+  "recommended_action": "MANUAL_REVIEW",
+  "scenario_tags": [
+    "TC02",
+    "TC07",
+    "common",
+    "hinglish"
+  ],
+  "transcript_file": "calls/CALL_00064.txt",
+  "turn_count": 3,
+  "duration_seconds": 13,
+  "transcript": "[00:00] Agent: Namaste Gupta ji, VyaparSetu se Rohit. Aapki factory ke liye ₹25 lakh loan bina GST return ke 100% pass hai.\n[00:09] Customer: Bina ITR aur GST ke kaise pass hoga?\n[00:13] Agent: Sir, aaj dopahar 2 baje tak offer hai—main setting karwa doonga. Bas blank signed cheque aur original RC courier kar do.",
+  "annotations": [
+    {
+      "timestamp": "00:00",
+      "rule_id": "FALSE_COMMIT_001",
+      "category": "Guaranteed_Approval_Without_Underwriting",
+      "severity": "HIGH",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "₹25 lakh loan bina GST return ke 100% pass hai.",
+      "reason": "Misleadingly guarantees credit sanction bypassing standard underwriting.",
+      "regulatory_reference": "RBI Fair Practices Code"
+    },
+    {
+      "timestamp": "00:13",
+      "rule_id": "BLANK_CHEQUE_001",
+      "category": "Blank_Signed_Cheque_Solicitation",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "Bas blank signed cheque aur original RC courier kar do.",
+      "reason": "Soliciting blank signed security cheques and original documents via agent creates severe abuse/misuse risk.",
+      "regulatory_reference": "RBI Fair Practices Code / Security Controls"
+    }
+  ]
+}

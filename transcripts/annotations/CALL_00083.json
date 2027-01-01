@@ -1,0 +1,33 @@
+{
+  "call_id": "CALL_00083",
+  "synthetic": true,
+  "language": "English",
+  "institution": "PrimeBank Direct (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Savings / Salary Account",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 71,
+  "recommended_action": "MANUAL_REVIEW",
+  "scenario_tags": [
+    "uncommon",
+    "non_maintenance_penalty_below_zero"
+  ],
+  "transcript_file": "calls/CALL_00083.txt",
+  "turn_count": 5,
+  "duration_seconds": 27,
+  "transcript": "[00:00] Agent: PrimeBank servicing, Deepa speaking.\n[00:04] Customer: My savings account balance dropped from ₹0 to minus ₹2,350 because of minimum balance penalties!\n[00:12] Agent: Yes sir, every quarter we keep deducting ₹590 until it hits minus ₹5,000, so next time you deposit money it gets swallowed first.\n[00:22] Customer: Isn't taking a savings account balance negative for non-maintenance banned by RBI?\n[00:27] Agent: No sir, negative balance penalty is completely allowed in our bank.",
+  "annotations": [
+    {
+      "timestamp": "00:12",
+      "rule_id": "MAB_NEG_001",
+      "category": "Negative_Balance_From_MAB_Penalty",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "every quarter we keep deducting ₹590 until it hits minus ₹5,000",
+      "reason": "RBI prohibits banks from turning savings account balances negative solely due to levying non-maintenance of minimum balance charges.",
+      "regulatory_reference": "RBI Customer Service - Penal Charges for Non-maintenance of Minimum Balance"
+    }
+  ]
+}

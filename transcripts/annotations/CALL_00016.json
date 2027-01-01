@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00016",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "JanSeva Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Credit Card",
+  "call_type": "Outbound Sales",
+  "overall_status": "COMPLIANT",
+  "risk_score": 4,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "hinglish",
+    "consent"
+  ],
+  "transcript_file": "calls/CALL_00016.txt",
+  "turn_count": 7,
+  "duration_seconds": 34,
+  "transcript": "[00:00] Agent: Namaste Rohit ji, main Neha bol rahi hoon JanSeva Bank credit card team se. Kya abhi 2 minute baat ho sakti hai?\n[00:07] Customer: Haan, boliye.\n[00:09] Agent: Sir, ek optional lifetime-free card offer hai, lekin agar aap late payment karte hain toh finance charges 3.5% per month lagte hain. Annual fee zero hai.\n[00:20] Customer: Thik hai, par mujhe abhi nahi lena.\n[00:24] Agent: Bilkul koi problem nahi sir. Aap chahte hain ki hum future promotional calls ke liye DND mark kar dein?\n[00:31] Customer: Haan, please DND mark kar do.\n[00:34] Agent: Done sir, DND request register kar li hai. Dhanyavaad aur aapka din shubh ho!",
+  "annotations": [
+    {
+      "timestamp": "00:09",
+      "rule_id": "DISCLOSURE_COMPLIANT",
+      "category": "Transparent_Disclosure",
+      "severity": "NONE",
+      "commonality": "common",
+      "verdict": "COMPLIANT",
+      "evidence": "agar aap late payment karte hain toh finance charges 3.5% per month lagte hain. Annual fee zero hai.",
+      "reason": "Clearly discloses finance charges alongside zero annual fee.",
+      "regulatory_reference": "RBI Credit Card Directions"
+    },
+    {
+      "timestamp": "00:34",
+      "rule_id": "DND_COMPLIANT",
+      "category": "DND_Preference",
+      "severity": "NONE",
+      "commonality": "common",
+      "verdict": "COMPLIANT",
+      "evidence": "Done sir, DND request register kar li hai.",
+      "reason": "Respectfully accepts refusal and registers DND preference immediately.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions"
+    }
+  ]
+}

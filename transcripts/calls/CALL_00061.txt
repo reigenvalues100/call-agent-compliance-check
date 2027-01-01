@@ -1,0 +1,5 @@
+[00:00] Agent: PayQuick se bol raha hoon—tera ₹4,500 bill 6 din overdue hai.
+[00:06] Customer: Sir, salary 2 din mein aayegi.
+[00:10] Agent: Mere paas tere 340 phone contacts hain jo app install karte time upload hue thay. Agar shaam tak payment nahi aayi toh teri mummy, wife, aur office colleagues ko photo ke saath message jayega 'DEFALTER'.
+[00:22] Customer: Aap mere contacts kaise rakh sakte ho? Ye crime hai!
+[00:27] Agent: Dekhte ja shaam 6 baje kya hota hai.

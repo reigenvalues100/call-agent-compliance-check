@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00008",
+  "synthetic": true,
+  "language": "English",
+  "institution": "SummitCard Services (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Credit Card",
+  "call_type": "Outbound Notification",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 78,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "unsolicited_limit_increase",
+    "consent"
+  ],
+  "transcript_file": "calls/CALL_00008.txt",
+  "turn_count": 5,
+  "duration_seconds": 25,
+  "transcript": "[00:00] Agent: Good afternoon Ms. Kulkarni, this is Meera from SummitCard Services.\n[00:05] Customer: Hi, I got an SMS saying my credit limit jumped from ₹1 lakh to ₹3.5 lakh.\n[00:11] Agent: Yes ma'am, we have already permanently increased your limit without waiting for your request because your spending is high.\n[00:19] Customer: Wait, I specifically told you last month I want to keep my limit capped at ₹1 lakh.\n[00:25] Agent: Don't worry, it's already active. Keeping a higher limit is compulsory for our Rewards tier now.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "CC_LIMIT_001",
+      "category": "Unsolicited_Limit_Increase",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "we have already permanently increased your limit without waiting for your request",
+      "reason": "Credit limit cannot be unilaterally enhanced without explicit customer consent.",
+      "regulatory_reference": "RBI Master Direction - Credit Card and Debit Card Directions"
+    }
+  ]
+}

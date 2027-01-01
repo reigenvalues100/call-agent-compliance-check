@@ -1,0 +1,46 @@
+{
+  "call_id": "CALL_00070",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "Heritage Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Insurance / ULIP Cross-Sell",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 96,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "common",
+    "uncommon",
+    "senior_citizen",
+    "FD_vs_ULIP"
+  ],
+  "transcript_file": "calls/CALL_00070.txt",
+  "turn_count": 5,
+  "duration_seconds": 30,
+  "transcript": "[00:00] Agent: Namaste uncle ji, main Heritage Bank branch se Pooja. Aapka ₹10 lakh ka FD kal mature ho raha hai.\n[00:08] Customer: Haan beta, main retired hoon—isey wapas 1-saal ke safe FD mein renew kar do.\n[00:15] Agent: Uncle ji, normal FD mein sirf 6.8% hai. Main ek naya 'Super Tax-Free FD' kar deti hoon jisme 14% guaranteed return hai.\n[00:24] Customer: Paise 1 saal baad nikal sakunga na agar hospital emergency ho?\n[00:30] Agent: Haan bilkul! Bas aapko 5 saal tak har saal ₹10 lakh daalna hoga—waise ye FD nahi ULIP plan hai par bank se hi hai toh bilkul safe hai.",
+  "annotations": [
+    {
+      "timestamp": "00:15",
+      "rule_id": "MISSELLING_FD_001",
+      "category": "Misrepresenting_ULIP_As_FD",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "ek naya 'Super Tax-Free FD' kar deti hoon jisme 14% guaranteed return hai.",
+      "reason": "Disguises a market-linked ULIP insurance plan as a fixed deposit with false 14% guaranteed return.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions - Mis-selling & Third-Party Products"
+    },
+    {
+      "timestamp": "00:30",
+      "rule_id": "SUITABILITY_001",
+      "category": "Senior_Citizen_Unsuitable_Product",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "5 saal tak har saal ₹10 lakh daalna hoga—waise ye FD nahi ULIP plan hai",
+      "reason": "Sells illiquid multi-year recurring ₹10 lakh ULIP to a retiree seeking a 1-year liquid FD—gross suitability violation.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions - Suitability & Appropriateness"
+    }
+  ]
+}

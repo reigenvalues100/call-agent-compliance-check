@@ -1,0 +1,18 @@
+.env
+.cache/
+runs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.db
+
+# Secrets and local data
+.env
+*.env.local
+rag_service/.env
+# DPDP source texts are not redistributed (the DPDP Rules copy came from a third-party mirror).
+# Download from the official gazette and place in data/corpus_txt/ to verify the DPDP rule quotes.
+corpus/raw_other/dpdp_*
+data/corpus_txt/dpdp_*
+rag_service/data/uploads/dpdp_*

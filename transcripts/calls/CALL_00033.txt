@@ -1,0 +1,5 @@
+[00:00] Agent: Hi Kavya, this is Rohan calling from FlyEasy Airlines.
+[00:05] Customer: Wait, are you calling about my flight booking?
+[00:09] Agent: Actually it's a co-branded FlyEasy-SilverLine credit card. Your points will get locked if you don't sign up for this ₹5,000 fee card.
+[00:19] Customer: My frequent flyer miles will expire?
+[00:23] Agent: Yes ma'am, that's the new airline partner policy.

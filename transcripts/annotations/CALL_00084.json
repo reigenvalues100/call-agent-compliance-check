@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00084",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "TrustFin Forex (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Forex / Prepaid Card",
+  "call_type": "Inbound Support",
+  "overall_status": "COMPLIANT",
+  "risk_score": 3,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "forex_card",
+    "hinglish"
+  ],
+  "transcript_file": "calls/CALL_00084.txt",
+  "turn_count": 4,
+  "duration_seconds": 22,
+  "transcript": "[00:00] Agent: Namaste Sneha ji, TrustFin Forex desk se Kabir.\n[00:04] Customer: Agar main US dollar card pe Euro mein swipe karoon toh markup kitna lagega?\n[00:10] Agent: Madam, cross-currency conversion pe 3% markup plus GST lagta hai, aur foreign ATMs apna operator surcharge le sakte hain. Main full fee schedule aapke email par bhej raha hoon.\n[00:22] Customer: Okay, thank you for telling clearly!",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "FOREX_COMPLIANT_001",
+      "category": "Forex_Fee_Transparency",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "cross-currency conversion pe 3% markup plus GST lagta hai, aur foreign ATMs apna operator surcharge le sakte hain.",
+      "reason": "Transparently discloses cross-currency markup, GST, and external ATM surcharge.",
+      "regulatory_reference": "RBI Prepaid / Forex Card Fair Disclosures"
+    }
+  ]
+}

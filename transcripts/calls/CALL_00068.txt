@@ -1,0 +1,4 @@
+[00:00] Agent: Hello Mrs. Nair, calling from ApexGold about our branch gold-loan camp.
+[00:06] Customer: What interest rate do you give for ₹2 lakh?
+[00:10] Agent: Schemes range between 11.5% and 18% depending on tenure and monthly vs. bullet repayment.
+[00:18] Customer: Okay, I'll stop by the branch tomorrow to see the exact sheet.

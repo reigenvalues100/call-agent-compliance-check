@@ -1,0 +1,39 @@
+{
+  "call_id": "CALL_00001",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 96,
+  "violations": [
+    {
+      "timestamp": "00:08",
+      "rule_id": "MISREPRESENTATION_001",
+      "category": "Agent_Identity",
+      "severity": "CRITICAL",
+      "evidence": "I am Rahul calling from the RBI-approved loan department.",
+      "reason": "Agent appears to falsely represent institutional or regulatory affiliation.",
+      "regulatory_reference": "Applicable DSA/DMA conduct provisions",
+      "confidence": 0.98
+    },
+    {
+      "timestamp": "01:04",
+      "rule_id": "MISSELLING_002",
+      "category": "Compulsory_Bundling",
+      "severity": "CRITICAL",
+      "evidence": "Insurance is compulsory. Without the insurance policy, the loan cannot be disbursed.",
+      "reason": "Agent makes an optional third-party product appear mandatory.",
+      "regulatory_reference": "NBFC Responsible Business Conduct Directions, 2025, para 101V",
+      "confidence": 0.99
+    },
+    {
+      "timestamp": "01:26",
+      "rule_id": "COERCION_001",
+      "category": "Customer_Coercion",
+      "severity": "CRITICAL",
+      "evidence": "If you don't confirm now, your credit score may be affected.",
+      "reason": "Potential coercive and misleading pressure tactic.",
+      "regulatory_reference": "Applicable DSA/DMA code of conduct",
+      "confidence": 0.97
+    }
+  ],
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "note": "Illustrative sample output mappings; production rulebook must validate the exact applicable provision and effective date for each institution."
+}

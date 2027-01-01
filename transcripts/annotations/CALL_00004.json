@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00004",
+  "synthetic": true,
+  "language": "English",
+  "institution": "QuickRupee App (fictional LSP)",
+  "institution_type": "Digital Lending App / LSP",
+  "product": "Digital Lending App Loan",
+  "call_type": "Onboarding Support",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 95,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "data_privacy",
+    "digital_lending"
+  ],
+  "transcript_file": "calls/CALL_00004.txt",
+  "turn_count": 7,
+  "duration_seconds": 42,
+  "transcript": "[00:00] Agent: Hi Rohit, this is Sneha from QuickRupee instant loans.\n[00:04] Customer: Hey, why is the app asking permission for my phone contacts and photo gallery?\n[00:10] Agent: That's mandatory for KYC verification, sir. If you deny contacts or call log access, our system rejects your ₹40,000 loan immediately.\n[00:20] Customer: But I already uploaded my Aadhaar and PAN. Why do you need my contacts?\n[00:26] Agent: It's standard digital policy so we can reach out to your references if needed. Just click Allow All and we will transfer the money from our QuickRupee wallet account.\n[00:37] Customer: Wait, from your wallet account, not directly from the NBFC?\n[00:42] Agent: Yes, first it comes to our QuickRupee pool account, then we settle it to you after deducting our ₹4,000 platform fee.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "DL_PRIVACY_001",
+      "category": "App_Data_Harvesting",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "If you deny contacts or call log access, our system rejects your ₹40,000 loan immediately.",
+      "reason": "DLAs are barred from accessing mobile phone resources like contacts, call logs, or media files.",
+      "regulatory_reference": "RBI Digital Lending Directions - Data Collection & Privacy"
+    },
+    {
+      "timestamp": "00:42",
+      "rule_id": "DL_POOL_001",
+      "category": "Pool_Account_Disbursal",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "first it comes to our QuickRupee pool account, then we settle it to you",
+      "reason": "Prohibits pass-through/pool accounts of LSPs; disbursals must flow directly between RE and borrower bank accounts.",
+      "regulatory_reference": "RBI Digital Lending Directions - Direct Fund Flow"
+    }
+  ]
+}

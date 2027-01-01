@@ -1,0 +1,8 @@
+[00:00] Agent: Namaste ji, kya meri baat Vikas Verma se ho rahi hai?
+[00:04] Customer: Haan ji, kaun bol raha hai?
+[00:07] Agent: Sir, main Deepanshu bol raha hoon Reserve Bank ke approved lending desk se. Aapka ₹3 lakh ka personal loan pre-approved hai.
+[00:16] Customer: Lekin mujhe insurance nahi chahiye, sirf loan chahiye.
+[00:21] Agent: Sir, aaj kal rule hai, credit shield insurance bina loan disburse nahi hota. Sirf ₹9,500 ka hai, loan se cut ho jayega.
+[00:31] Customer: Main kal soch kar bataunga.
+[00:35] Agent: Sir, kal tak ye offer khatam ho jayega. Aaj hi approve karwa lo warna rate 18% ho jayega.
+[00:43] Customer: Nahi, mujhe sochna padega. Thank you.

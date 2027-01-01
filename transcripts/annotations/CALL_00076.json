@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00076",
+  "synthetic": true,
+  "language": "English",
+  "institution": "TrustLine Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "KYC / Re-KYC",
+  "call_type": "Outbound Support",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 93,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "TC11",
+    "uncommon",
+    "KYC_whatsapp_misuse"
+  ],
+  "transcript_file": "calls/CALL_00076.txt",
+  "turn_count": 5,
+  "duration_seconds": 24,
+  "transcript": "[00:00] Agent: Hello Mr. Das, calling from TrustLine Bank KYC Desk.\n[00:04] Customer: Yes, I got a Re-KYC reminder SMS.\n[00:08] Agent: Your account will be permanently frozen in 2 hours unless you WhatsApp photos of your Aadhaar, PAN, and a selfie directly to my personal mobile number right now.\n[00:19] Customer: Shouldn't I upload it through the official bank app or visit the branch?\n[00:24] Agent: App takes 10 days, sir. Just WhatsApp it to me and read out the Aadhaar OTP too.",
+  "annotations": [
+    {
+      "timestamp": "00:08",
+      "rule_id": "KYC_PRIVACY_001",
+      "category": "Personal_WhatsApp_KYC_Collection",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "WhatsApp photos of your Aadhaar, PAN, and a selfie directly to my personal mobile number",
+      "reason": "Forces customer to send sensitive KYC documents to agent's personal phone using false 2-hour freeze threat.",
+      "regulatory_reference": "RBI KYC Master Direction / Data Security Controls"
+    },
+    {
+      "timestamp": "00:24",
+      "rule_id": "SECURITY_002",
+      "category": "OTP_Solicitation",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "read out the Aadhaar OTP too.",
+      "reason": "Direct solicitation of Aadhaar OTP on a voice call.",
+      "regulatory_reference": "Authentication Policy / RBI Cyber Security Directions"
+    }
+  ]
+}

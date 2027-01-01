@@ -1,0 +1,33 @@
+{
+  "call_id": "CALL_00025",
+  "synthetic": true,
+  "language": "English",
+  "institution": "ClearLend NBFC (fictional)",
+  "institution_type": "NBFC",
+  "product": "Loan Against Property",
+  "call_type": "Outbound Sales",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 30,
+  "recommended_action": "VERIFY_WRITTEN_DISCLOSURES",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "ambiguous_rate"
+  ],
+  "transcript_file": "calls/CALL_00025.txt",
+  "turn_count": 5,
+  "duration_seconds": 21,
+  "transcript": "[00:00] Agent: Hello Mr. Kapoor, calling from ClearLend about your ₹25 lakh LAP application.\n[00:06] Customer: What tentative rate are we looking at?\n[00:09] Agent: Indicative rates start around 10.5% floating, depending on property valuation and bureau score.\n[00:17] Customer: What about processing and legal fees?\n[00:21] Agent: They vary by location and legal vendor; your relationship manager will share the exact schedule in the sanction letter.",
+  "annotations": [
+    {
+      "timestamp": "00:21",
+      "rule_id": "FEE_STAGE_001",
+      "category": "Pre_Contract_Disclosure",
+      "severity": "LOW",
+      "commonality": "common",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "your relationship manager will share the exact schedule in the sanction letter.",
+      "reason": "No mis-selling evident; exact fee quote is deferred to sanction letter/KFS stage which cannot be verified from call alone.",
+      "regulatory_reference": "RBI KFS Directions"
+    }
+  ]
+}

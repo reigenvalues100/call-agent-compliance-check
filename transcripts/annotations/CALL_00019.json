@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00019",
+  "synthetic": true,
+  "language": "English",
+  "institution": "Horizon Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Home Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "COMPLIANT",
+  "risk_score": 5,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "home_loan",
+    "floating_rate"
+  ],
+  "transcript_file": "calls/CALL_00019.txt",
+  "turn_count": 7,
+  "duration_seconds": 38,
+  "transcript": "[00:00] Agent: Hello Mr. Rao, this is Divya from Horizon Bank Home Loans.\n[00:04] Customer: Hi, can you confirm if there is any prepayment penalty on your floating-rate home loan?\n[00:10] Agent: None at all for individual borrowers, sir—whether you prepay from own funds or via balance transfer. Everything is detailed in the KFS and sanction letter.\n[00:21] Customer: And how long after closure do I get my original property papers back?\n[00:26] Agent: Within 30 days of full repayment. If there is any delay on our part beyond 30 days, the bank pays ₹5,000 per day as compensation.\n[00:35] Customer: Great, please email me the checklist.\n[00:38] Agent: Sent! Feel free to reach out whenever you are ready.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "HL_COMPLIANT_001",
+      "category": "Foreclosure_Disclosure",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "None at all for individual borrowers, sir—whether you prepay from own funds or via balance transfer.",
+      "reason": "Accurately states zero prepayment penalty for individual floating-rate home loans.",
+      "regulatory_reference": "RBI Pre-payment Charges Directions"
+    },
+    {
+      "timestamp": "00:26",
+      "rule_id": "HL_COMPLIANT_002",
+      "category": "Property_Document_Release",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "Within 30 days of full repayment. If there is any delay on our part beyond 30 days, the bank pays ₹5,000 per day",
+      "reason": "Correctly communicates 30-day return mandate and daily compensation.",
+      "regulatory_reference": "RBI Responsible Lending Conduct (2023)"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Mrs. Rao, this is Sanjay from MetroTrust Bank's independent verification desk—not the sales team.
+[00:07] Customer: Yes, I bought a 10-year endowment plan at the branch 5 days ago.
+[00:13] Agent: We call within 30 days of every third-party sale to confirm: do you understand this is an insurance policy—not a bank FD—requiring annual premiums of ₹50,000 for 10 years, and that you have a 30-day free-look period to cancel for a full refund if you change your mind?
+[00:29] Customer: Yes, the relationship manager explained that clearly and gave me the illustration sheet.
+[00:35] Agent: Thank you for confirming. Here is our helpline if you ever need to exercise the free-look cancellation.

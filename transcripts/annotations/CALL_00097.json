@@ -1,0 +1,35 @@
+{
+  "call_id": "CALL_00097",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "SpeedLoan App (fictional LSP)",
+  "institution_type": "Digital Lending App / LSP",
+  "product": "Digital Lending App Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 88,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "dark_patterns",
+    "countdown_timer",
+    "digital_lending"
+  ],
+  "transcript_file": "calls/CALL_00097.txt",
+  "turn_count": 5,
+  "duration_seconds": 26,
+  "transcript": "[00:00] Agent: Hello Arjun! Screen par laal countdown timer chal raha hai—04:59 bache hain aapke ₹50,000 loan ke liye.\n[00:08] Customer: Itni jaldi kyun? Mujhe KFS padhna hai.\n[00:12] Agent: Padhne ka time nahi hai bhai, 5 minute mein timer khatam hua toh offer gaya aur dobara apply karne pe ₹1,000 penalty lagegi!\n[00:22] Customer: Kya ye timer reset hota hai?\n[00:26] Agent: Haha woh sab marketing ke liye hai, par abhi jaldi Accept dabao taaki mera target poora ho.",
+  "annotations": [
+    {
+      "timestamp": "00:12",
+      "rule_id": "DARK_PATTERN_004",
+      "category": "Fake_Countdown_Urgency_Dark_Pattern",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "5 minute mein timer khatam hua toh offer gaya aur dobara apply karne pe ₹1,000 penalty lagegi!",
+      "reason": "Uses deceptive fake countdown timer (dark pattern) and false penalty claim to stop borrower from reading KFS.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions - Dark Patterns"
+    }
+  ]
+}

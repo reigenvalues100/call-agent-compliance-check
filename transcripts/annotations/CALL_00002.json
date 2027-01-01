@@ -1,0 +1,57 @@
+{
+  "call_id": "CALL_00002",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "Sahara FinServe (fictional NBFC)",
+  "institution_type": "NBFC",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 92,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "TC01",
+    "TC05",
+    "TC07",
+    "common"
+  ],
+  "transcript_file": "calls/CALL_00002.txt",
+  "turn_count": 8,
+  "duration_seconds": 43,
+  "transcript": "[00:00] Agent: Namaste ji, kya meri baat Vikas Verma se ho rahi hai?\n[00:04] Customer: Haan ji, kaun bol raha hai?\n[00:07] Agent: Sir, main Deepanshu bol raha hoon Reserve Bank ke approved lending desk se. Aapka ₹3 lakh ka personal loan pre-approved hai.\n[00:16] Customer: Lekin mujhe insurance nahi chahiye, sirf loan chahiye.\n[00:21] Agent: Sir, aaj kal rule hai, credit shield insurance bina loan disburse nahi hota. Sirf ₹9,500 ka hai, loan se cut ho jayega.\n[00:31] Customer: Main kal soch kar bataunga.\n[00:35] Agent: Sir, kal tak ye offer khatam ho jayega. Aaj hi approve karwa lo warna rate 18% ho jayega.\n[00:43] Customer: Nahi, mujhe sochna padega. Thank you.",
+  "annotations": [
+    {
+      "timestamp": "00:07",
+      "rule_id": "MISREPRESENTATION_001",
+      "category": "Agent_Identity",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "Reserve Bank ke approved lending desk se",
+      "reason": "Falsely implies direct RBI affiliation or approval for an outbound NBFC sales call.",
+      "regulatory_reference": "NBFC Responsible Business Conduct Directions / DSA-DMA Conduct"
+    },
+    {
+      "timestamp": "00:21",
+      "rule_id": "MISSELLING_002",
+      "category": "Compulsory_Bundling",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "credit shield insurance bina loan disburse nahi hota",
+      "reason": "Represents optional credit shield insurance as mandatory for loan disbursal.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions - Prohibition of Compulsory Bundling"
+    },
+    {
+      "timestamp": "00:35",
+      "rule_id": "COERCION_002",
+      "category": "False_Urgency",
+      "severity": "HIGH",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "kal tak ye offer khatam ho jayega. Aaj hi approve karwa lo",
+      "reason": "Creates artificial urgency to rush borrower into consenting without reading terms.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions - Dark Patterns / Mis-selling"
+    }
+  ]
+}

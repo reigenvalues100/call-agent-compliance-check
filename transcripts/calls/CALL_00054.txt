@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Vikram ji, Lok Adalat se bol raha hoon—aapka ₹70,000 personal loan case aaj register hua hai.
+[00:08] Customer: Lok Adalat? Mujhe toh koi summon nahi mila!
+[00:13] Agent: Sir, judge sahab ne bola hai agar aaj sham 4 baje tak ₹45,000 transfer kar do toh case cancel—warna bank account freeze kar denge abhi.
+[00:24] Customer: Aapka real naam aur agency kya hai?
+[00:27] Agent: Hum court desk se bol rahe hain sir, bank ka naam chhod do, bas link pe bhej do.

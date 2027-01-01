@@ -1,0 +1,5 @@
+[00:00] Agent: Hello, aap Mr. Sharma ke padosi bol rahe ho?
+[00:04] Customer: Haan ji, main unke baju wale flat se hoon. Kya baat hai?
+[00:08] Agent: Unko bata dena unka ₹90,000 card bill 2 mahine se unpaid hai. Agar shaam tak call nahi kiya toh main poori society group mein message daalunga.
+[00:18] Customer: Aap kaunse bank se bol rahe ho aur aapka ID kya hai?
+[00:22] Agent: Bank ka naam aur ID card batane ki zaroorat nahi hai—bas message de dena.

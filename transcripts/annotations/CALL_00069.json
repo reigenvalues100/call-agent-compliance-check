@@ -1,0 +1,35 @@
+{
+  "call_id": "CALL_00069",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "MetroEdu Finance (fictional)",
+  "institution_type": "NBFC",
+  "product": "Education Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 80,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "TC05",
+    "common",
+    "education_loan",
+    "hinglish"
+  ],
+  "transcript_file": "calls/CALL_00069.txt",
+  "turn_count": 5,
+  "duration_seconds": 25,
+  "transcript": "[00:00] Agent: Namaste sir, MetroEdu se Kunal.\n[00:04] Customer: Mere bete ke ₹12 lakh education loan mein ₹45,000 term insurance kyun joda hai?\n[00:11] Agent: Sir, student bahar ja raha hai—ye hamara insurance mandatory hai, warna sanction letter reject ho jayega.\n[00:20] Customer: Par humare paas pehle se uska health aur life cover hai!\n[00:25] Agent: Nahi chalta sir, hamare tie-up insurer se naya cover lena compulsory hai.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "MISSELLING_002",
+      "category": "Compulsory_Bundling",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "ye hamara insurance mandatory hai, warna sanction letter reject ho jayega.",
+      "reason": "Refuses existing coverage and forces borrower to buy tied-up insurer policy for loan sanction.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions"
+    }
+  ]
+}

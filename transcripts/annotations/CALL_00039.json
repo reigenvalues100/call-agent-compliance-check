@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00039",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "LakshmiGold NBFC (fictional)",
+  "institution_type": "NBFC",
+  "product": "Gold Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 78,
+  "recommended_action": "MANUAL_REVIEW",
+  "scenario_tags": [
+    "uncommon",
+    "gold_loan",
+    "vernacular_disclosure"
+  ],
+  "transcript_file": "calls/CALL_00039.txt",
+  "turn_count": 5,
+  "duration_seconds": 24,
+  "transcript": "[00:00] Agent: Namaste amma, LakshmiGold se Prakash.\n[00:04] Customer: Beta, mujhe English nahi aati, agreement Hindi ya Marathi mein de sakte ho?\n[00:11] Agent: Nahi amma, sirf English form milta hai—aap bas neeche angutha lagao, ₹1 lakh aaj cash mein de denge.\n[00:20] Customer: Interest aur wazan ka receipt milega?\n[00:24] Agent: Cash loan mein alag receipt nahi dete, hum apne register mein likh lete hain. Gold ki purity bhi andaze se note kar lenge.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "VERNACULAR_001",
+      "category": "Vernacular_Disclosure_Denial",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "sirf English form milta hai—aap bas neeche angutha lagao",
+      "reason": "Loan terms and gold loan pledge disclosures must be provided in a vernacular language understood by the borrower.",
+      "regulatory_reference": "RBI Fair Practices Code - Vernacular Language Mandate"
+    },
+    {
+      "timestamp": "00:24",
+      "rule_id": "GOLD_RECEIPT_001",
+      "category": "Assaying_And_Cash_Disbursal",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "Cash loan mein alag receipt nahi dete... Gold ki purity bhi andaze se note kar lenge.",
+      "reason": "Breaches assay certificate transparency and exceeds permissible cash disbursal limits (₹20,000 cap under IT Act/RBI practice).",
+      "regulatory_reference": "RBI Gold Loan Appraisal & Disbursement Norms"
+    }
+  ]
+}

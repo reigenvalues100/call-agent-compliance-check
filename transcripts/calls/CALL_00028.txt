@@ -1,0 +1,6 @@
+[00:00] Agent: Hi Siddharth, this is Anjali from Nimbus FinTech, an LSP partnered with Vardhman NBFC.
+[00:06] Customer: Will you need access to my phone contacts?
+[00:10] Agent: No, sir. We never access contacts, call logs, or photo galleries—only one-time camera/mic access for Video KYC if you opt in.
+[00:19] Customer: And where does the loan money come from?
+[00:23] Agent: Directly from Vardhman NBFC's bank account into your verified bank account, with no intermediary pool account. You also get a 3-day cooling-off period to exit penalty-free.
+[00:34] Customer: That sounds transparent. Please share the KFS link.

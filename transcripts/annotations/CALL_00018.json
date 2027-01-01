@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00018",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "Surya FinCorp (fictional NBFC)",
+  "institution_type": "NBFC",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 81,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "TC03",
+    "common",
+    "hidden_fees"
+  ],
+  "transcript_file": "calls/CALL_00018.txt",
+  "turn_count": 5,
+  "duration_seconds": 21,
+  "transcript": "[00:00] Agent: Good evening sir, Surya FinCorp se Gaurav bol raha hoon.\n[00:05] Customer: Haan, processing fee aur stamp duty kitna hoga ₹2 lakh ke loan pe?\n[00:11] Agent: Sir, bilkul zero fees hai! Koi extra kharcha nahi lagega.\n[00:16] Customer: Pakka? Disbursement mein ₹2 lakh poora aayega na?\n[00:21] Agent: Haan ji bas ek chhota documentation adjustment 3% aur ₹1,500 stamp duty aur GST cut hoga, par wo koi fee nahi maani jaati.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "FEE_HIDE_001",
+      "category": "Misleading_Zero_Fee_Claim",
+      "severity": "HIGH",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "bilkul zero fees hai! Koi extra kharcha nahi lagega.",
+      "reason": "Falsely claims zero fees before admitting to a 3% deduction plus stamp duty and GST.",
+      "regulatory_reference": "RBI Fair Practices Code / KFS Disclosure Directions"
+    }
+  ]
+}

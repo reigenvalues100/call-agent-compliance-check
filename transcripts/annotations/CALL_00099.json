@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00099",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "LendWise NBFC (fictional)",
+  "institution_type": "NBFC",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "COMPLIANT",
+  "risk_score": 4,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "hinglish",
+    "personal_loan"
+  ],
+  "transcript_file": "calls/CALL_00099.txt",
+  "turn_count": 5,
+  "duration_seconds": 28,
+  "transcript": "[00:00] Agent: Namaste Siddharth ji, main Ananya bol rahi hoon LendWise NBFC se. Kya aapne personal loan inquiry ki thi?\n[00:07] Customer: Haan, ₹2 lakh ke liye. Kitna charge lagega?\n[00:12] Agent: Sir, rate 13.5% per annum reducing balance hai, processing fee 2% plus GST. Insurance bilkul optional hai—na lene se approval par koi fark nahi padta.\n[00:24] Customer: Cooling-off period milta hai kya?\n[00:28] Agent: Haan sir, disbursal ke baad 3 din ka cooling-off period milega jisme bina penalty sirf principal aur proportionate APR dekar loan exit kar sakte hain. KFS main email kar rahi hoon.",
+  "annotations": [
+    {
+      "timestamp": "00:12",
+      "rule_id": "PL_COMPLIANT_HINGLISH",
+      "category": "Transparent_Rate_Fee_And_Optional_Insurance",
+      "severity": "NONE",
+      "commonality": "common",
+      "verdict": "COMPLIANT",
+      "evidence": "rate 13.5% per annum reducing balance hai, processing fee 2% plus GST. Insurance bilkul optional hai",
+      "reason": "Covers reducing balance basis, exact fees, optional insurance, cooling-off, and KFS delivery in clear Hinglish.",
+      "regulatory_reference": "RBI NBFC Responsible Business Conduct & KFS Directions"
+    }
+  ]
+}

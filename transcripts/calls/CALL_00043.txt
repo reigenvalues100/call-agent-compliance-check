@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste Gaurav ji, main Pooja bol rahi hoon VahanTrust Bank Auto Loans se.
+[00:05] Customer: Haan ji, car loan ka flat rate hai ya reducing?
+[00:09] Agent: Sir, hum 9.25% per annum reducing balance rate offer karte hain. Processing fee ₹3,500 plus GST hai, aur sabhi charges aapke KFS email mein clearly likhe hain.
+[00:20] Customer: Kya extended warranty ya insurance lena zaroori hai?
+[00:25] Agent: Nahi sir, sirf legally required motor insurance hi zaroori hai jo aap kahin se bhi le sakte hain. Baaki add-ons completely optional hain.

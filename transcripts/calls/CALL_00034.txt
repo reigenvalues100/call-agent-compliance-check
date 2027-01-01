@@ -1,0 +1,5 @@
+[00:00] Agent: EquiHome Grievance Desk, Priya speaking.
+[00:04] Customer: My home loan is closed, and you mentioned one annexure page was misplaced in transit.
+[00:11] Agent: We sincerely apologize, sir. Under RBI rules, EquiHome is assisting you at our full cost to obtain certified duplicate copies within 30 days.
+[00:22] Customer: What if it goes beyond 60 days total from loan closure?
+[00:27] Agent: Then ₹5,000 per day delay compensation automatically kicks in until delivery. Your tracking ID is EH-2026-441.

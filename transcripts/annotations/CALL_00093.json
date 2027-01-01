@@ -1,0 +1,33 @@
+{
+  "call_id": "CALL_00093",
+  "synthetic": true,
+  "language": "English",
+  "institution": "ClearFin NBFC (fictional)",
+  "institution_type": "NBFC",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 15,
+  "recommended_action": "REVIEW_POST_CALL_CONSENT_LOG",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "callback_requested"
+  ],
+  "transcript_file": "calls/CALL_00093.txt",
+  "turn_count": 3,
+  "duration_seconds": 9,
+  "transcript": "[00:00] Agent: Hello Mr. Nair, this is Arjun from ClearFin NBFC.\n[00:04] Customer: I'm driving right now—can you call tomorrow around 11 AM?\n[00:09] Agent: Of course sir, sorry for interrupting. I'll call tomorrow at 11 AM. Drive safely!",
+  "annotations": [
+    {
+      "timestamp": "00:09",
+      "rule_id": "EVAL_INCOMPLETE",
+      "category": "Incomplete_Conversation",
+      "severity": "NONE",
+      "commonality": "common",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "Of course sir, sorry for interrupting. I'll call tomorrow at 11 AM.",
+      "reason": "Polite exit when customer was driving; no product pitch or violation occurred.",
+      "regulatory_reference": "N/A - Evaluation Guardrail"
+    }
+  ]
+}

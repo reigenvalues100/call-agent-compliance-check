@@ -1,0 +1,5 @@
+[00:00] Agent: Hello sir, MegaBank se Ajay. Aapke ₹60,000 card spend ko zero-cost EMI mein convert kar doon?
+[00:07] Customer: Zero-cost matlab ek bhi rupya extra nahi lagega na?
+[00:12] Agent: Bilkul zero extra sir! Free service hai.
+[00:16] Customer: Toh processing fee ya GST bhi zero hai?
+[00:20] Agent: Woh ₹499 processing fee aur har EMI ke interest component pe 18% GST alag se lagta hai—par hum usko 'zero cost' hi bolte hain.

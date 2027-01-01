@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00010",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "ApnaGhar HFC (fictional)",
+  "institution_type": "Housing Finance Company",
+  "product": "Home Loan",
+  "call_type": "Inbound Retention",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 85,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "foreclosure_penalty",
+    "floating_rate"
+  ],
+  "transcript_file": "calls/CALL_00010.txt",
+  "turn_count": 5,
+  "duration_seconds": 28,
+  "transcript": "[00:00] Agent: Namaste madam, ApnaGhar Retention Team se Sumit.\n[00:05] Customer: Mera individual floating-rate home loan hai. Main balance transfer karna chahti hoon, foreclosure charges kitne lagenge?\n[00:14] Agent: Madam, balance transfer karne par 3% foreclosure penalty lagegi—matlab ₹1.2 lakh extra dene padenge.\n[00:23] Customer: Lekin floating rate individual home loan par penalty zero hoti hai na?\n[00:28] Agent: Agar aap khud ke paison se band karo tab shayad waiver mile, par doosre bank mein transfer karne par 3% charge fix hai.",
+  "annotations": [
+    {
+      "timestamp": "00:14",
+      "rule_id": "FORECLOSURE_001",
+      "category": "Illegal_Foreclosure_Charge",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "balance transfer karne par 3% foreclosure penalty lagegi—matlab ₹1.2 lakh extra",
+      "reason": "Prohibits foreclosure/pre-payment charges on floating-rate term loans sanctioned to individual borrowers regardless of balance transfer.",
+      "regulatory_reference": "RBI Fair Practices Code / Pre-payment Charges Directions"
+    }
+  ]
+}

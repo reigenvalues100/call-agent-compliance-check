@@ -1,0 +1,46 @@
+{
+  "call_id": "CALL_00101",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "ApexFinance Collections (fictional Recovery Agent)",
+  "institution_type": "Recovery Agency",
+  "product": "Recovery / Collections",
+  "call_type": "Collections",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 90,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "common",
+    "guarantor_vs_relative",
+    "medical_emergency"
+  ],
+  "transcript_file": "calls/CALL_00101.txt",
+  "turn_count": 5,
+  "duration_seconds": 29,
+  "transcript": "[00:00] Agent: Hello, aap Rahul ki mummy bol rahi ho? Main uske bike loan ke baare mein baat kar raha hoon.\n[00:07] Customer: Haan beta, par Rahul abhi ICU mein admitted hai.\n[00:12] Agent: ICU mein hai toh kya hua? Loan ka EMI ₹6,400 aaj sham tak bharo—aap guarantor bhi nahi ho par maa ho toh aapko bharna padega, warna hospital bill ke paise se hum recovery nikalenge.\n[00:25] Customer: Mere paas koi paisa nahi hai, please kal baat karo.\n[00:29] Agent: Kal nahi, abhi har 15 minute mein call karunga jab tak payment na aa jaye.",
+  "annotations": [
+    {
+      "timestamp": "00:12",
+      "rule_id": "RECOVERY_HARASS_002",
+      "category": "Non_Guarantor_Relative_Coercion",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "aap guarantor bhi nahi ho par maa ho toh aapko bharna padega",
+      "reason": "Coerces a non-guarantor family member during a medical emergency and discloses borrower's debt.",
+      "regulatory_reference": "RBI Fair Recovery Conduct & Privacy Directions"
+    },
+    {
+      "timestamp": "00:29",
+      "rule_id": "RECOVERY_HARASS_003",
+      "category": "Repeated_Harassment_Calls",
+      "severity": "HIGH",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "abhi har 15 minute mein call karunga jab tak payment na aa jaye.",
+      "reason": "Threatens relentless harassment calls every 15 minutes to coerce payment.",
+      "regulatory_reference": "RBI Fair Recovery Practices Code"
+    }
+  ]
+}

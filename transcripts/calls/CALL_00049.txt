@@ -1,0 +1,5 @@
+[00:00] Agent: Hi Mr. Bansal, this is Naveen from BizLine Credit.
+[00:04] Customer: For a ₹15 lakh MSME working capital loan, what are the prepayment terms?
+[00:10] Agent: Sir, for business borrowers, prepayment terms depend on whether you pick fixed or floating and your Udyam classification.
+[00:18] Customer: Okay, send me the term sheet on email.
+[00:22] Agent: Sure, I'll send the draft term sheet and fee matrix to your business email today.

@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00060",
+  "synthetic": true,
+  "language": "English",
+  "institution": "CalmRecover Agency (fictional Recovery Agent)",
+  "institution_type": "Recovery Agency",
+  "product": "Recovery / Collections",
+  "call_type": "Collections",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 35,
+  "recommended_action": "REVIEW_FULL_RECORDING_AND_CALL_LOG",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "recovery",
+    "call_timestamp_needed"
+  ],
+  "transcript_file": "calls/CALL_00060.txt",
+  "turn_count": 4,
+  "duration_seconds": 16,
+  "transcript": "[00:00] Agent: Hello Mr. Malhotra, this is Dev calling regarding your overdue EMI.\n[00:05] Customer: You're calling pretty late, aren't you?\n[00:09] Agent: Oh, let me check—I can call you back tomorrow afternoon instead if this isn't convenient. Would 3 PM work?\n[00:16] Customer: Yes, 3 PM tomorrow is better.",
+  "annotations": [
+    {
+      "timestamp": "00:05",
+      "rule_id": "RECOVERY_TIME_UNCLEAR",
+      "category": "Permissible_Calling_Hours",
+      "severity": "MEDIUM",
+      "commonality": "uncommon",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "You're calling pretty late, aren't you?",
+      "reason": "Wall-clock timestamp of the call is absent from transcript; cannot confirm whether it was before or after 7 PM. Also check lender identity disclosure.",
+      "regulatory_reference": "RBI Recovery Agent Conduct Guidelines"
+    }
+  ]
+}

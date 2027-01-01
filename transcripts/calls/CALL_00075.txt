@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste madam, SafeVault Bank se Ajay. Aapko branch mein safe deposit locker chahiye tha na?
+[00:07] Customer: Haan, small locker available hai?
+[00:10] Agent: Available hai madam, par locker ke liye ₹5 lakh ka 5-year FD aur ₹25,000 insurance policy lena compulsory hai.
+[00:19] Customer: Sir, bank sirf 3 saal ke rent jitna FD security ke liye maang sakta hai na?
+[00:25] Agent: Nahi madam, ₹5 lakh FD hamare manager ka rule hai warna waitlist se naam hata denge.

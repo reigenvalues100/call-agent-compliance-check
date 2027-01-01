@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00059",
+  "synthetic": true,
+  "language": "English",
+  "institution": "CorpEdge Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Business / MSME Loan",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 77,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "MSME",
+    "collateral_free_CGTMSE"
+  ],
+  "transcript_file": "calls/CALL_00059.txt",
+  "turn_count": 5,
+  "duration_seconds": 27,
+  "transcript": "[00:00] Agent: CorpEdge SME Desk, Anil speaking.\n[00:04] Customer: My ₹8 lakh MSE loan is eligible for collateral-free lending, why are you demanding my mother's house papers?\n[00:13] Agent: Sir, our branch ignores the ₹10 lakh collateral-free MSE mandate—we take property collateral on every single loan above ₹2 lakh.\n[00:23] Customer: Even for micro enterprises under RBI norms?\n[00:27] Agent: Yes sir, no exceptions at this branch.",
+  "annotations": [
+    {
+      "timestamp": "00:13",
+      "rule_id": "MSE_COLLATERAL_001",
+      "category": "Improper_MSE_Collateral_Demand",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "our branch ignores the ₹10 lakh collateral-free MSE mandate—we take property collateral on every single loan above ₹2 lakh.",
+      "reason": "Demanding collateral on MSE loans up to ₹10 lakh violates RBI's collateral-free mandate for Micro and Small Enterprises.",
+      "regulatory_reference": "RBI Master Direction - Lending to MSME Sector"
+    }
+  ]
+}

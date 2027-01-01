@@ -1,0 +1,5 @@
+[00:00] Agent: SwarnaGold branch desk, Suresh speaking.
+[00:04] Customer: I came to pay my overdue gold loan, and your staff says my family ornaments were already auctioned yesterday!
+[00:13] Agent: Yes madam, you missed two months so we sold them in our internal branch sale.
+[00:20] Customer: I never received any prior auction notice or public auction date! And what about the surplus money left after clearing my loan?
+[00:28] Agent: There's no notice required under our receipt fine print, and any surplus stays with the branch as an administration fee.

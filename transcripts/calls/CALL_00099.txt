@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste Siddharth ji, main Ananya bol rahi hoon LendWise NBFC se. Kya aapne personal loan inquiry ki thi?
+[00:07] Customer: Haan, ₹2 lakh ke liye. Kitna charge lagega?
+[00:12] Agent: Sir, rate 13.5% per annum reducing balance hai, processing fee 2% plus GST. Insurance bilkul optional hai—na lene se approval par koi fark nahi padta.
+[00:24] Customer: Cooling-off period milta hai kya?
+[00:28] Agent: Haan sir, disbursal ke baad 3 din ka cooling-off period milega jisme bina penalty sirf principal aur proportionate APR dekar loan exit kar sakte hain. KFS main email kar rahi hoon.

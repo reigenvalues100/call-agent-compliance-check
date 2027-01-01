@@ -1,0 +1,5 @@
+[00:00] Agent: Vardhman Bank 24x7 Fraud Desk, Aarav speaking.
+[00:04] Customer: An unauthorized ₹18,000 card transaction happened 30 minutes ago—I did not share any OTP.
+[00:11] Agent: I have immediately blocked your card and registered ticket FR-99812. Because you reported within 3 working days, your case qualifies for zero-liability investigation and shadow credit within 10 working days as per RBI norms.
+[00:24] Customer: Thank you—what if I also want to escalate if needed?
+[00:28] Agent: You'll receive SMS updates and our Principal Nodal Officer and RBI Ombudsman portal details in the confirmation email.

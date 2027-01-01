@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00054",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "JanDhan Recovery (fictional Recovery Agent)",
+  "institution_type": "Recovery Agency",
+  "product": "Recovery / Collections",
+  "call_type": "Collections",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 85,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "recovery",
+    "impersonating_court"
+  ],
+  "transcript_file": "calls/CALL_00054.txt",
+  "turn_count": 5,
+  "duration_seconds": 27,
+  "transcript": "[00:00] Agent: Hello Vikram ji, Lok Adalat se bol raha hoon—aapka ₹70,000 personal loan case aaj register hua hai.\n[00:08] Customer: Lok Adalat? Mujhe toh koi summon nahi mila!\n[00:13] Agent: Sir, judge sahab ne bola hai agar aaj sham 4 baje tak ₹45,000 transfer kar do toh case cancel—warna bank account freeze kar denge abhi.\n[00:24] Customer: Aapka real naam aur agency kya hai?\n[00:27] Agent: Hum court desk se bol rahe hain sir, bank ka naam chhod do, bas link pe bhej do.",
+  "annotations": [
+    {
+      "timestamp": "00:00",
+      "rule_id": "RECOVERY_COURT_001",
+      "category": "Impersonating_Court_Or_Lok_Adalat",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "Lok Adalat se bol raha hoon—aapka ₹70,000 personal loan case aaj register hua hai.",
+      "reason": "Recovery agent illegally impersonates judicial/Lok Adalat authority to intimidate borrower into immediate payment.",
+      "regulatory_reference": "RBI Fair Recovery Practices / Prohibition of Misrepresentation"
+    }
+  ]
+}

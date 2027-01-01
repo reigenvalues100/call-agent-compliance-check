@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00057",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "GraminVikas MFI (fictional NBFC-MFI)",
+  "institution_type": "Microfinance Institution",
+  "product": "Microfinance Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "COMPLIANT",
+  "risk_score": 4,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "microfinance",
+    "hinglish"
+  ],
+  "transcript_file": "calls/CALL_00057.txt",
+  "turn_count": 5,
+  "duration_seconds": 28,
+  "transcript": "[00:00] Agent: Namaste Geeta didi, main Meena bol rahi hoon GraminVikas MFI se.\n[00:05] Customer: Didi, agar main ₹30,000 loan loon toh pehle mera household income check hoga?\n[00:12] Agent: Haan didi, hum aapki family income aur baaki sabhi EMI check karke hi loan dete hain taaki repayment burden 50% se zyada na ho. Hindi mein loan card bhi milega.\n[00:24] Customer: Aur jaldi band karne par charge?\n[00:28] Agent: Koi bhi prepayment penalty nahi hai didi, aap jab chahe bina charge ke band kar sakti hain.",
+  "annotations": [
+    {
+      "timestamp": "00:12",
+      "rule_id": "MFI_COMPLIANT_001",
+      "category": "FOIR_And_Loan_Card",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "repayment burden 50% se zyada na ho. Hindi mein loan card bhi milega.",
+      "reason": "Respects RBI's 50% household income FOIR cap and vernacular loan card mandate.",
+      "regulatory_reference": "RBI Microfinance Directions"
+    }
+  ]
+}

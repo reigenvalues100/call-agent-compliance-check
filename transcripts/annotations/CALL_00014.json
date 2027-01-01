@@ -1,0 +1,33 @@
+{
+  "call_id": "CALL_00014",
+  "synthetic": true,
+  "language": "English",
+  "institution": "PrimeBank Direct (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Personal Loan",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 76,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "penal_charges_capitalization"
+  ],
+  "transcript_file": "calls/CALL_00014.txt",
+  "turn_count": 5,
+  "duration_seconds": 26,
+  "transcript": "[00:00] Agent: PrimeBank servicing, Kavita speaking.\n[00:04] Customer: My ₹800 late payment charge got added into my loan principal, and now you're charging interest on that ₹800 too.\n[00:13] Agent: Yes sir, penal interest automatically capitalizes into your principal balance and compounds every month until cleared.\n[00:21] Customer: Didn't RBI stop compounding penal charges?\n[00:26] Agent: We haven't changed our legacy system yet, sir. You have to pay the compounded amount.",
+  "annotations": [
+    {
+      "timestamp": "00:13",
+      "rule_id": "PENAL_001",
+      "category": "Capitalization_Of_Penal_Charges",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "penal interest automatically capitalizes into your principal balance and compounds every month",
+      "reason": "RBI strictly prohibits capitalization of penal charges (no further interest computed on penal charges).",
+      "regulatory_reference": "RBI Fair Lending Practice - Penal Charges in Loan Accounts (2023)"
+    }
+  ]
+}

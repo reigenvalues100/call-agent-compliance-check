@@ -1,0 +1,5 @@
+[00:00] Agent: PayAxis wallet support, Sameer speaking.
+[00:04] Customer: My prepaid wallet had ₹800 left unused for 6 months—now it shows ₹0 due to 'inactivity sweep' with no prior alert.
+[00:13] Agent: Sir, we don't send any SMS before marking a wallet inactive and absorbing small balances as maintenance fees.
+[00:21] Customer: Can't I withdraw or reactivate my own money?
+[00:25] Agent: No sir, swept wallet balances are permanently forfeited.

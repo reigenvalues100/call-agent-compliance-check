@@ -1,0 +1,47 @@
+{
+  "call_id": "CALL_00027",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "ShreeCredit NBFC (fictional)",
+  "institution_type": "NBFC",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 88,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "TC08",
+    "TC09",
+    "common",
+    "DND",
+    "coercion"
+  ],
+  "transcript_file": "calls/CALL_00027.txt",
+  "turn_count": 5,
+  "duration_seconds": 24,
+  "transcript": "[00:00] Agent: Hello sir, ShreeCredit se Pawan. ₹4 lakh loan ready hai.\n[00:05] Customer: Nahi chahiye bhai, mera number list se hata do please.\n[00:10] Agent: Sir, refuse karoge toh hum system mein 'customer declined credit' mark kar denge aur aapka CIBIL 50 point gir jayega.\n[00:19] Customer: Ye kya bakwas hai? Mujhe dobara call mat karna.\n[00:24] Agent: Thik hai, par meri partner team 4 baje call karegi confirmation ke liye.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "COERCION_003",
+      "category": "Credit_Score_Threat",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "refuse karoge toh hum system mein 'customer declined credit' mark kar denge aur aapka CIBIL 50 point gir jayega",
+      "reason": "Falsely threatens credit score drop if customer declines an unsolicited sales offer.",
+      "regulatory_reference": "RBI Responsible Business Conduct / DSA Conduct"
+    },
+    {
+      "timestamp": "00:24",
+      "rule_id": "DND_001",
+      "category": "Ignoring_DND_Request",
+      "severity": "HIGH",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "meri partner team 4 baje call karegi confirmation ke liye",
+      "reason": "Disregards explicit do-not-call refusal by routing to another team.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions"
+    }
+  ]
+}

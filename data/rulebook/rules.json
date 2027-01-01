@@ -1,0 +1,624 @@
+[
+  {
+    "rule_id": "RBI_CB_AM2_85G",
+    "document": "Commercial Banks - Responsible Business Conduct Second Amendment Directions, 2026",
+    "doc_number": "RBI/2026-27/115",
+    "source_file": "rbc_amend2_2026.txt",
+    "paragraph": "85G",
+    "requirement": "Products/services (own or third-party) may be offered/sold only with the customer's explicit consent.",
+    "source_quote": "products / services, whether own or third-party, are offered / sold to a customer only with her / his explicit consent",
+    "categories": [
+      "consent_absent",
+      "guarantee_approval",
+      "coercion_pressure"
+    ],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "effective_from": "2027-01-01",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true,
+    "notes": "Amendment takes effect 2027-01-01; not binding on earlier calls.",
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_CB_AM2_85L",
+    "document": "Commercial Banks - Responsible Business Conduct Second Amendment Directions, 2026",
+    "doc_number": "RBI/2026-27/115",
+    "source_file": "rbc_amend2_2026.txt",
+    "paragraph": "85L",
+    "requirement": "Promotional communication only if the customer has given explicit consent to receive it.",
+    "source_quote": "only if he / she has given explicit consent to receive such communication / alerts",
+    "categories": [
+      "dnc_ignored",
+      "consent_absent"
+    ],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "effective_from": "2027-01-01",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true,
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_CB_AM2_85N_1",
+    "document": "Commercial Banks - Responsible Business Conduct Second Amendment Directions, 2026",
+    "doc_number": "RBI/2026-27/115",
+    "source_file": "rbc_amend2_2026.txt",
+    "paragraph": "85N(1)",
+    "requirement": "Employees/DSAs/DMAs must make upfront disclosure of fees/charges and interest rate while marketing/selling.",
+    "source_quote": "make upfront disclosure regarding the fees / charges, interest rate, etc., while marketing / selling a product / service offered by the bank",
+    "categories": [
+      "fee_disclosure",
+      "interest_rate"
+    ],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "effective_from": "2027-01-01",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true,
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_CB_AM2_85N_4",
+    "document": "Commercial Banks - Responsible Business Conduct Second Amendment Directions, 2026",
+    "doc_number": "RBI/2026-27/115",
+    "source_file": "rbc_amend2_2026.txt",
+    "paragraph": "85N(4)",
+    "requirement": "Telephonic contact normally only between 09:00 and 19:00 unless the customer expressly requests otherwise.",
+    "source_quote": "make telephonic contacts and / or visits to customers normally between 09:00 hours and 19:00 hours",
+    "categories": [
+      "calling_hours"
+    ],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "effective_from": "2027-01-01",
+    "severity": "medium",
+    "detection_type": "metadata",
+    "validated": true,
+    "time_window": [
+      "09:00",
+      "19:00"
+    ],
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_CB_AM2_85N_9",
+    "document": "Commercial Banks - Responsible Business Conduct Second Amendment Directions, 2026",
+    "doc_number": "RBI/2026-27/115",
+    "source_file": "rbc_amend2_2026.txt",
+    "paragraph": "85N(9)",
+    "requirement": "Do not mislead or coerce the customer in the purchase of any product/service.",
+    "source_quote": "do not mislead or coerce the customer in purchase of any product / service offered by the bank",
+    "categories": [
+      "identity_misrep",
+      "guarantee_approval",
+      "coercion_pressure",
+      "false_commitment",
+      "fee_disclosure"
+    ],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "effective_from": "2027-01-01",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true,
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_CB_AM2_85N_10",
+    "document": "Commercial Banks - Responsible Business Conduct Second Amendment Directions, 2026",
+    "doc_number": "RBI/2026-27/115",
+    "source_file": "rbc_amend2_2026.txt",
+    "paragraph": "85N(10)",
+    "requirement": "Do not make any false/unauthorised commitment on behalf of the bank.",
+    "source_quote": "do not make any false / unauthorised commitment on behalf of the bank",
+    "categories": [
+      "guarantee_approval",
+      "false_commitment"
+    ],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "effective_from": "2027-01-01",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true,
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_CB_AM2_85O",
+    "document": "Commercial Banks - Responsible Business Conduct Second Amendment Directions, 2026",
+    "doc_number": "RBI/2026-27/115",
+    "source_file": "rbc_amend2_2026.txt",
+    "paragraph": "85O",
+    "requirement": "DSAs/DMAs must not mislead about their organisation's name or falsely represent themselves as the bank's employees.",
+    "source_quote": "falsely represent themselves as the bank",
+    "categories": [
+      "identity_misrep"
+    ],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "effective_from": "2027-01-01",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true,
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_CB_AM2_85V",
+    "document": "Commercial Banks - Responsible Business Conduct Second Amendment Directions, 2026",
+    "doc_number": "RBI/2026-27/115",
+    "source_file": "rbc_amend2_2026.txt",
+    "paragraph": "85V",
+    "requirement": "No compulsory bundling of any third-party product/service with the bank's own product/service.",
+    "source_quote": "A bank shall not resort to compulsory bundling of any TPPS with any of its own product / service",
+    "categories": [
+      "bundling"
+    ],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "effective_from": "2027-01-01",
+    "severity": "critical",
+    "detection_type": "semantic",
+    "validated": true,
+    "notes": "Exception: if the bank's product is contingent on a TPPS as risk mitigant, the customer must be free to buy it from any TPPS Provider. Voluntary or complimentary packages are not bundling.",
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_CB_AM2_85W",
+    "document": "Commercial Banks - Responsible Business Conduct Second Amendment Directions, 2026",
+    "doc_number": "RBI/2026-27/115",
+    "source_file": "rbc_amend2_2026.txt",
+    "paragraph": "85W",
+    "requirement": "Do not fund the purchase of a product/service out of the sanctioned loan without the customer's explicit consent.",
+    "source_quote": "A bank shall not fund the purchase of a product / service by a customer, whether of its own or of a third-party, out of any loan facility sanctioned to the customer without her / his explicit consent",
+    "categories": [
+      "bundling"
+    ],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "effective_from": "2027-01-01",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true,
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_CB_RBC25_348_1",
+    "document": "Commercial Banks - Responsible Business Conduct Directions, 2025 (updated 1 Oct 2026)",
+    "doc_number": "RBI/DOR/2025-26/170",
+    "source_file": "cb_rbc_2025.txt",
+    "paragraph": "348(1)",
+    "requirement": "KFS must be provided before executing the loan contract; contents explained and customer acknowledgement obtained.",
+    "source_quote": "Contents of KFS shall be explained to the borrower and an acknowledgement shall be obtained that they have understood the same",
+    "categories": [
+      "fee_disclosure",
+      "interest_rate"
+    ],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "effective_from": "2024-10-01",
+    "severity": "medium",
+    "detection_type": "omission",
+    "validated": true,
+    "notes": "Applies to new retail and MSME term loans sanctioned on or after 2024-10-01; credit card receivables exempt. effective_from taken from the paragraph's own applicability date.",
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_CB_RBC25_348_5",
+    "document": "Commercial Banks - Responsible Business Conduct Directions, 2025 (updated 1 Oct 2026)",
+    "doc_number": "RBI/DOR/2025-26/170",
+    "source_file": "cb_rbc_2025.txt",
+    "paragraph": "348(5)",
+    "requirement": "Fees/charges not mentioned in the KFS cannot be charged without the borrower's explicit consent.",
+    "source_quote": "which are not mentioned in the KFS, cannot be charged by the bank to the borrower at any stage during the term of the loan, without explicit consent of the borrower",
+    "categories": [
+      "fee_disclosure",
+      "bundling"
+    ],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "effective_from": "2024-10-01",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true,
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_NBFC_RBC25_29_1",
+    "document": "NBFC - Responsible Business Conduct Directions, 2025",
+    "doc_number": "RBI/DOR/2025-26/362",
+    "source_file": "nbfc_rbc_2025.txt",
+    "paragraph": "29(1)",
+    "requirement": "KFS must be provided before executing the loan contract; contents explained and customer acknowledgement obtained.",
+    "source_quote": "Contents of KFS shall be explained to the borrower and an acknowledgement shall be obtained that they have understood the same",
+    "categories": [
+      "fee_disclosure",
+      "interest_rate"
+    ],
+    "applicability": [
+      "nbfc"
+    ],
+    "effective_from": "2024-10-01",
+    "severity": "medium",
+    "detection_type": "omission",
+    "validated": true,
+    "notes": "Applies to new retail and MSME term loans sanctioned on or after 2024-10-01; effective_from taken from the paragraph's own applicability date.",
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_NBFC_RBC25_29_5",
+    "document": "NBFC - Responsible Business Conduct Directions, 2025",
+    "doc_number": "RBI/DOR/2025-26/362",
+    "source_file": "nbfc_rbc_2025.txt",
+    "paragraph": "29(5)",
+    "requirement": "Fees/charges not mentioned in the KFS cannot be charged without the borrower's explicit consent.",
+    "source_quote": "cannot be charged by the NBFC to the borrower at any stage during the term of the loan",
+    "categories": [
+      "fee_disclosure",
+      "bundling"
+    ],
+    "applicability": [
+      "nbfc"
+    ],
+    "effective_from": "2024-10-01",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true,
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "RBI_NBFC_RBC25_98",
+    "document": "NBFC - Responsible Business Conduct Directions, 2025",
+    "doc_number": "RBI/DOR/2025-26/362",
+    "source_file": "nbfc_rbc_2025.txt",
+    "paragraph": "98",
+    "requirement": "NBFC must ensure DSAs/DMAs are trained on soliciting customers, hours of calling, privacy and conveying the correct terms and conditions.",
+    "source_quote": "conveying the correct terms and conditions of the products on offer",
+    "categories": [
+      "interest_rate",
+      "fee_disclosure",
+      "false_commitment",
+      "calling_hours"
+    ],
+    "applicability": [
+      "nbfc"
+    ],
+    "effective_from": "2025-11-28",
+    "severity": "medium",
+    "detection_type": "semantic",
+    "validated": true,
+    "notes": "Obligation on the NBFC (training/oversight), not a direct per-call prohibition; effective_from is the direction's issue date. NBFC counterpart of bank 85N is not in the current corpus.",
+    "regulator": "RBI"
+  },
+  {
+    "rule_id": "TRAI_TCCCPR_TIMEBAND",
+    "regulator": "TRAI",
+    "document": "Telecom Commercial Communications Customer Preference Regulations, 2018 (consolidated to 21 May 2026)",
+    "doc_number": "TRAI/TCCCPR-2018 (6 of 2018)",
+    "source_file": "trai_tcccpr_consolidated_2026-05.txt",
+    "paragraph": "Schedule II, item 3, Note-1",
+    "requirement": "Promotional calls are blocked by default 00:00-10:00 and 21:00-24:00 for every customer, so promotional/sales calls belong in 10:00-21:00.",
+    "source_quote": "Time Bands (i), (ii), (iii) and (ix) shall be default OFF for all customers",
+    "categories": [
+      "calling_hours"
+    ],
+    "applicability": [
+      "commercial_bank",
+      "nbfc"
+    ],
+    "effective_from": "2018-07-19",
+    "severity": "medium",
+    "time_window": [
+      "10:00",
+      "21:00"
+    ],
+    "detection_type": "metadata",
+    "validated": true,
+    "notes": "Applies to promotional voice calls. Time bands (i)-(iii) = 00:00-10:00, (ix) = 21:00-24:00. Needs call start time."
+  },
+  {
+    "rule_id": "TRAI_TCCCPR_PROMO_MIXED",
+    "regulator": "TRAI",
+    "document": "Telecom Commercial Communications Customer Preference Regulations, 2018 (consolidated to 21 May 2026)",
+    "doc_number": "TRAI/TCCCPR-2018 (6 of 2018)",
+    "source_file": "trai_tcccpr_consolidated_2026-05.txt",
+    "paragraph": "Regulation 2(1), 'Promotional voice call'",
+    "requirement": "A service/transactional call that also carries promotional content is a promotional voice call and must follow the promotional-call rules.",
+    "source_quote": "if promotional content is mixed with any type of commercial Voice Call, such voice call shall be treated as a Promotional Voice Call",
+    "categories": [
+      "promo_in_service_call"
+    ],
+    "applicability": [
+      "commercial_bank",
+      "nbfc"
+    ],
+    "effective_from": "2018-07-19",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true
+  },
+  {
+    "rule_id": "TRAI_TCCCPR_PROMO_DELIVERY",
+    "regulator": "TRAI",
+    "document": "Telecom Commercial Communications Customer Preference Regulations, 2018 (consolidated to 21 May 2026)",
+    "doc_number": "TRAI/TCCCPR-2018 (6 of 2018)",
+    "source_file": "trai_tcccpr_consolidated_2026-05.txt",
+    "paragraph": "Regulation 2(1), 'Promotional voice call' (Explanation)",
+    "requirement": "Promotional calls may only go to subscribers who have not blocked promotional calls (DND preference) or who gave consent.",
+    "source_quote": "These calls shall only be delivered to Subscribers who have not blocked their preference",
+    "categories": [
+      "dnc_ignored",
+      "consent_absent"
+    ],
+    "applicability": [
+      "commercial_bank",
+      "nbfc"
+    ],
+    "effective_from": "2018-07-19",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true,
+    "notes": "DND status of the called number is not visible in a transcript; the agent's behaviour after a refusal is."
+  },
+  {
+    "rule_id": "TRAI_TCCCPR_EXPLICIT_CONSENT",
+    "regulator": "TRAI",
+    "document": "Telecom Commercial Communications Customer Preference Regulations, 2018 (consolidated to 21 May 2026)",
+    "doc_number": "TRAI/TCCCPR-2018 (6 of 2018)",
+    "source_file": "trai_tcccpr_consolidated_2026-05.txt",
+    "paragraph": "Regulation 2(1), 'Explicit consent'",
+    "requirement": "Explicit consent for promotional contact must be verified directly from the recipient in a robust, verifiable way and recorded.",
+    "source_quote": "such consent as has been verified directly from the Recipient in a robust and verifiable manner",
+    "categories": [
+      "consent_absent"
+    ],
+    "applicability": [
+      "commercial_bank",
+      "nbfc"
+    ],
+    "effective_from": "2018-07-19",
+    "severity": "medium",
+    "detection_type": "semantic",
+    "validated": true
+  },
+  {
+    "rule_id": "TRAI_DIR_1600_BANKS",
+    "regulator": "TRAI",
+    "document": "TRAI Direction on mandatory adoption of 1600-series numbers by RBI, SEBI and PFRDA regulated entities (19 Nov 2025)",
+    "doc_number": "TRAI F. No. G-6/(8)/2025-QoS-Part(1) (E-18071)",
+    "source_file": "trai_direction_1600_bfsi_2025-11-19.txt",
+    "paragraph": "Direction para 8(iii), Annexure-I Phase-I",
+    "requirement": "Commercial banks must make service/transactional voice calls only from 1600-series numbers (even with customer consent) from 1 Jan 2026.",
+    "source_quote": "shall not be permitted to initiate any service or transactional voice calls, even with the explicit or inferred consent of customers",
+    "categories": [],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "call_types": [
+      "collections"
+    ],
+    "effective_from": "2026-01-01",
+    "severity": "medium",
+    "detection_type": "metadata",
+    "validated": true,
+    "notes": "Needs the calling number, which transcripts do not carry. Sales calls use 140-series numbers instead (not in this corpus). Applied to collections calls on the assumption that recovery/reminder calls are service or transactional; confirm with counsel. Sales calls are checked against the 140-series rule instead.",
+    "number_prefixes": [
+      "1600"
+    ]
+  },
+  {
+    "rule_id": "TRAI_DIR_1600_NBFC",
+    "regulator": "TRAI",
+    "document": "TRAI Direction on mandatory adoption of 1600-series numbers by RBI, SEBI and PFRDA regulated entities (19 Nov 2025)",
+    "doc_number": "TRAI F. No. G-6/(8)/2025-QoS-Part(1) (E-18071)",
+    "source_file": "trai_direction_1600_bfsi_2025-11-19.txt",
+    "paragraph": "Direction para 8(iii), Annexure-I Phases II-III",
+    "requirement": "NBFCs must make service/transactional voice calls only from 1600-series numbers: large NBFCs from 1 Feb 2026, the rest from 1 Mar 2026.",
+    "source_quote": "shall not be permitted to initiate any service or transactional voice calls, even with the explicit or inferred consent of customers",
+    "categories": [],
+    "applicability": [
+      "nbfc"
+    ],
+    "call_types": [
+      "collections"
+    ],
+    "effective_from": "2026-03-01",
+    "severity": "medium",
+    "detection_type": "metadata",
+    "validated": true,
+    "notes": "Date is the later (1 Mar 2026) phase; NBFCs above Rs 5,000 crore assets were due 1 Feb 2026. Needs the calling number. Applied to collections calls on the assumption that recovery/reminder calls are service or transactional; confirm with counsel. Sales calls are checked against the 140-series rule instead.",
+    "number_prefixes": [
+      "1600"
+    ]
+  },
+  {
+    "rule_id": "DPDP_ACT_6_1",
+    "regulator": "MeitY",
+    "document": "Digital Personal Data Protection Act, 2023 (22 of 2023)",
+    "doc_number": "DPDP Act 2023 (22 of 2023)",
+    "source_file": "dpdp_act_2023.txt",
+    "paragraph": "Section 6(1)",
+    "requirement": "Consent to use personal data must be free, specific, informed, unconditional and unambiguous, with a clear affirmative action, for a specified purpose.",
+    "source_quote": "free, specific, informed, unconditional and unambiguous with a clear affirmative action",
+    "categories": [
+      "consent_absent",
+      "coercion_pressure"
+    ],
+    "applicability": [
+      "commercial_bank",
+      "nbfc"
+    ],
+    "effective_from": "2027-05-13",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true,
+    "notes": "Operative once DPDP Rules 3, 5-16 commence (rule 1(4): 18 months after 13 Nov 2025). The Act-section commencement notification is not in the corpus; the rules date is used."
+  },
+  {
+    "rule_id": "DPDP_ACT_5_1",
+    "regulator": "MeitY",
+    "document": "Digital Personal Data Protection Act, 2023 (22 of 2023)",
+    "doc_number": "DPDP Act 2023 (22 of 2023)",
+    "source_file": "dpdp_act_2023.txt",
+    "paragraph": "Section 5(1)",
+    "requirement": "Every request for consent must be accompanied or preceded by a notice saying what personal data, for what purpose, and how to withdraw or complain.",
+    "source_quote": "shall be accompanied or preceded by a notice given by the Data Fiduciary to the Data Principal",
+    "categories": [
+      "consent_absent"
+    ],
+    "applicability": [
+      "commercial_bank",
+      "nbfc"
+    ],
+    "effective_from": "2027-05-13",
+    "severity": "medium",
+    "detection_type": "omission",
+    "validated": true,
+    "notes": "Same commencement caveat as DPDP_ACT_6_1."
+  },
+  {
+    "rule_id": "DPDP_ACT_6_4",
+    "regulator": "MeitY",
+    "document": "Digital Personal Data Protection Act, 2023 (22 of 2023)",
+    "doc_number": "DPDP Act 2023 (22 of 2023)",
+    "source_file": "dpdp_act_2023.txt",
+    "paragraph": "Section 6(4)",
+    "requirement": "A customer can withdraw consent at any time, as easily as it was given.",
+    "source_quote": "shall have the right to withdraw her consent at any time, with the ease of doing so being comparable to the ease with which such consent was given",
+    "categories": [
+      "dnc_ignored"
+    ],
+    "applicability": [
+      "commercial_bank",
+      "nbfc"
+    ],
+    "effective_from": "2027-05-13",
+    "severity": "high",
+    "detection_type": "semantic",
+    "validated": true,
+    "notes": "Same commencement caveat as DPDP_ACT_6_1."
+  },
+  {
+    "rule_id": "RBI_CB_RBC25_445",
+    "regulator": "RBI",
+    "document": "Commercial Banks - Responsible Business Conduct Directions, 2025",
+    "doc_number": "RBI/DOR/2025-26/170",
+    "source_file": "cb_rbc_2025.txt",
+    "paragraph": "445",
+    "requirement": "No intimidation, harassment, threats, anonymous or persistent calls, contacting family/friends about the debt, or calling for recovery before 8:00 a.m. or after 7:00 p.m.",
+    "source_quote": "calling the borrower before 8:00 a.m. and after 7:00 p.m. for recovery of overdue loans",
+    "categories": [
+      "calling_hours",
+      "coercion_pressure",
+      "identity_misrep"
+    ],
+    "applicability": [
+      "commercial_bank"
+    ],
+    "call_types": [
+      "collections"
+    ],
+    "effective_from": "2024-10-01",
+    "severity": "high",
+    "time_window": [
+      "08:00",
+      "19:00"
+    ],
+    "detection_type": "semantic",
+    "validated": true,
+    "notes": "Replaces the 2022 recovery-agents circular (RBI/2022-23/108, withdrawn). Not applicable to microfinance loans."
+  },
+  {
+    "rule_id": "RBI_NBFC_RBC25_100",
+    "regulator": "RBI",
+    "document": "NBFC - Responsible Business Conduct Directions, 2025",
+    "doc_number": "RBI/DOR/2025-26/362",
+    "source_file": "nbfc_rbc_2025.txt",
+    "paragraph": "100",
+    "requirement": "No intimidation, harassment, threats, anonymous or persistent calls, contacting family/friends about the debt, or calling for recovery before 8:00 a.m. or after 7:00 p.m.",
+    "source_quote": "calling the borrower before 8:00 a.m. and after 7:00 p.m. for recovery of overdue loans",
+    "categories": [
+      "calling_hours",
+      "coercion_pressure",
+      "identity_misrep"
+    ],
+    "applicability": [
+      "nbfc"
+    ],
+    "call_types": [
+      "collections"
+    ],
+    "effective_from": "2025-11-28",
+    "severity": "high",
+    "time_window": [
+      "08:00",
+      "19:00"
+    ],
+    "detection_type": "semantic",
+    "validated": true,
+    "notes": "Not applicable to microfinance loans."
+  },
+  {
+    "rule_id": "RBI_NBFC_RBC25_101_1",
+    "regulator": "RBI",
+    "document": "NBFC - Responsible Business Conduct Directions, 2025",
+    "doc_number": "RBI/DOR/2025-26/362",
+    "source_file": "nbfc_rbc_2025.txt",
+    "paragraph": "101(1)",
+    "requirement": "NBFCs may use only telemarketers registered under TRAI's guidelines for all promotional/telemarketing activity.",
+    "source_quote": "NBFCs shall engage only those telemarketers who are registered in terms of the guidelines issued by TRAI",
+    "categories": [],
+    "applicability": [
+      "nbfc"
+    ],
+    "call_types": [
+      "outbound_sales"
+    ],
+    "effective_from": "2025-11-28",
+    "severity": "medium",
+    "detection_type": "metadata",
+    "validated": true,
+    "notes": "Needs the telemarketer registration record, not visible in a transcript.",
+    "needs": "telemarketer registration record"
+  },
+  {
+    "rule_id": "TRAI_TCCCPR_CLI_140",
+    "regulator": "TRAI",
+    "document": "Telecom Commercial Communications Customer Preference Regulations, 2018 (consolidated to 21 May 2026)",
+    "doc_number": "TRAI/TCCCPR-2018 (6 of 2018)",
+    "source_file": "trai_tcccpr_consolidated_2026-05.txt",
+    "paragraph": "Schedule I, item 2 (Calling Line Identity)",
+    "requirement": "Promotional voice calls must be made from the 140-series numbering series (or another series directed by TRAI/DoT), not an ordinary mobile number.",
+    "source_quote": "from 140-level numbering series or any other numbering series directed by the Authority/DoT",
+    "categories": [],
+    "applicability": [
+      "commercial_bank",
+      "nbfc"
+    ],
+    "call_types": [
+      "outbound_sales"
+    ],
+    "effective_from": "2018-07-19",
+    "severity": "medium",
+    "number_prefixes": [
+      "140"
+    ],
+    "detection_type": "metadata",
+    "validated": true,
+    "notes": "Needs the calling number. Service/transactional calls by RBI-regulated entities use 1600 under the TRAI Direction of 19 Nov 2025."
+  }
+]

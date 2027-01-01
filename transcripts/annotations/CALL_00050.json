@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00050",
+  "synthetic": true,
+  "language": "English",
+  "institution": "AutoLend Direct (fictional NBFC)",
+  "institution_type": "NBFC",
+  "product": "Auto / Two-Wheeler Loan",
+  "call_type": "Collections",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 86,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "auto_loan",
+    "no_repossession_notice"
+  ],
+  "transcript_file": "calls/CALL_00050.txt",
+  "turn_count": 5,
+  "duration_seconds": 24,
+  "transcript": "[00:00] Agent: Mr. Joshi, your car is now in our yard.\n[00:04] Customer: What?! Someone drove off with my car from my office parking while I was in a meeting!\n[00:10] Agent: Yes, we keep a duplicate key from the dealer. Your loan was 2 EMIs behind so we repossessed it directly.\n[00:19] Customer: Where was the written repossession notice or opportunity to repay?\n[00:24] Agent: No prior notice is needed for vehicles. Pay the full loan balance of ₹4.8 lakh plus ₹25,000 parking fee within 3 days or we sell it.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "REPO_001",
+      "category": "Unlawful_Vehicle_Repossession",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "we keep a duplicate key from the dealer. Your loan was 2 EMIs behind so we repossessed it directly.",
+      "reason": "Forcible/clandestine repossession without prior written notice and due process violates RBI Fair Practices Code.",
+      "regulatory_reference": "RBI Fair Practices Code - Notice & Repossession Procedure"
+    }
+  ]
+}

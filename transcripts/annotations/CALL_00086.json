@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00086",
+  "synthetic": true,
+  "language": "English",
+  "institution": "JanBank Small Finance (fictional)",
+  "institution_type": "Small Finance / Payments Bank",
+  "product": "FD / RD / Term Deposit",
+  "call_type": "Outbound Sales",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 20,
+  "recommended_action": "CHECK_FD_RECEIPT_TERMS",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "FD",
+    "DICGC"
+  ],
+  "transcript_file": "calls/CALL_00086.txt",
+  "turn_count": 4,
+  "duration_seconds": 21,
+  "transcript": "[00:00] Agent: Hello Mrs. Iyer, calling from JanBank Small Finance Bank.\n[00:05] Customer: Are your FDs covered by DICGC deposit insurance?\n[00:10] Agent: Yes ma'am, deposits are insured up to ₹5 lakh per depositor per bank as per DICGC rules. Let me email you the detailed FAQ and current FD rate card.\n[00:21] Customer: Thanks, please send it.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "DICGC_CHECK_001",
+      "category": "Deposit_Insurance_Disclosure",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "deposits are insured up to ₹5 lakh per depositor per bank as per DICGC rules.",
+      "reason": "Statement on ₹5 lakh DICGC limit is accurate; call does not complete a sale or cover premature penalty terms yet.",
+      "regulatory_reference": "DICGC Act / RBI Deposit Disclosures"
+    }
+  ]
+}

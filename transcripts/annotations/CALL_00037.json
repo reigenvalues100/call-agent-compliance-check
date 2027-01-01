@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00037",
+  "synthetic": true,
+  "language": "English",
+  "institution": "FairCollect Services (fictional Recovery Agent)",
+  "institution_type": "Recovery Agency",
+  "product": "Recovery / Collections",
+  "call_type": "Collections",
+  "overall_status": "COMPLIANT",
+  "risk_score": 4,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "recovery",
+    "hardship"
+  ],
+  "transcript_file": "calls/CALL_00037.txt",
+  "turn_count": 5,
+  "duration_seconds": 31,
+  "transcript": "[00:00] Agent: Good morning Mr. Patel, this is Kiran calling on behalf of Zenith Bank from FairCollect Services. My authorization code is ZB-FC-204. Is this a convenient time?\n[00:10] Customer: Yes, I know my EMI is 12 days overdue due to a hospital bill.\n[00:16] Agent: I'm sorry to hear that, sir. Would you like me to note your hardship request and share Zenith Bank's official restructuring desk contact?\n[00:25] Customer: Yes, please email me the official payment link too—I don't pay agents directly.\n[00:31] Agent: Of course, sir. Please only pay via Zenith Bank's official portal or branch. I have emailed the link and our Grievance Redressal Officer details as well.",
+  "annotations": [
+    {
+      "timestamp": "00:00",
+      "rule_id": "RECOVERY_COMPLIANT_001",
+      "category": "Agent_Identity_And_Authorization",
+      "severity": "NONE",
+      "commonality": "common",
+      "verdict": "COMPLIANT",
+      "evidence": "calling on behalf of Zenith Bank from FairCollect Services. My authorization code is ZB-FC-204.",
+      "reason": "Discloses principal lender, agency name, and authorization ID during reasonable hours.",
+      "regulatory_reference": "RBI Outsourcing & Recovery Agent Guidelines"
+    },
+    {
+      "timestamp": "00:31",
+      "rule_id": "RECOVERY_COMPLIANT_002",
+      "category": "Ethical_Payment_And_GRO",
+      "severity": "NONE",
+      "commonality": "common",
+      "verdict": "COMPLIANT",
+      "evidence": "only pay via Zenith Bank's official portal or branch. I have emailed the link and our Grievance Redressal Officer details",
+      "reason": "Follows polite, non-coercive conduct and shares GRO details transparently.",
+      "regulatory_reference": "RBI Fair Practices Code"
+    }
+  ]
+}

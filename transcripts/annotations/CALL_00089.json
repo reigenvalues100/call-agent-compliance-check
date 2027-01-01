@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00089",
+  "synthetic": true,
+  "language": "English",
+  "institution": "Vardhman Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Savings / Salary Account",
+  "call_type": "Inbound Complaint",
+  "overall_status": "COMPLIANT",
+  "risk_score": 3,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "zero_liability",
+    "cyber_fraud"
+  ],
+  "transcript_file": "calls/CALL_00089.txt",
+  "turn_count": 5,
+  "duration_seconds": 28,
+  "transcript": "[00:00] Agent: Vardhman Bank 24x7 Fraud Desk, Aarav speaking.\n[00:04] Customer: An unauthorized ₹18,000 card transaction happened 30 minutes ago—I did not share any OTP.\n[00:11] Agent: I have immediately blocked your card and registered ticket FR-99812. Because you reported within 3 working days, your case qualifies for zero-liability investigation and shadow credit within 10 working days as per RBI norms.\n[00:24] Customer: Thank you—what if I also want to escalate if needed?\n[00:28] Agent: You'll receive SMS updates and our Principal Nodal Officer and RBI Ombudsman portal details in the confirmation email.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "FRAUD_COMPLIANT_001",
+      "category": "Zero_Liability_Protection",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "immediately blocked your card... qualifies for zero-liability investigation and shadow credit within 10 working days",
+      "reason": "Follows RBI zero-liability and 10-working-day shadow credit requirements accurately.",
+      "regulatory_reference": "RBI Unauthorised Electronic Banking Transactions Directions (2017)"
+    }
+  ]
+}

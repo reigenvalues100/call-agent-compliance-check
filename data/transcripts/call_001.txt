@@ -1,0 +1,53 @@
+[00:00] Agent: Hello, sir. Am I speaking with Amit Sharma?
+
+[00:05] Customer: Yes. Who is calling?
+
+[00:08] Agent: Sir, I am Rahul calling from the RBI-approved loan department. Your ₹5 lakh loan has already been approved. I just need to complete a few formalities.
+
+[00:17] Customer: Which company are you calling from?
+
+[00:20] Agent: We are the official loan department. We work directly with the bank. Don't worry, sir.
+
+[00:26] Customer: Okay. But I haven't applied for any loan.
+
+[00:30] Agent: Sir, you are eligible because of your banking history. This is a special pre-approved offer. If you don't accept today, your eligibility will expire.
+
+[00:40] Customer: What is the interest rate?
+
+[00:43] Agent: Only 9% per annum. Very low. Your EMI will be approximately ₹10,000.
+
+[00:49] Customer: Are there any additional charges?
+
+[00:52] Agent: Nothing significant, sir. Just standard formalities. We will explain everything after approval.
+
+[00:59] Customer: I don't want insurance. I only need the loan.
+
+[01:04] Agent: Sir, insurance is compulsory. Without the insurance policy, the loan cannot be disbursed. It is just ₹15,000, and it will be adjusted in your loan amount.
+
+[01:14] Customer: Will I receive ₹5 lakh in my account?
+
+[01:17] Agent: Yes, sir. You will get the full benefit of ₹5 lakh. These are internal adjustments.
+
+[01:23] Customer: I need to think about it.
+
+[01:26] Agent: Sir, there is no need to delay. If you don't confirm now, your credit score may be affected and the offer could be cancelled.
+
+[01:34] Customer: I am not comfortable sharing my details.
+
+[01:37] Agent: Sir, just tell me your OTP. I will complete the process. It is only for verification.
+
+[01:43] Customer: Why do you need my OTP?
+
+[01:46] Agent: It is a normal banking procedure. Please share it quickly.
+
+[01:51] Customer: No. I don't want this loan.
+
+[01:54] Agent: Sir, I have already initiated your application. You cannot cancel it now.
+
+[02:00] Customer: Please don't call me again.
+
+[02:03] Agent: Okay, sir. But our insurance department may contact you separately.
+
+[02:08] Customer: I said I don't want any calls.
+
+[02:11] Agent: Fine. Thank you.

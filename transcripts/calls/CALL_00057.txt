@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste Geeta didi, main Meena bol rahi hoon GraminVikas MFI se.
+[00:05] Customer: Didi, agar main ₹30,000 loan loon toh pehle mera household income check hoga?
+[00:12] Agent: Haan didi, hum aapki family income aur baaki sabhi EMI check karke hi loan dete hain taaki repayment burden 50% se zyada na ho. Hindi mein loan card bhi milega.
+[00:24] Customer: Aur jaldi band karne par charge?
+[00:28] Agent: Koi bhi prepayment penalty nahi hai didi, aap jab chahe bina charge ke band kar sakti hain.

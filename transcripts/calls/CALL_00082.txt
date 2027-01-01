@@ -1,0 +1,4 @@
+[00:00] Agent: Hi Kavita, calling from Prism Bank regarding your inquiry about child-education savings plans.
+[00:06] Customer: Do you have a guaranteed return option?
+[00:10] Agent: We have both participating endowment plans and market-linked ULIPs. Which would you like the brochure for?
+[00:18] Customer: Email me both brochures and I'll discuss with my husband.

@@ -1,0 +1,44 @@
+{
+  "call_id": "CALL_00030",
+  "synthetic": true,
+  "language": "English",
+  "institution": "CivicBank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 73,
+  "recommended_action": "MANUAL_REVIEW",
+  "scenario_tags": [
+    "uncommon",
+    "odd_hour_sales_call"
+  ],
+  "transcript_file": "calls/CALL_00030.txt",
+  "turn_count": 5,
+  "duration_seconds": 23,
+  "transcript": "[00:00] Agent: Good evening sir, sorry for calling at 10:15 PM! This is Rohan from CivicBank personal loans.\n[00:07] Customer: It's 10:15 at night! I'm asleep—why are you calling now?\n[00:12] Agent: Just wrapping up my month-end target, sir! Can we do a quick 5-minute loan login right now?\n[00:19] Customer: No! Stop calling me at night.\n[00:23] Agent: Okay okay, I'll try again at 6:30 AM tomorrow morning then.",
+  "annotations": [
+    {
+      "timestamp": "00:00",
+      "rule_id": "CALL_HOUR_001",
+      "category": "Permissible_Calling_Hours",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "sorry for calling at 10:15 PM! This is Rohan from CivicBank personal loans.",
+      "reason": "Unsolicited outbound sales calls outside standard daytime hours (typically 8 AM–7 PM) violate fair contact conduct.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions - Calling Hours"
+    },
+    {
+      "timestamp": "00:23",
+      "rule_id": "CALL_HOUR_002",
+      "category": "Ignoring_DND_And_Odd_Hours",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "I'll try again at 6:30 AM tomorrow morning then.",
+      "reason": "Proposes follow-up call again outside permissible hours despite customer's explicit refusal.",
+      "regulatory_reference": "RBI Fair Conduct & DND Rules"
+    }
+  ]
+}

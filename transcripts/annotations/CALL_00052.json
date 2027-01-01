@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00052",
+  "synthetic": true,
+  "language": "English",
+  "institution": "BrightFuture EduLoans (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Education Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "COMPLIANT",
+  "risk_score": 3,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "education_loan",
+    "KFS"
+  ],
+  "transcript_file": "calls/CALL_00052.txt",
+  "turn_count": 5,
+  "duration_seconds": 27,
+  "transcript": "[00:00] Agent: Hello Mr. Subramanian, this is Kavitha from BrightFuture Education Loans.\n[00:05] Customer: Does interest accrue during the study moratorium?\n[00:10] Agent: Yes sir, simple interest accrues during the course plus the 1-year grace period. We do not compound it during moratorium. Servicing it voluntarily during study also qualifies for a 1% interest concession.\n[00:23] Customer: Please share the full KFS and collateral options.\n[00:27] Agent: Sent to your email! Take your time comparing offers before signing.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "EDU_COMPLIANT_001",
+      "category": "Moratorium_Disclosure",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "simple interest accrues during the course plus the 1-year grace period. We do not compound it during moratorium.",
+      "reason": "Accurately discloses simple interest accrual and optional concession without misrepresentation.",
+      "regulatory_reference": "RBI Education Loan / KFS Directions"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00028",
+  "synthetic": true,
+  "language": "English",
+  "institution": "Nimbus FinTech (fictional LSP)",
+  "institution_type": "Digital Lending App / LSP",
+  "product": "Digital Lending App Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "COMPLIANT",
+  "risk_score": 4,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "digital_lending",
+    "KFS"
+  ],
+  "transcript_file": "calls/CALL_00028.txt",
+  "turn_count": 6,
+  "duration_seconds": 34,
+  "transcript": "[00:00] Agent: Hi Siddharth, this is Anjali from Nimbus FinTech, an LSP partnered with Vardhman NBFC.\n[00:06] Customer: Will you need access to my phone contacts?\n[00:10] Agent: No, sir. We never access contacts, call logs, or photo galleries—only one-time camera/mic access for Video KYC if you opt in.\n[00:19] Customer: And where does the loan money come from?\n[00:23] Agent: Directly from Vardhman NBFC's bank account into your verified bank account, with no intermediary pool account. You also get a 3-day cooling-off period to exit penalty-free.\n[00:34] Customer: That sounds transparent. Please share the KFS link.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "DL_COMPLIANT_001",
+      "category": "Data_Privacy",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "We never access contacts, call logs, or photo galleries—only one-time camera/mic access for Video KYC",
+      "reason": "Follows RBI digital lending data minimization rules.",
+      "regulatory_reference": "RBI Digital Lending Directions"
+    },
+    {
+      "timestamp": "00:23",
+      "rule_id": "DL_COMPLIANT_002",
+      "category": "Direct_Fund_Flow_And_Cooling_Off",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "Directly from Vardhman NBFC's bank account into your verified bank account... 3-day cooling-off period",
+      "reason": "Properly discloses RE identity, direct disbursal, and cooling-off period.",
+      "regulatory_reference": "RBI Digital Lending Directions"
+    }
+  ]
+}

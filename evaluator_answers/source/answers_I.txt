@@ -1,0 +1,100 @@
+I1|2|Measured changes are technical, not business: speaker error fell from 15.8 percent to 2.25 percent; rules reaching the judge rose from 52 to 100 percent; rulebook grew from 14 to 27 rules and from one regulator to three. No business outcome has changed because nothing is deployed.
+I2|3|Diarisation: (15.8 - 2.25) / 15.8 = 86 percent relative reduction (held-out DER telephony, 12 calls). Retrieval: share of 23 claim-mapped rules whose own passage was among the returned chunks, 12 of 23 versus 23 of 23. Both measured on the same fixed sets.
+I3|3|Relative for DER (86 percent), absolute for DER (13.5 percentage points); retrieval was 48 percentage points (relative 92 percent). I state both in the baseline file.
+I4|2|Each gain compares before and after on the same data with one change at a time (diarizer, follow-up retrieval). Causality inside that benchmark is fair; there is no causal claim about business outcomes.
+I5|2|For retrieval the rulebook also grew from 14 to 26 rules in the same period, so the 52 percent and 100 percent figures use the 26-rule set for both. The earlier 43 percent paragraph hit used a different test, so it is not comparable.
+I6|0|Nobody independent checked the figures.
+I7|0|No follow-up beyond one session.
+I8|3|Retrieval: coverage queries gained least (already 1.00); claim queries gained most. Compliance: Hinglish calls did better than English (F1 0.93 versus 0.75). Adding regulators changed overall F1 from 0.93 to 0.84 (a negative effect).
+I9|3|Adding 12 new TRAI and DPDP rules lowered precision from 0.87 to 0.72 and F1 from 0.93 to 0.84, because the labels do not cover those rules and the judge flags more.
+I10|3|A CPU-only, free-tool prototype that turns a call (audio or transcript) into a verdict citing RBI, TRAI and DPDP clauses, with recall 1.00 and precision 0.72 on 19 synthetic dev calls; no real calls, no test-split result.
+I11|3|I shaped the plan and built the pipeline: requirements and rulebook (27 rules with verified quotes), speech and diarisation, retrieval follow-up, the LangGraph agent with human review, the web page and the API, evaluation scripts and documentation. The project owner set the goals, supplied the dataset, chose the use case and reviewed outputs.
+I12|2|Sibling RAG project (hybrid search service) was reused; the dataset was supplied by the project owner; the later UI redesign was produced by a separate session and I fixed its layout bugs. Pretrained models are third-party (Whisper, ECAPA, gpt-oss).
+I13|2|Decisions I made on my own: replace pyannote with ECAPA plus clustering, keep the lexical reranker, add rule-specific follow-up retrieval, keep the test split unrun, and the Provisional verdict label.
+I14|3|The diarizer: 1.0 s windows with 0.25 s hop, ECAPA 192-dimension embeddings, Ward clustering into two speakers, median smoothing over 5 windows, word-level alignment, then an LLM chooses which speaker is the agent. I can explain each step and its failure at turn boundaries.
+I15|1|The rulebook with verified quotes, the evaluation harnesses, and the metadata checks. Bounded: much was produced with AI assistance under my direction.
+I16|1|No time log. Rough distribution from the project history: regulation reading and rulebook work and evaluation took more time than model code.
+I17|3|Underestimated: regulation research (finding originals, correcting dates) and CPU speech runs. A better estimate method would add time per document and per 15-call batch.
+I18|3|I used AI coding assistance for drafting code and documents. Verification: automated tests, reading outputs, checking each rule quote against the original text, and rerunning evaluations. I am responsible for all code and results.
+I19|3|Least known at the start: Indian telecom regulation (TRAI series) and speaker diarisation. Applied by reading the originals and measuring DER and WER.
+I20|1|I have no teammate. A reviewer would likely praise measurement discipline and honest limits, and criticise lack of real data and persistence.
+I21|3|It listens to the call, works out who spoke, finds the claims the salesperson made, looks up the exact rule that applies, decides if the claim breaks it, and gives the unsure ones to a person.
+I22|3|Whisper gives timestamps; ECAPA window embeddings are clustered agglomeratively (Ward) into two speakers and mapped onto words; an LLM labels roles; regexes mask PII; claims are extracted, retrieved against 27 rules by hybrid search plus per-rule follow-ups; a judge returns verdict, severity and confidence; deterministic checks handle hours and numbering; risk is a capped weighted sum; LangGraph pauses for review.
+I23|2|LangGraph compiles a state graph with nodes, a checkpointer and an interrupt that stores state and resumes with a command. The LLM client is a plain HTTP POST to Groq's OpenAI-compatible endpoint with throttling, cache and retries. I know the loop but did not read LangGraph's internals.
+I24|3|The DER formula: missed speech plus false alarm plus speaker confusion, divided by reference speech time, with a 0.25 s collar and the best mapping of speakers. WER: substitutions plus deletions plus insertions over reference words. Both fail on overlapped speech and on text normalisation choices.
+I25|2|Changed from defaults: diarizer windows and smoothing (tuned on four calls), temperature 0, 8000-token throttle, retrieval follow-up count. Effects measured on speech set and retrieval set.
+I26|3|I do not fully understand LangGraph's checkpoint internals and ECAPA's behaviour on short turns; I would study the source and test on short segments.
+I27|3|Removing the rule-specific follow-up drops rules reaching the judge from 100 percent to 52 percent. Removing the PII mask would send raw numbers to the LLM provider. Removing human review would leave high-severity flags unconfirmed.
+I28|2|Yes for WER: reference "pay five thousand" and hypothesis "pay five" is one deletion in three words, 33 percent. DER by hand for a short sample is possible but slower.
+I29|3|Often overstated: "agentic" for a fixed workflow, "AI compliance" for an unvalidated judge, and high F1 on synthetic data. I label mine as a workflow with a human gate.
+I30|2|Influences: the base RAG project (hybrid retrieval), the TRAI and RBI texts themselves, SpeechBrain ECAPA recipes, and the LangGraph interrupt pattern. I adapted them with per-rule retrieval and metadata checks.
+I31|3|Biggest failure: precision fell after adding regulators (0.87 to 0.72) and I did not yet fix it. Also, a retrieval design that silently missed half the rules until I measured it.
+I32|3|Early decision wrong: relying on a single retrieval query per claim. Evidence: only 52 percent of rules were found. Cost of change: one new function and one new test.
+I33|3|Did not work: MFCC diarizer (DER 15.8 percent), bge-small embeddings (no gain), MiniLM reranker (worse), bge-reranker-base (too slow), keyword-only judging (F1 0.24).
+I34|1|Never close to stopping; the time risk was the CPU-only constraint on neural retrieval.
+I35|3|A warning sign I missed: the 26-rule results used a dev set whose labels knew nothing of TRAI or DPDP, so the drop in precision was predictable. New check: label new rules before comparing.
+I36|2|Feedback that the UI was confusing led to a full redesign into an input-to-output flow; later I had to fix layout issues in the redesigned page.
+I37|2|Longest debug: layout where a hidden drawer covered a third of the page, caused by a missing hidden-attribute rule; found by taking screenshots and measuring the page.
+I38|3|Repeat: fixed dev and test split, measuring every change, and verifying quotes against originals.
+I39|3|Never again: evaluate a changed rulebook against labels written for the old one without noting it, and start features before persistence.
+I40|3|Early view: build a clever agent. Now: deterministic checks and measured retrieval carry the reliability; the LLM is one judged component.
+I41|1|One owner and an AI coding assistant; no team.
+I42|1|No design disagreement with a person. With the user the closest was pyannote versus embeddings plus clustering; the user preferred the latter and measurement confirmed it.
+I43|1|No domain expert was involved; I read the regulations myself.
+I44|2|Progress was reported in chat with a project log and baseline file listing what works and what does not.
+I45|3|I told the user when numbers fell (F1 0.93 to 0.84), that the pasted analysis had errors, and that metadata rules could not flag a call without inputs.
+I46|0|No one mentored.
+I47|0|No teammates.
+I48|0|Nothing delegated to people.
+I49|2|No release pressure; I kept the test split unrun, and the verdict labelled Provisional.
+I50|2|When nobody owned the rules for new regulators, I added them with verified quotes and noted them as not human validated.
+I51|0|No real people used it beyond the owner. I cannot claim real usage.
+I52|3|Possible causes of looking too good: synthetic scripted calls with obvious violations, labels from the same source, small sample (19), tuning on dev, recall 1.00 maybe by over-flagging. Precision of 0.72 and macro-F1 of 0.41 show the weakness.
+I53|2|It is partly an LLM wrapper, but the value is in verified rulebook, retrieval design, deterministic checks, speech pipeline, human gate and evaluation. The judge itself is an off-the-shelf model.
+I54|3|Added over a tutorial: real regulations read and corrected, speaker diarisation with measured DER, metadata checks and honest skipped-check reporting, measured retrieval experiments, a split dev and test design, and 46 tests.
+I55|3|Small sample means the numbers are indicative only. The result should hold in direction (recall high, precision moderate) but not in value. Next validation: 100-plus labelled calls and the test split.
+I56|3|Excluded: collections and inbound calls from the compliance evaluation (scope outbound sales), Hinglish audio, and the test split. Failed experiments are reported.
+I57|3|Least sure: precision of 0.72 (n=19) and the 100 percent retrieval figure, which depends on how the follow-up and test are defined (rule-specific query shares the rule's wording).
+I58|2|With a stronger baseline (a good keyword and regex pack tuned on dev) the gain over keywords would probably shrink from 0.24 versus 0.84; not tested.
+I59|3|They would attack: synthetic data, no real users, unrun test split, precision, single-user design and no security.
+I60|3|Evidence that would change my conclusion: test-split precision below 0.6 or recall below 0.9, or poor results on real or noisy calls.
+I61|3|Compliance teams cannot listen to every sales call, so breaches go unseen. I built a prototype that turns audio or a transcript into a verdict citing the exact RBI, TRAI or DPDP clause, flags the doubtful items for a person, and says what it could not check. On 19 synthetic dev calls it caught every violation but 28 percent of flags were false. It needs real calls and persistence before any pilot.
+I62|3|A CPU-only tool that checks sales calls against Indian regulations, citing the exact rule and sending doubtful cases to a human.
+I63|3|The main risk: it may wrongly clear or wrongly accuse. We reduce that with a human review of serious flags, exact rule quotes, and a visible list of what was not checked.
+I64|2|The pipeline flow: audio, ASR, diarisation, roles, masking, claims, rules plus retrieval, judge, risk, human review, report.
+I65|2|The retrieval chart: 52 percent of needed rules reached the judge with one query, 100 percent with the follow-up. The diarisation drop from 15.8 to 2.25 percent is a second.
+I66|1|Not applicable; there are no stakeholders asking questions. I expect: why not just keywords and how many false flags.
+I67|2|Own it, show the exact quote that caused the flag, correct the finding, and offer a route to a human review.
+I68|2|The word agentic and the acronym DER confused readers. I replaced them with workflow with a human review step and speaker error rate.
+I69|2|Left out in a short talk: speech tuning details, the dataset construction, the UI redesign.
+I70|3|Weakest point: precision 0.72 on synthetic data and no unseen test, so the system is not proven for real calls.
+I71|3|Finish: label TRAI and DPDP cases, tune the judge on dev for precision, run the test split once, write up results; persistence next.
+I72|2|If the regulation sources vanished, the rulebook and corpus texts are saved locally, so the system still works. For call data, I would revert to synthetic data.
+I73|3|Explain that 100 percent accuracy is not achievable; define error costs, add a human review for uncertain cases, and set measurable targets (recall at least 0.95, precision at least 0.8).
+I74|3|I would refuse to hide it, escalate if needed, and offer wording such as "validated on synthetic calls only".
+I75|3|Not automatically. Run the dev set and speech tests with the new model, compare cost and latency, keep the old one available for rollback.
+I76|2|Measure outcomes (time saved, breaches found) over a fixed period, then decide.
+I77|2|Investigate the mismatch: review the flags users reject, and perhaps change the metric to include reviewer effort.
+I78|3|My baseline is the keyword rules; the LLM beat them (0.84 versus 0.24). If it did not, I would run one bounded test combining both and otherwise stop.
+I79|3|Use the two months to label data, write tests, and prepare security and privacy documents without processing real customer calls.
+I80|3|Accuracy, because a missed breach is more harmful than latency; the work is offline review, not live.
+I81|2|Telecom, insurance and fintech call compliance, and any domain with checklists and regulations, but each needs its own rulebook and tests.
+I82|3|Needed for banking: real call data with lawful basis, expert-validated labels, language coverage (Hindi and others), security and privacy controls, an audit trail and legal sign-off of every rule.
+I83|3|Reusable: speech pipeline, retrieval service, evaluation harness, human gate. Specific: the rules, claim types and the metadata checks.
+I84|3|Label 100 calls with an expert and re-run dev with TRAI and DPDP labels; hypothesis: precision rises above 0.8 without losing recall.
+I85|3|Not to be automated: penalising agents or closing complaints without review.
+I86|2|Hand over the README, project log, baseline file, tests and a walk-through. Persistence and security would have to be done first.
+I87|2|A model provider offering built-in call compliance, or a regulation change such as TRAI series rules changing again.
+I88|1|Possibly the rulebook method and the evaluation results, but only after removing anything sensitive; rights over the dataset need to be confirmed.
+I89|2|Production engineering (queues, persistence, observability) and real speech evaluation in Indian languages.
+I90|2|A pilot with a compliance team reviewing real English calls, a persistent system, per-reviewer metrics, and a test-split result published.
+I91|3|The measurement discipline and the regulatory grounding: every rule quote is verified against the original text, and each claim of improvement has a result file.
+I92|3|No real data, precision 0.72, in-memory state. It remains because it needs time, labels and users that a one-person prototype lacks.
+I93|3|Proof of concept. It has one user, synthetic data, and no controls for production.
+I94|3|About 5 out of 10 as a proof of concept (7 for engineering hygiene and honesty, 3 for business evidence). Missing for a 10: real calls, expert labels, test results, persistence, security, and a user pilot.
+I95|3|Compliance is mostly about proof: reviewers need the exact quote and the reason, and what the system could not check matters as much as what it flagged.
+I96|3|Measure each stage, change one thing at a time, keep a test set untouched, and prefer deterministic checks over the LLM where possible.
+I97|3|Replacing pyannote with ECAPA embeddings plus clustering: it made the speech stage work on CPU with 2.25 percent DER. Second: the retrieval follow-up (52 to 100 percent).
+I98|2|Did not ask: how would you protect real customer audio sent to a third-party provider? The answer today is that it is not protected enough for real data.
+I99|3|It has not been shown to work on real calls and its precision means one in four flags is wrong; remedy: a pilot with expert-labelled real calls before any decision.
+I100|3|Approve a bounded pilot: verified regulatory grounding, a working pipeline, honest metrics, near-zero cost. Remaining risk: synthetic data and one-user design. Request: 100 expert-labelled calls and two months to add persistence and test on real English calls.

@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00006",
+  "synthetic": true,
+  "language": "English",
+  "institution": "CrestCard Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Credit Card",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 90,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "unsolicited_card",
+    "consent"
+  ],
+  "transcript_file": "calls/CALL_00006.txt",
+  "turn_count": 5,
+  "duration_seconds": 27,
+  "transcript": "[00:00] Agent: Hello Mr. Nair, this is Arjun from CrestCard Bank.\n[00:04] Customer: Hi, I received a Platinum credit card by courier today. I never applied for one.\n[00:11] Agent: Congratulations, sir! We upgraded eligible salary account holders automatically. I have already activated it on our end with an annual fee of ₹2,999.\n[00:22] Customer: I did not give consent for any card or ₹2,999 fee!\n[00:27] Agent: Sir, just keep it for one year and use it once. If you cancel now, ₹1,500 closure charges will apply.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "CC_UNSOLICITED_001",
+      "category": "Unsolicited_Credit_Card",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "We upgraded eligible salary account holders automatically. I have already activated it on our end with an annual fee of ₹2,999.",
+      "reason": "Issuing and activating an unsolicited credit card without explicit written/digital consent is strictly prohibited.",
+      "regulatory_reference": "RBI Master Direction - Credit Card and Debit Card Directions"
+    },
+    {
+      "timestamp": "00:27",
+      "rule_id": "CC_UNSOLICITED_002",
+      "category": "False_Closure_Charge",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "If you cancel now, ₹1,500 closure charges will apply.",
+      "reason": "Bank must reverse all charges without fee and pay penalty equal to twice the reversed charges on unsolicited activated cards.",
+      "regulatory_reference": "RBI Credit Card Directions - Unsolicited Card Penalty"
+    }
+  ]
+}

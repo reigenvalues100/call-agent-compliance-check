@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00072",
+  "synthetic": true,
+  "language": "English",
+  "institution": "CityVault Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Savings / Salary Account",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 88,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "cyber_fraud",
+    "zero_liability"
+  ],
+  "transcript_file": "calls/CALL_00072.txt",
+  "turn_count": 5,
+  "duration_seconds": 29,
+  "transcript": "[00:00] Agent: CityVault helpline, Manoj speaking.\n[00:04] Customer: An unauthorized ₹65,000 transaction just happened on my debit card 2 hours ago—I never shared any OTP! Please block the card and log zero-liability fraud.\n[00:14] Agent: Sir, I'll block the card, but you still have to bear the ₹65,000 loss because our bank doesn't refund cyber fraud anymore.\n[00:22] Customer: Under RBI rules, if I report within 3 working days and wasn't negligent, isn't my liability zero?\n[00:29] Agent: No sir, refund happens only after the police catch the hacker—could take 5 years.",
+  "annotations": [
+    {
+      "timestamp": "00:14",
+      "rule_id": "FRAUD_LIAB_001",
+      "category": "Denial_Of_Zero_Liability_Protection",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "you still have to bear the ₹65,000 loss because our bank doesn't refund cyber fraud anymore.",
+      "reason": "Denies RBI's mandatory zero-liability protection for unauthorized third-party electronic transactions reported within 3 working days.",
+      "regulatory_reference": "RBI Customer Protection - Limiting Liability in Unauthorised Electronic Banking Transactions (2017)"
+    },
+    {
+      "timestamp": "00:29",
+      "rule_id": "FRAUD_LIAB_002",
+      "category": "Shadow_Reversal_Denial",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "refund happens only after the police catch the hacker—could take 5 years.",
+      "reason": "Banks must provide shadow reversal within 10 working days of notification rather than delaying pending police recovery.",
+      "regulatory_reference": "RBI Unauthorised Electronic Banking Transactions - 10 Working Days Shadow Reversal"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[00:00] Agent: Good morning Mr. Reddy, GoldSafe branch support here.
+[00:04] Customer: If I pledge 50 grams of 22-carat gold, how do you calculate the loan amount and release time?
+[00:11] Agent: Our assayer tests purity right in front of you and provides a signed valuation certificate. We lend within RBI's LTV ceiling, and your gold is released immediately upon full repayment—maximum within 30 days under any exceptional delay, or ₹5,000/day compensation applies.
+[00:28] Customer: And can I get the pledge receipt in Telugu?
+[00:32] Agent: Yes sir, we issue the pledge agreement and KFS in Telugu, English, or Hindi as per your preference.

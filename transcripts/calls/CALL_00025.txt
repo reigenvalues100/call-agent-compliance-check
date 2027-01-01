@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Mr. Kapoor, calling from ClearLend about your ₹25 lakh LAP application.
+[00:06] Customer: What tentative rate are we looking at?
+[00:09] Agent: Indicative rates start around 10.5% floating, depending on property valuation and bureau score.
+[00:17] Customer: What about processing and legal fees?
+[00:21] Agent: They vary by location and legal vendor; your relationship manager will share the exact schedule in the sanction letter.

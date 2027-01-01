@@ -1,0 +1,35 @@
+{
+  "call_id": "CALL_00021",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "BharatCard Finance (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Credit Card",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 83,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "TC06",
+    "common",
+    "consent",
+    "no_explanation"
+  ],
+  "transcript_file": "calls/CALL_00021.txt",
+  "turn_count": 5,
+  "duration_seconds": 19,
+  "transcript": "[00:00] Agent: Hello madam, BharatCard se Mohit. Aapko free upgrade mil raha hai.\n[00:05] Customer: Isme charges aur terms kya hain?\n[00:08] Agent: Madam, woh sab SMS link mein hoga, abhi bas 'Haan' bol do recording ke liye taaki hum card issue kar dein.\n[00:16] Customer: Par pehle fee batao.\n[00:19] Agent: Bas ek baar 'Yes I agree' bol do madam, main phir terms samjhaunga. Jaldi karo line drop ho jayegi.",
+  "annotations": [
+    {
+      "timestamp": "00:08",
+      "rule_id": "CONSENT_001",
+      "category": "Inadequate_Consent",
+      "severity": "HIGH",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "abhi bas 'Haan' bol do recording ke liye taaki hum card issue kar dein.",
+      "reason": "Attempts to capture verbal consent before disclosing fees, interest, or key terms.",
+      "regulatory_reference": "RBI Credit Card Directions / Responsible Business Conduct"
+    }
+  ]
+}

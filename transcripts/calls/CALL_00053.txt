@@ -1,0 +1,5 @@
+[00:00] Agent: Hi Tanvi, calling from ZeroPay support.
+[00:04] Customer: I saw ₹2,999 auto-debited from my bank account yesterday with zero prior SMS alert!
+[00:11] Agent: Yes ma'am, we set up a recurring e-mandate automatically when you clicked Next on the checkout banner, and we skip the 24-hour pre-debit reminder to save SMS costs.
+[00:22] Customer: I never authorized recurring debits—please cancel it.
+[00:27] Agent: You can't cancel the e-mandate yourself; it stays locked for 12 months.

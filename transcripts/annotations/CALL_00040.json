@@ -1,0 +1,46 @@
+{
+  "call_id": "CALL_00040",
+  "synthetic": true,
+  "language": "English",
+  "institution": "GraminSathi MFI (fictional NBFC-MFI)",
+  "institution_type": "Microfinance Institution",
+  "product": "Microfinance Loan",
+  "call_type": "Field Follow-up Call",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 89,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "microfinance",
+    "prepayment_penalty",
+    "loan_card"
+  ],
+  "transcript_file": "calls/CALL_00040.txt",
+  "turn_count": 5,
+  "duration_seconds": 26,
+  "transcript": "[00:00] Agent: Hello Sunita didi, GraminSathi field officer Vijay speaking.\n[00:05] Customer: Bhaiya, mere paas paisa aa gaya hai, main apna ₹40,000 JLG loan poora band karna chahti hoon.\n[00:12] Agent: Didi, beech mein band karogi toh 4% prepayment penalty deni padegi—RBI ne sirf home loans pe maaf kiya hai.\n[00:21] Customer: Aur mujhe loan card bhi nahi diya tha pichhli meeting mein.\n[00:26] Agent: Loan card sabko nahi milta, bas mere group diary mein sign kar dena.",
+  "annotations": [
+    {
+      "timestamp": "00:12",
+      "rule_id": "MFI_PREPAY_001",
+      "category": "Illegal_MFI_Prepayment_Penalty",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "beech mein band karogi toh 4% prepayment penalty deni padegi",
+      "reason": "Microfinance borrowers have the right to prepay loans at any time with zero prepayment/foreclosure penalty.",
+      "regulatory_reference": "RBI Master Direction - Regulatory Framework for Microfinance Loans"
+    },
+    {
+      "timestamp": "00:26",
+      "rule_id": "MFI_CARD_001",
+      "category": "Loan_Card_Denial",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "Loan card sabko nahi milta, bas mere group diary mein sign kar dena.",
+      "reason": "NBFC-MFIs must issue standardized loan cards in vernacular language detailing all charges and repayment schedules.",
+      "regulatory_reference": "RBI Microfinance Directions - Standardized Loan Card"
+    }
+  ]
+}

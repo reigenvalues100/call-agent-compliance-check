@@ -1,0 +1,35 @@
+{
+  "call_id": "CALL_00041",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "Samriddhi MFI (fictional NBFC-MFI)",
+  "institution_type": "Microfinance Institution",
+  "product": "Microfinance Loan",
+  "call_type": "Collections",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 90,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "microfinance",
+    "public_humiliation",
+    "group_coercion"
+  ],
+  "transcript_file": "calls/CALL_00041.txt",
+  "turn_count": 5,
+  "duration_seconds": 26,
+  "transcript": "[00:00] Agent: Hello Kamala ji, aaj center meeting mein aap nahi aayi, ₹1,450 installment pending hai.\n[00:07] Customer: Sir, mere bete ko fever tha, main Friday tak bhar doongi.\n[00:12] Agent: Friday tak ruke toh main baaki 8 group women ke ghar pe postar chipka doonga aur aapka naam mandir ke loudspeaker par bolunga.\n[00:22] Customer: Aisa mat kijiye sir, bahut beizzti hogi!\n[00:26] Agent: Toh aaj sham 5 baje tak cash collect karwane kisi ko bhej raha hoon, interest double karke.",
+  "annotations": [
+    {
+      "timestamp": "00:12",
+      "rule_id": "MFI_RECOVERY_001",
+      "category": "Public_Humiliation_Threat",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "baaki 8 group women ke ghar pe postar chipka doonga aur aapka naam mandir ke loudspeaker par bolunga",
+      "reason": "Public shaming, intimidation, and coercive recovery tactics are strictly banned in microfinance.",
+      "regulatory_reference": "RBI Microfinance Fair Practices Code - Non-Coercive Recovery"
+    }
+  ]
+}

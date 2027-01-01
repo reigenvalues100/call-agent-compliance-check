@@ -1,0 +1,5 @@
+[00:00] Agent: Hello, am I speaking with Mr. Arjun Mehta?
+[00:04] Customer: Yes, quickly tell me the rate. I'm heading into a meeting.
+[00:08] Agent: It's 12.5% per annum for a ₹3 lakh personal loan, subject to eligibility.
+[00:14] Customer: Okay, email me the breakdown and call after 6 PM.
+[00:18] Agent: Sure, I will send the documents to your registered email right away.

@@ -1,0 +1,5 @@
+[00:00] Agent: Hello, aap Rahul ki mummy bol rahi ho? Main uske bike loan ke baare mein baat kar raha hoon.
+[00:07] Customer: Haan beta, par Rahul abhi ICU mein admitted hai.
+[00:12] Agent: ICU mein hai toh kya hua? Loan ka EMI ₹6,400 aaj sham tak bharo—aap guarantor bhi nahi ho par maa ho toh aapko bharna padega, warna hospital bill ke paise se hum recovery nikalenge.
+[00:25] Customer: Mere paas koi paisa nahi hai, please kal baat karo.
+[00:29] Agent: Kal nahi, abhi har 15 minute mein call karunga jab tak payment na aa jaye.

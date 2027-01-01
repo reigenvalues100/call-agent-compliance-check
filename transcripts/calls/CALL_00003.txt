@@ -1,0 +1,10 @@
+[00:00] Agent: Good morning, am I speaking with Ms. Ananya Iyer?
+[00:04] Customer: Yes, who is this?
+[00:07] Agent: Ms. Iyer, I am Karthik calling from MetroTrust Bank's retail lending team, calling about an optional personal loan offer. Is this a convenient time?
+[00:15] Customer: Yes, go ahead briefly.
+[00:18] Agent: Based on your eligibility, you may apply for up to ₹4 lakh subject to credit approval. Interest rates start at 11.75% per annum reducing balance, and processing fee is 1.5% plus GST.
+[00:31] Customer: Do I have to buy insurance with it?
+[00:34] Agent: No, ma'am. Insurance is completely optional and does not affect loan approval or disbursement.
+[00:40] Customer: Can I review the details first?
+[00:43] Agent: Absolutely. I will email the Key Fact Statement showing the full APR, repayment schedule, and your cooling-off period. Please decide at your convenience.
+[00:54] Customer: Thank you, please send the email.

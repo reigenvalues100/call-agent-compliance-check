@@ -1,0 +1,5 @@
+[00:00] Agent: Sir, main RBI grievance cell aur HDFC loan desk se ek saath call kar raha hoon.
+[00:06] Customer: Wrong call—mujhe koi loan nahi chahiye, DND pe hoon.
+[00:11] Agent: Sir, hum log bank ke direct agent hain toh DND humpe apply nahi hota. Kal subah 11 baje phir call karunga.
+[00:20] Customer: Please don't call again!
+[00:24] Agent: Okay sir, 2 minute mein mera senior doosre number se call karega.

@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Arjun! Screen par laal countdown timer chal raha hai—04:59 bache hain aapke ₹50,000 loan ke liye.
+[00:08] Customer: Itni jaldi kyun? Mujhe KFS padhna hai.
+[00:12] Agent: Padhne ka time nahi hai bhai, 5 minute mein timer khatam hua toh offer gaya aur dobara apply karne pe ₹1,000 penalty lagegi!
+[00:22] Customer: Kya ye timer reset hota hai?
+[00:26] Agent: Haha woh sab marketing ke liye hai, par abhi jaldi Accept dabao taaki mera target poora ho.

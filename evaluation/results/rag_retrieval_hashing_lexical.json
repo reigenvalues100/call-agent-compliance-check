@@ -1,0 +1,224 @@
+{
+  "summary": {
+    "rules": 26,
+    "coverage": {
+      "hit@1": 0.923,
+      "hit@3": 1.0,
+      "hit@5": 1.0,
+      "mrr": 0.962,
+      "n": 26
+    },
+    "requirement": {
+      "hit@1": 0.769,
+      "hit@3": 0.962,
+      "hit@5": 0.962,
+      "mrr": 0.859,
+      "n": 26
+    },
+    "claim_hint": {
+      "hit@1": 0.391,
+      "hit@3": 0.478,
+      "hit@5": 0.522,
+      "mrr": 0.446,
+      "n": 23
+    }
+  },
+  "by_regulator": {
+    "MeitY": {
+      "n": 3,
+      "requirement_hit@3": 1.0
+    },
+    "RBI": {
+      "n": 17,
+      "requirement_hit@3": 1.0
+    },
+    "TRAI": {
+      "n": 6,
+      "requirement_hit@3": 0.833
+    }
+  },
+  "per_rule": [
+    {
+      "rule_id": "RBI_CB_AM2_85G",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": 1
+    },
+    {
+      "rule_id": "RBI_CB_AM2_85L",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": 4
+    },
+    {
+      "rule_id": "RBI_CB_AM2_85N_1",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "RBI_CB_AM2_85N_4",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": 1
+    },
+    {
+      "rule_id": "RBI_CB_AM2_85N_9",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": 1
+    },
+    {
+      "rule_id": "RBI_CB_AM2_85N_10",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": 1
+    },
+    {
+      "rule_id": "RBI_CB_AM2_85O",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": 1
+    },
+    {
+      "rule_id": "RBI_CB_AM2_85V",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 2,
+      "claim_hint": 1
+    },
+    {
+      "rule_id": "RBI_CB_AM2_85W",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": 1
+    },
+    {
+      "rule_id": "RBI_CB_RBC25_348_1",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "RBI_CB_RBC25_348_5",
+      "regulator": "RBI",
+      "coverage": 2,
+      "requirement": 2,
+      "claim_hint": 2
+    },
+    {
+      "rule_id": "RBI_NBFC_RBC25_29_1",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "RBI_NBFC_RBC25_29_5",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": 1
+    },
+    {
+      "rule_id": "RBI_NBFC_RBC25_98",
+      "regulator": "RBI",
+      "coverage": 2,
+      "requirement": 2,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "TRAI_TCCCPR_TIMEBAND",
+      "regulator": "TRAI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "TRAI_TCCCPR_PROMO_MIXED",
+      "regulator": "TRAI",
+      "coverage": 1,
+      "requirement": 2,
+      "claim_hint": 1
+    },
+    {
+      "rule_id": "TRAI_TCCCPR_PROMO_DELIVERY",
+      "regulator": "TRAI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": 2
+    },
+    {
+      "rule_id": "TRAI_TCCCPR_EXPLICIT_CONSENT",
+      "regulator": "TRAI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "TRAI_DIR_1600_BANKS",
+      "regulator": "TRAI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "TRAI_DIR_1600_NBFC",
+      "regulator": "TRAI",
+      "coverage": 1,
+      "requirement": null,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "DPDP_ACT_6_1",
+      "regulator": "MeitY",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "DPDP_ACT_5_1",
+      "regulator": "MeitY",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "DPDP_ACT_6_4",
+      "regulator": "MeitY",
+      "coverage": 1,
+      "requirement": 3,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "RBI_CB_RBC25_445",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "RBI_NBFC_RBC25_100",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": null
+    },
+    {
+      "rule_id": "RBI_NBFC_RBC25_101_1",
+      "regulator": "RBI",
+      "coverage": 1,
+      "requirement": 1,
+      "claim_hint": null
+    }
+  ]
+}

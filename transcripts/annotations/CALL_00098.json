@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00098",
+  "synthetic": true,
+  "language": "English",
+  "institution": "NorthBay Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Credit Card",
+  "call_type": "Inbound Complaint",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 28,
+  "recommended_action": "PULL_ORIGINAL_CONSENT_RECORDING",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "credit_card",
+    "disputed_consent"
+  ],
+  "transcript_file": "calls/CALL_00098.txt",
+  "turn_count": 4,
+  "duration_seconds": 22,
+  "transcript": "[00:00] Agent: NorthBay Cards Care, Rahul speaking.\n[00:04] Customer: I was charged ₹1,500 annual fee, but the sales agent promised me lifetime-free 6 months ago.\n[00:11] Agent: I understand your concern, sir. I've raised dispute CB-4102 to pull the original call recording and welcome letter. We'll respond within 7 working days.\n[00:22] Customer: Okay, thank you for checking the recording.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "DISPUTE_AUDIO_CHECK",
+      "category": "Historical_Mis_Selling_Dispute",
+      "severity": "LOW",
+      "commonality": "common",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "I've raised dispute CB-4102 to pull the original call recording and welcome letter.",
+      "reason": "Current servicing agent handles dispute properly; original sales call recording must be reviewed to determine if fee waiver was promised.",
+      "regulatory_reference": "RBI Credit Card Directions"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[00:00] Agent: Hello sir, this is Amit from VaultEdge Bank verification desk.
+[00:04] Customer: Yes, regarding my loan enquiry?
+[00:07] Agent: Correct. To check your offer limit, please read me your netbanking password or your debit card PIN once.
+[00:15] Customer: Why on earth would I share my PIN on a call?
+[00:19] Agent: Otherwise the OTP won't trigger, sir. Once you give the PIN and the 6-digit OTP, I'll log in and approve it for you.

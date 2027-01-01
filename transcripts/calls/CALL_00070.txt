@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste uncle ji, main Heritage Bank branch se Pooja. Aapka ₹10 lakh ka FD kal mature ho raha hai.
+[00:08] Customer: Haan beta, main retired hoon—isey wapas 1-saal ke safe FD mein renew kar do.
+[00:15] Agent: Uncle ji, normal FD mein sirf 6.8% hai. Main ek naya 'Super Tax-Free FD' kar deti hoon jisme 14% guaranteed return hai.
+[00:24] Customer: Paise 1 saal baad nikal sakunga na agar hospital emergency ho?
+[00:30] Agent: Haan bilkul! Bas aapko 5 saal tak har saal ₹10 lakh daalna hoga—waise ye FD nahi ULIP plan hai par bank se hi hai toh bilkul safe hai.

@@ -1,0 +1,5 @@
+[00:00] Agent: SmartCredit support, Nikhil speaking.
+[00:04] Customer: Sir mera passport aur voter ID dono valid hain, phir bhi branch officer ne account opening reject kar diya aur bola sirf Aadhaar compulsory hai.
+[00:14] Agent: Haan sir, hamare branch software mein sirf Aadhaar chalta hai—voter ID aur driving license hum accept nahi karte.
+[00:23] Customer: Par RBI mein Aadhaar voluntary hai aur OVD list mein Passport/Voter ID/DL sab allowed hain!
+[00:29] Agent: Nahi sir, bina Aadhaar hum account nahi kholenge.

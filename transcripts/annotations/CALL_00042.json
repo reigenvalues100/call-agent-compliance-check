@@ -1,0 +1,35 @@
+{
+  "call_id": "CALL_00042",
+  "synthetic": true,
+  "language": "English",
+  "institution": "DriveEasy AutoFin (fictional NBFC)",
+  "institution_type": "NBFC",
+  "product": "Auto / Two-Wheeler Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 82,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "common",
+    "uncommon",
+    "compulsory_bundling",
+    "auto_loan"
+  ],
+  "transcript_file": "calls/CALL_00042.txt",
+  "turn_count": 5,
+  "duration_seconds": 24,
+  "transcript": "[00:00] Agent: Hello Mr. Bhatia, calling from DriveEasy AutoFin regarding your scooter loan.\n[00:05] Customer: I saw ₹1.15 lakh on-road, why is the loan amount ₹1.27 lakh?\n[00:11] Agent: We added ₹6,500 extended warranty, ₹3,500 accessories pack, and ₹2,000 personal accident cover automatically.\n[00:20] Customer: I don't want any of those three add-ons!\n[00:24] Agent: Sorry sir, our dealer tie-up makes all three compulsory to get the 11% rate. If you remove them, we cancel the sanction.",
+  "annotations": [
+    {
+      "timestamp": "00:24",
+      "rule_id": "MISSELLING_002",
+      "category": "Compulsory_Bundling",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "our dealer tie-up makes all three compulsory to get the 11% rate. If you remove them, we cancel the sanction.",
+      "reason": "Tying loan sanction to optional warranty, accessories, and insurance violates anti-bundling rules.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "call_id": "CALL_00047",
+  "synthetic": true,
+  "language": "English",
+  "institution": "GoldSafe NBFC (fictional)",
+  "institution_type": "NBFC",
+  "product": "Gold Loan",
+  "call_type": "Inbound Inquiry",
+  "overall_status": "COMPLIANT",
+  "risk_score": 3,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "gold_loan"
+  ],
+  "transcript_file": "calls/CALL_00047.txt",
+  "turn_count": 5,
+  "duration_seconds": 32,
+  "transcript": "[00:00] Agent: Good morning Mr. Reddy, GoldSafe branch support here.\n[00:04] Customer: If I pledge 50 grams of 22-carat gold, how do you calculate the loan amount and release time?\n[00:11] Agent: Our assayer tests purity right in front of you and provides a signed valuation certificate. We lend within RBI's LTV ceiling, and your gold is released immediately upon full repayment—maximum within 30 days under any exceptional delay, or ₹5,000/day compensation applies.\n[00:28] Customer: And can I get the pledge receipt in Telugu?\n[00:32] Agent: Yes sir, we issue the pledge agreement and KFS in Telugu, English, or Hindi as per your preference.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "GOLD_COMPLIANT_001",
+      "category": "Valuation_And_Release_Disclosure",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "assayer tests purity right in front of you and provides a signed valuation certificate... maximum within 30 days",
+      "reason": "Communicates transparent assaying, LTV compliance, and release timelines accurately.",
+      "regulatory_reference": "RBI Gold Loan & Responsible Lending Conduct Directions"
+    },
+    {
+      "timestamp": "00:32",
+      "rule_id": "VERNACULAR_COMPLIANT",
+      "category": "Vernacular_Disclosure",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "issue the pledge agreement and KFS in Telugu, English, or Hindi as per your preference.",
+      "reason": "Proactively honors vernacular disclosure mandate.",
+      "regulatory_reference": "RBI Fair Practices Code"
+    }
+  ]
+}

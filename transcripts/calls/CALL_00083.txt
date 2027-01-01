@@ -1,0 +1,5 @@
+[00:00] Agent: PrimeBank servicing, Deepa speaking.
+[00:04] Customer: My savings account balance dropped from ₹0 to minus ₹2,350 because of minimum balance penalties!
+[00:12] Agent: Yes sir, every quarter we keep deducting ₹590 until it hits minus ₹5,000, so next time you deposit money it gets swallowed first.
+[00:22] Customer: Isn't taking a savings account balance negative for non-maintenance banned by RBI?
+[00:27] Agent: No sir, negative balance penalty is completely allowed in our bank.

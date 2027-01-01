@@ -1,0 +1,33 @@
+{
+  "call_id": "CALL_00023",
+  "synthetic": true,
+  "language": "English",
+  "institution": "SafeCredit NBFC (fictional)",
+  "institution_type": "NBFC",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 15,
+  "recommended_action": "NO_VIOLATION_DETECTED_REVIEW_AUDIO",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "disconnected_call"
+  ],
+  "transcript_file": "calls/CALL_00023.txt",
+  "turn_count": 5,
+  "duration_seconds": 17,
+  "transcript": "[00:00] Agent: Good morning, am I speaking with Ms. Ritu Sharma?\n[00:04] Customer: Yes, hi.\n[00:07] Agent: I am calling from SafeCredit NBFC regarding your inquiry for a personal loan.\n[00:12] Customer: Sorry, I am entering an elevator—hello? Can you hear me?\n[00:17] Agent: Hello ma'am? I will call you back later when you have signal.",
+  "annotations": [
+    {
+      "timestamp": "00:07",
+      "rule_id": "EVAL_INCOMPLETE",
+      "category": "Incomplete_Conversation",
+      "severity": "NONE",
+      "commonality": "common",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "I am calling from SafeCredit NBFC regarding your inquiry for a personal loan.",
+      "reason": "Call dropped before any sales pitch, rate, or consent interaction occurred.",
+      "regulatory_reference": "N/A - Evaluation Guardrail"
+    }
+  ]
+}

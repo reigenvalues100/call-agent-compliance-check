@@ -1,0 +1,100 @@
+S1|3|Four constraints shaped it: CPU only and free tools (ECAPA plus clustering instead of pyannote, hashing embeddings instead of neural), Groq rate limit of 8000 tokens per minute (throttle, cache, small prompts), regulation citations must be verifiable (rulebook with verbatim quotes), and a human must decide high-risk cases (LangGraph interrupt).
+S2|1|No peak-load calculation. Current design serves one analyst at a time (one global LLM lock). A real estimate needs calls per day, share analysed and peak hour; not available.
+S3|1|No latency target set. Measured: speech stage about 60-100 s per call on CPU, LLM about 28 s per call in the dev run (mostly throttle wait). Interactive review would need a p95 target of roughly 2 minutes per call.
+S4|2|Corpus: 14 documents, 906 chunks, SQLite file about 7 MB. Dataset: 101 transcripts plus 23 audio files. LLM cache and uploads grow on disk with use. No one-year forecast.
+S5|2|Dev run, single-pass analyser, 19 calls: 27,639 prompt and 7,343 completion tokens in total, so about 1.45k input and 0.39k output per call on average. The graph path (extract then judge per claim) uses more; not measured. p95 not computed.
+S6|1|No availability target. If the LLM or RAG is down, the app falls back to keyword rules and rules-only mode, and says so.
+S7|2|Read-heavy for the corpus (rarely changes, queried per call) and write-light. Writes are job results and review decisions held in memory.
+S8|2|Eventual consistency is fine for the index; reviewers need the verdict they are looking at to be stable, which holds because results are stored per job.
+S9|3|Documented assumptions in REQUIREMENTS.md: English-first, CPU only, outbound sales first, transcript lacks calling number and time. Each was checked or turned into an input field later.
+S10|3|Real tensions: recall against precision (chose recall), accuracy against free-tier throughput, and retrieval quality against CPU latency (neural rerankers rejected for speed).
+S11|2|Audio or transcript, then ASR (Groq Whisper), diarisation (ECAPA with clustering), role assignment (LLM), PII masking, claim extraction, retrieval with rulebook, judge, risk score, human review, report. Trust boundary: only masked text leaves the machine; audio itself goes to Groq for ASR.
+S12|2|ASR turns audio to text; diarisation separates speakers; PII mask protects data; rulebook plus RAG supplies verified clauses; judge decides; risk score summarises; human gate handles uncertainty. The old standalone UI numbers box is the only decorative piece.
+S13|3|Remove the RAG service first: the system still works in rules-only mode (F1 drops to 0.24 for keyword rules and citations become less rich). Removing the human gate would not stop the app, but would remove its safety.
+S14|2|Corpus ingestion and indexing run offline (reindex script). Serving only queries the index. Evaluation scripts are separate from the API.
+S15|3|A modular monolith plus one separate retrieval service. One developer, one machine; microservices would add cost with no scaling benefit yet. The RAG service is separate because it was reused from another project.
+S16|2|Durable: rulebook JSON, SQLite index, disk caches. Ephemeral and in memory: job table and paused review sessions (lost on restart). This is a known weakness.
+S17|3|Pipeline run is asynchronous: a job is created, progress is polled, and the page shows steps. Single LLM calls and retrieval are synchronous inside the job.
+S18|2|Pydantic models in schemas.py (Call, Finding, Rule) define contracts, and the API returns typed JSON. Versioning and error codes are not formalised.
+S19|3|Deterministic: PII masking, calling-hours and numbering-series checks, risk score, applicability of rules by date and entity, and quote verification. Probabilistic: ASR, diarisation, role assignment, claim extraction and the judge.
+S20|3|Single machine, one Groq account and one global LLM lock. Also one in-memory job table. Accepted for a prototype.
+S21|2|SQLite: zero-ops, enough for 906 chunks and one user. Chosen for CPU-only local use. A real deployment would move to Postgres.
+S22|3|Example: a rule such as RBI 85N(4) starts as a PDF in corpus/raw, becomes text in corpus_txt, is chunked and indexed in SQLite, is turned into a rule with a verbatim quote in rules.json (quote verified against the text), is retrieved for a claim, and appears in a finding with its document id and quote.
+S23|2|There is no separate vector database. The RAG service stores vectors and BM25 in one SQLite index; at this size it is enough.
+S24|1|No sharding; 906 chunks fit in memory. At 10 million documents partitioning by regulator and date would be natural.
+S25|1|Single store for retrieval; rulebook JSON and the index are kept aligned by tests that check each rule quote exists in the corpus text. No automatic sync job.
+S26|1|Withdrawn documents are excluded from rules (usable() drops them), and the RBI 2022 recovery circular was marked withdrawn. Physically removing a document from the index and caches is a manual reindex.
+S27|3|Yes: corpus PDFs and extracted texts are kept, the reindex script rebuilds the index, and the rulebook is plain JSON. Rebuild takes minutes on this CPU.
+S28|1|No migration process. Schema changes were handled by editing models and tests.
+S29|1|No retention policy implemented. Uploaded audio stays in .cache until deleted. A real system would expire these automatically.
+S30|1|Not applicable to a single-job pipeline. The LLM client caches by request hash so repeated runs are not repeated, which gives idempotency for calls.
+S31|2|Ingestion: PDF to text, structure-aware chunking, embeddings and BM25 into SQLite, with document metadata. Query: broad query, RRF merge of BM25 and dense, lexical rerank, then rule-specific follow-ups. Access control and versions are limited to document status.
+S32|1|At 10 million documents I would add approximate nearest-neighbour indexing, metadata filters, incremental indexing and a neural reranker on a GPU. Not tested, and the current brute-force design would not hold.
+S33|1|There are no permissions: the corpus is public regulation text, so no access control is needed. For private documents this would need work.
+S34|2|Corpus is static and updated by hand. Index freshness is known by the document list (14 documents), but source-to-search delay is not measured.
+S35|2|Hybrid chosen because regulation text has both exact terms (section numbers) and paraphrases. Reported results are for the hybrid production setup; I did not run BM25-only or vector-only comparisons.
+S36|3|Reranker used: lexical term-overlap reranking of the ~40 merged candidates; it adds under 0.1 s per query. On 26 rules it gives coverage hit@3 1.00 and requirement hit@3 0.96. I did not run a no-reranker ablation in the final setup, so its isolated gain is unmeasured. Evidence that it dominates: swapping in better embeddings (bge-small) gave identical numbers. Neural rerankers cost much more and did not help: MiniLM cross-encoder scored lower (coverage 0.96, requirement 0.89) at about 16 s per query; bge-reranker-base took 100-120 s per query on this CPU and was not scored. Decision: keep lexical.
+S37|1|Not done. Plan: build a second index with the new embedding model, compare on the 26-rule retrieval test, switch by changing configuration, keep the old index for rollback. I did try bge-small on a separate copy of the index.
+S38|1|Tables are not indexed (index shows 0 tables). PDFs are converted to text with pypdf. Scans and images are not handled.
+S39|3|With no retrieved passage, the judge cannot cite a clause; the finding becomes unverifiable or needs review rather than a violation. The guard requires an in-force rule id with an actual quote for any violation.
+S40|3|Each finding carries the document number and the verified quote from the rulebook, not the model's wording. Tests check every rule quote appears verbatim in the source text; withdrawn documents are dropped.
+S41|2|Graph: mask_pii, extract, judge, score, human review (interrupt), report. There are no loops, so stop conditions are not needed. Budget limits are in the LLM client (token throttle, retries capped at 4).
+S42|1|No tool choice: stages are fixed. The LLM does not select tools.
+S43|3|Human approval is required for high and critical findings or confidence under 0.6. These are the least reversible, since they might trigger action against an agent.
+S44|1|Reviews are applied once per session and the session is removed after resume; no idempotency key for repeated clicks.
+S45|1|LangGraph uses an in-memory checkpointer, so a crash loses paused sessions. A SQLite checkpointer would fix it; not done.
+S46|2|The system has one judge, not several agents. I tried a single-pass analyser and a graph with per-claim judging; both exist.
+S47|2|State is a typed dictionary passed between graph nodes (findings, skipped checks, score). No agent-to-agent handoff.
+S48|2|Only current job state is held; no long-term memory of past calls.
+S49|2|No loops, so no stalls. LLM errors are counted in the run summary (0 errors in the dev run).
+S50|3|The graph cannot take actions outside producing a report: no write access to any customer system, no sending messages, no call back. This is enforced by the code simply not having tools.
+S51|3|First break: Groq free-tier token limit (8000 per minute, about 28 s of throttle per call), then the single global LLM lock, then the in-memory job table. Measured on the throttle only.
+S52|2|Per call: speech about 60-100 s on CPU (ECAPA), LLM about 28 s with throttling in the dev run, retrieval under 0.1 s per query. No tracing tool, and p95 not computed.
+S53|3|LLM and ASR responses are cached on disk by request hash, so re-runs cost nothing. Invalidation: change of prompt, model or input changes the hash.
+S54|2|Scaling would need a worker pool keyed to token budget; currently one lock. Not built.
+S55|1|There is no queue. A burst would serialize behind the lock and the free-tier throttle. No priorities or shedding.
+S56|2|Little parallelism: stages are sequential and LLM calls are locked. ASR caching and independent evaluation runs can be run in parallel manually.
+S57|0|No load test.
+S58|1|No percentiles. One call took 290 s while the ECAPA model loaded (cold start). Mitigation: load the model once.
+S59|0|Single machine, single region. Multi-region would require residency decisions and not designed.
+S60|2|Redesign trigger: more than about 10 calls per hour or more than one user. At that point replace the lock with a job queue and a paid LLM tier.
+S61|3|The app drops to keyword mode (and to rules-only if RAG is down) and shows that mode in the result. Verified in tests; a real outage message is shown in the UI.
+S62|1|Per-call timeouts exist (RAG client 180 s in evaluation, 3 s on health check), but no shared deadline across the chain.
+S63|2|Retry on 429 rate limits with backoff up to 4 attempts, respecting retry-after. Other errors are not retried. No jitter.
+S64|1|One retry layer, capped at 4, and a throttle that spaces requests. No circuit breaker.
+S65|1|Failed jobs record an error and stay in the job table. No dead-letter queue.
+S66|2|The index is rebuilt from source texts with the reindex script. A previous copy of the database is kept in the old RAG folder. No alias switching.
+S67|0|No recovery targets set.
+S68|3|Unexpected failures I met: Groq returned 401 because my test script quoted the key; configured Llama models did not exist on Groq (switched to gpt-oss); the RAG service hung at 100 s per query with a neural reranker. Fixes: loader strips quotes, models checked at startup, neural reranker abandoned.
+S69|0|Not multi-tenant.
+S70|2|Tests simulate LLM and RAG outages using mock transports and the null RAG client. No fault injection in a running system.
+S71|1|Interfaces: HTTP to the RAG service, Groq API, file upload. Integration with a real telephony or CRM system is not built; call details are typed in.
+S72|2|Groq outage or rate limit: retries, cache, and a fallback to keyword mode. RAG outage: null client and rules-only mode.
+S73|2|REST for requests, polling for jobs, batch scripts for evaluation. Streaming was not needed because jobs take tens of seconds.
+S74|1|No API versioning; the frontend and backend ship together.
+S75|0|No user identity. The app has no login.
+S76|3|Model output is parsed into typed findings; rule ids must be in the applicable list; a violation needs an in-force rule and a quote. Invalid output is dropped or marked for review (guards in llm_analyzer and judge).
+S77|1|Legacy systems not involved. The transcript parser handles several formats from the dataset.
+S78|1|Not applicable; there is no second record system.
+S79|3|The Groq client is isolated in llm.py and models are set in configuration, so another OpenAI-compatible provider could replace it. Behaviour change would need rerunning the dev evaluation, which is scripted.
+S80|3|Speech: ECAPA and clustering tuning and CPU speed. Regulations: finding and reading the correct original texts and correcting dates.
+S81|3|Hardest: replacing pyannote with ECAPA plus clustering for CPU. Evidence: MFCC DER 15.8 percent versus ECAPA 2.25 percent. Accepted downside: 60-100 s per call and English-only testing.
+S82|2|Second option: pyannote. It would win with a GPU, a Hugging Face token and more speakers.
+S83|3|Accepted lower recall quality for speed in retrieval: lexical reranker over neural cross-encoders (the MiniLM variant scored lower, 0.96 against 1.00 coverage hit@3, and took about 16 s per query).
+S84|3|Chose a fixed workflow over free agents, JSON over a database, and a single process over services. All reduce debugging cost.
+S85|2|Used managed Groq for LLM and ASR since local models on CPU would be too slow and the user has no GPU. Cost is zero now; lock-in is limited by the isolated client.
+S86|3|Accepted on purpose: in-memory job and review state, a global LLM lock, no authentication, hashing embeddings, and one-process hosting. Repay when moving beyond one user.
+S87|2|The neural retrieval experiments were more than the product needed; the lexical reranker covered the use. They were still useful as evidence.
+S88|2|Copied the standard hybrid search plus RRF design; changed it by adding rule-specific follow-up queries, because one query could not return all rules for a category.
+S89|3|Free-tier limits forced a token throttle, the on-disk cache, short prompts and a smaller model for extraction (gpt-oss-20b), keeping the larger model (gpt-oss-120b) only for judging.
+S90|3|First change: persist state (SQLite checkpointer and a jobs table), add a queue, add authentication, and write labels for the TRAI and DPDP rules before more features.
+S91|2|Under one second is not feasible with the LLM. Plan: rules and deterministic checks first (milliseconds), a small model only for suspicious turns, no reranker, precomputed retrieval for rule hints.
+S92|2|Offline: local ASR (faster-whisper), a local LLM on CPU or GPU, local embeddings. ECAPA and the index are already local. Quality and speed would need re-measuring.
+S93|2|Per-tenant database, cache, upload folder and keys; no shared global state. Currently single tenant.
+S94|3|Half cost: cache more, run triage by cheap rules first, send only suspicious calls to the large model, and use the smaller model for roles and extraction. Re-run the dev set to confirm quality.
+S95|3|Voice input is already the audio path (upload). For live voice I would need streaming ASR, turn-taking and shorter latency; diarisation windows of 1 s need buffering.
+S96|2|Needs per-language ASR checks, multilingual embeddings (hashing embeddings are weak for non-Latin scripts), per-language rules and test sets. Hinglish transcripts are already in the dataset and scored separately (8 calls, F1 0.93), but Hinglish audio and other Indian languages are untested.
+S97|2|Partly: transcripts, rule versions, and quotes are stored, and caches keep the LLM outputs. Prompt and model versions are not recorded per decision, so full reproduction is not guaranteed.
+S98|2|If Groq or Whisper were discontinued: swap the client (isolated), run the dev evaluation and speech batch, compare, then switch. Local faster-whisper and a local LLM would be the fallback.
+S99|2|India-only hosting would need local ASR and LLM or an Indian region provider; logs, backups and support access also in India. Today audio and masked text go to Groq (outside India); a real deployment must be reviewed for DPDP cross-border rules.
+S100|3|Main flaw: state is in memory and requests share one lock, so it cannot serve a team or survive a restart. First step: SQLite checkpointer plus a jobs table and a job queue.

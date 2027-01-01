@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Rekha ji, SpeedyFin se Vinod.
+[00:04] Customer: Sir mera family income ₹18,000 hai aur already ₹10,000 mahine ka EMI chal raha hai.
+[00:11] Agent: Arre koi baat nahi! Form mein main income ₹45,000 likh deta hoon aur purane do loan hide kar deta hoon, tabhi naya ₹60,000 loan approve ho jayega.
+[00:22] Customer: Par main kaise chukaungi?
+[00:26] Agent: Woh baad ki baat hai didi, abhi signature de do.

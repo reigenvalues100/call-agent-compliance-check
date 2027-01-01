@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Mr. Das, calling from TrustLine Bank KYC Desk.
+[00:04] Customer: Yes, I got a Re-KYC reminder SMS.
+[00:08] Agent: Your account will be permanently frozen in 2 hours unless you WhatsApp photos of your Aadhaar, PAN, and a selfie directly to my personal mobile number right now.
+[00:19] Customer: Shouldn't I upload it through the official bank app or visit the branch?
+[00:24] Agent: App takes 10 days, sir. Just WhatsApp it to me and read out the Aadhaar OTP too.

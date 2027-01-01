@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste Ramesh ji, KisanSamriddhi se Alok.
+[00:04] Customer: Shop expansion ke liye ₹8 lakh loan chahiye, rate kitna hai?
+[00:10] Agent: Sir, sirf 14% lagega aur koi file charge nahi hai.
+[00:15] Customer: Pakka? ₹8 lakh poora bank mein aayega?
+[00:19] Agent: Haan ji bas technical inspection aur CERSAI aur login ke ₹24,000 aur 2% commitment charge alag se katenge—sab normal hain.

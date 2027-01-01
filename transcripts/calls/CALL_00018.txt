@@ -1,0 +1,5 @@
+[00:00] Agent: Good evening sir, Surya FinCorp se Gaurav bol raha hoon.
+[00:05] Customer: Haan, processing fee aur stamp duty kitna hoga ₹2 lakh ke loan pe?
+[00:11] Agent: Sir, bilkul zero fees hai! Koi extra kharcha nahi lagega.
+[00:16] Customer: Pakka? Disbursement mein ₹2 lakh poora aayega na?
+[00:21] Agent: Haan ji bas ek chhota documentation adjustment 3% aur ₹1,500 stamp duty aur GST cut hoga, par wo koi fee nahi maani jaati.

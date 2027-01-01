@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00075",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "SafeVault Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Savings / Salary Account",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 81,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "bank_locker",
+    "forced_FD"
+  ],
+  "transcript_file": "calls/CALL_00075.txt",
+  "turn_count": 5,
+  "duration_seconds": 25,
+  "transcript": "[00:00] Agent: Namaste madam, SafeVault Bank se Ajay. Aapko branch mein safe deposit locker chahiye tha na?\n[00:07] Customer: Haan, small locker available hai?\n[00:10] Agent: Available hai madam, par locker ke liye ₹5 lakh ka 5-year FD aur ₹25,000 insurance policy lena compulsory hai.\n[00:19] Customer: Sir, bank sirf 3 saal ke rent jitna FD security ke liye maang sakta hai na?\n[00:25] Agent: Nahi madam, ₹5 lakh FD hamare manager ka rule hai warna waitlist se naam hata denge.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "LOCKER_001",
+      "category": "Excess_FD_For_Bank_Locker",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "locker ke liye ₹5 lakh ka 5-year FD aur ₹25,000 insurance policy lena compulsory hai.",
+      "reason": "Banks can only seek a term deposit covering 3 years' locker rent plus break-open charges—never arbitrary ₹5 lakh FDs or insurance bundling.",
+      "regulatory_reference": "RBI Safe Deposit Locker Revised Instructions"
+    }
+  ]
+}

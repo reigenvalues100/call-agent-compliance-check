@@ -1,0 +1,58 @@
+[
+  {
+    "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/CIRCULARKFS1504242AE2500BAF494C2A82442B0B642705C1.PDF",
+    "title": "rbi-1",
+    "filename": "rbi-1.pdf",
+    "content_type": "application/pdf",
+    "bytes": 941646,
+    "fetched_at": "2026-12-23T09:15:06+00:00"
+  },
+  {
+    "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/1NOTI1159FE64C67CBFC4483828513EE93480433.PDF",
+    "title": "rbi-2",
+    "filename": "rbi-2.pdf",
+    "content_type": "application/pdf",
+    "bytes": 316217,
+    "fetched_at": "2026-12-23T09:15:09+00:00"
+  },
+  {
+    "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT1085404663A577943BBB344A37057621C17.PDF",
+    "title": "rbi-3",
+    "filename": "rbi-3.pdf",
+    "content_type": "application/pdf",
+    "bytes": 884691,
+    "fetched_at": "2026-12-23T09:15:13+00:00"
+  },
+  {
+    "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/36NT8C402BE7C2A349E0BFFF3C526668CD7A.PDF",
+    "title": "rbi-4",
+    "filename": "rbi-4.pdf",
+    "content_type": "application/pdf",
+    "bytes": 1120752,
+    "fetched_at": "2026-12-23T09:15:18+00:00"
+  },
+  {
+    "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/170MD.PDF",
+    "title": "rbi-5",
+    "filename": "rbi-5.pdf",
+    "content_type": "application/pdf",
+    "bytes": 1105024,
+    "fetched_at": "2026-12-23T09:15:24+00:00"
+  },
+  {
+    "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/362MD26CA543937BA439A97E1BCFC08CF5808.PDF",
+    "title": "rbi-6",
+    "filename": "rbi-6.pdf",
+    "content_type": "application/pdf",
+    "bytes": 495859,
+    "fetched_at": "2026-12-23T09:15:29+00:00"
+  },
+  {
+    "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/92MDCREDITDEBITCARDC423AFFB5E7945149C95CDD2F71E9158.PDF",
+    "title": "rbi-7",
+    "filename": "rbi-7.pdf",
+    "content_type": "application/pdf",
+    "bytes": 1718843,
+    "fetched_at": "2026-12-23T09:15:35+00:00"
+  }
+]

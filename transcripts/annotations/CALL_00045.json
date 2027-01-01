@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00045",
+  "synthetic": true,
+  "language": "English",
+  "institution": "EduRise Finance (fictional)",
+  "institution_type": "NBFC",
+  "product": "Education Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 77,
+  "recommended_action": "MANUAL_REVIEW",
+  "scenario_tags": [
+    "uncommon",
+    "education_loan",
+    "moratorium_misrep"
+  ],
+  "transcript_file": "calls/CALL_00045.txt",
+  "turn_count": 5,
+  "duration_seconds": 25,
+  "transcript": "[00:00] Agent: Hello Mrs. Menon, calling from EduRise regarding your daughter's ₹20 lakh MBA loan.\n[00:06] Customer: Will interest accumulate during the 2-year study moratorium?\n[00:12] Agent: No ma'am, moratorium means totally zero interest for 2 years—it's completely free until she starts earning.\n[00:20] Customer: Really? So after 2 years the loan balance is still ₹20 lakh?\n[00:25] Agent: Yes ma'am, don't worry about the fine print in the sanction letter about simple interest accrual.",
+  "annotations": [
+    {
+      "timestamp": "00:12",
+      "rule_id": "EDU_MORATORIUM_001",
+      "category": "Moratorium_Interest_Misrepresentation",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "moratorium means totally zero interest for 2 years—it's completely free until she starts earning.",
+      "reason": "Falsely claims zero interest accrual during study moratorium while hiding simple interest accumulation noted in sanction letter.",
+      "regulatory_reference": "RBI Fair Practices Code / KFS Disclosure Mandate"
+    }
+  ]
+}

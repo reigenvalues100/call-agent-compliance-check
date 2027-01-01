@@ -1,0 +1,5 @@
+[00:00] Agent: MetroWheels customer care, Sneha speaking.
+[00:04] Customer: I finished my car loan last month and still haven't received Form 35 / hypothecation cancellation NOC.
+[00:12] Agent: Sir, we release Form 35 only after you visit our branch and buy a ₹10,000 mutual fund SIP for account retention.
+[00:21] Customer: You're holding my car's NOC hostage for a mutual fund?
+[00:25] Agent: It's just our standard closure bundle, sir.

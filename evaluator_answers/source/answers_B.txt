@@ -1,0 +1,100 @@
+B1|2|Bank and NBFC compliance teams can review only a small sample of sales and collections calls by hand, so RBI, TRAI and DPDP breaches (missing disclosures, mis-selling, calls outside permitted hours, wrong calling series) go unseen until a complaint or an audit. This tool checks every call and sends only the doubtful ones to a person.
+B2|1|Assumed process, not observed: QA staff listen to a random sample of calls against a checklist. I did not time or cost this and did not interview a QA team, so I have no measured baseline. The only measured baseline is my own keyword-rules version (review-queue F1 0.24).
+B3|1|There was no external requester. The project owner defined the brief: a speech-to-verdict compliance checker for Indian banking sales calls, built with free tools, covering agentic workflow, speech, retrieval and evaluation. The owner then chose the use case and scope (banks and NBFCs, outbound sales first, collections partly).
+B4|1|Only indirect evidence: the dataset itself carries 66 non-compliant calls out of 100, and the regulations are real and in force. I have no client volume, complaint or penalty data. The problem is plausible but unproven for any real organisation.
+B5|1|Not quantified. If nobody solves it, sampling-based QA keeps missing most violations. The size of that loss would need a client's call volume, sample rate and penalty history, none of which I have.
+B6|2|Root cause: manual review does not scale with call volume, and rules are spread over several regulators' documents. Symptom: late discovery of breaches. The keyword baseline (F1 0.24) showed that wording variety, not missing rules, is the main technical cause.
+B7|3|Left out on purpose: real-time in-call coaching, non-English audio (Hinglish transcripts exist but Hinglish audio is untested), agent scoring for HR, more than two speakers, and the NBFC telemarketer-registration rule (needs a registry record, not call data).
+B8|3|Three real changes. Started as an RBI-only RAG bot; the user added TRAI and DPDP; then I found that some rules need the calling number or call time, which a transcript lacks, so I added those inputs and a visible list of checks that could not run.
+B9|2|Rules moved recently: TRAI direction on the 1600 series (Nov 2025), TRAI amendments (Sep and Nov 2026), DPDP Rules 2025 (phased to Nov 2026 and May 2027), RBI recovery rules consolidated in 2025-26. Cheap free-tier LLMs and Whisper make per-call checking affordable. This is my reading, not client data.
+B10|2|Assumption: an LLM plus retrieved clauses can flag violations with high recall and tolerable precision. Checked on 19 dev calls: recall 1.00, precision 0.72. It held for recall, is weak on precision, and the test split is not yet run.
+B11|2|The compliance reviewer reads the verdict, risk score and cited clauses, and then confirms or rejects each flagged item in the review panel. A rejected item drops out of the risk score. The next action (coach the agent, escalate to legal) is outside the tool.
+B12|1|User is the QA or compliance reviewer; buyer would be the head of compliance or risk. I wrote no separate success measures for each. For the buyer: fewer missed breaches and fewer review hours; for the reviewer: a short, well-evidenced queue.
+B13|0|No users were interviewed. Feedback came only from the project owner. This is a gap.
+B14|2|Agents (a false flag can affect their record), customers (a missed breach leaves them unprotected), and the bank (regulatory exposure). Mitigations: a human reviews high-severity flags, the verdict says Provisional until review, and no agent score is produced.
+B15|1|Compliance, legal and information security would have to approve a real rollout (call audio is personal data). None were involved; I only checked the regulations myself from the original texts.
+B16|1|No stakeholders to disagree. The nearest real conflict was recall against precision: compliance prefers catching everything, reviewers hate false alarms. I chose recall (1.00) and accepted precision of 0.72.
+B17|2|Outbound sales calls first, because they carry the most rules, the dataset has the most examples (55 calls) and the regulatory risk is high. Collections is supported only partly.
+B18|0|Not tested with users. Likely constraints (not verified): reviewers stay in their call platform, and calling number and time must come automatically rather than by typing.
+B19|0|No trust measurement. The review panel records confirm and reject actions, so an override rate could be computed, but there are no real users to generate it.
+B20|1|Currently the project owner alone. A real handover needs a named compliance-engineering owner with budget for rule updates, because regulations change often.
+B21|2|Proposed single metric: share of true violations in the review queue (recall) at a fixed reviewer workload. Current value on dev: recall 1.00 with precision 0.72 (review-queue F1 0.84). No target or date is set.
+B22|2|Chain: recall means missed breaches; precision means wasted review minutes. Saved review time = calls not escalated x minutes per call. I have the model metrics but not the minutes or cost per call, so the chain is incomplete.
+B23|2|Baselines measured on the same 19 dev calls: keyword rules only F1 0.24; AI with 14 RBI rules F1 0.93; AI with 27 rules F1 0.84. No pre-launch human baseline exists.
+B24|1|No principled target. A good one would be break-even: reviewer cost per call against expected penalty per missed breach. I did not compute it.
+B25|2|Guardrails I would hold: recall must not fall below 1.00 on dev, precision must not fall further, and every flag must carry a verified citation. Latency and cost guardrails are not defined.
+B26|1|Leading indicator: reviewer reject rate of flagged items (falling means precision is improving). It is captured by the review step but unused.
+B27|2|An easy loophole: flag everything and reach recall 1.00. Balancing measure is precision. Another: the model could cite a real clause that does not support the claim, so citation correctness should also be reported.
+B28|1|Not agreed in advance. I would call it a failure if the test split gave recall below 0.9 or precision below 0.6.
+B29|2|The metric is owned by this project, but the business outcome (fewer breaches) depends on how the compliance team acts. I cannot attribute breach reduction to the tool.
+B30|1|With real labels delayed by audits and complaints, a judgement needs roughly a quarter of live review data. Today only offline dev numbers exist.
+B31|2|Main lever: risk reduction (fewer undetected breaches). Cost saving in review hours is secondary.
+B32|0|No benefit calculation was done. Formula to use: calls per month x share caught x average penalty per breach, plus reviewer hours saved. Every input is unknown.
+B33|1|Rough components: LLM calls (free tier now, about 1.8k tokens per call in the dev run), ASR, hosting, reviewer time, rule maintenance. No full cost model.
+B34|0|Not computed, because benefit and cost are not estimated.
+B35|1|Most sensitive input would be precision, since reviewer time scales with false positives. I did not run a sensitivity test.
+B36|1|Saved time is not converted to cash in this project. It would be more calls reviewed at the same staffing, not fewer staff.
+B37|1|A missed breach costs far more than a false flag, which is why recall is held at 1.00. Values per outcome are not quantified.
+B38|0|No quote or comparable. Unknown willingness to pay.
+B39|3|The smallest useful version exists: one outbound sales call in (transcript or audio), a cited verdict with a review queue out. It runs without the LLM (keyword mode) and, if needed, without the RAG service.
+B40|0|Not calculated. At 30% adoption the benefit would fall roughly proportionally, but no value baseline exists.
+B41|3|Spoken sales language varies (paraphrase, Hinglish, implied pressure). Keyword rules gave F1 0.24 on 19 dev calls versus 0.84-0.93 with an LLM, so AI is needed for semantic checks. Deterministic checks (hours, numbering series) stay in code.
+B42|3|The keyword-only version is implemented and measured: review-queue F1 0.24 on the 19 dev calls, unchanged after adding TRAI and DPDP rules.
+B43|2|Input is free text; a classical classifier would need thousands of labelled calls that I do not have, and it could not explain which clause was breached. An LLM with retrieved text gives citations. I did not train a classical baseline.
+B44|1|I did not benchmark commercial speech-analytics products. Reasons to build were learning, free tooling and control of data. A real client should compare.
+B45|1|Not examined. Some breaches (script omissions) could be reduced by a call-script system, but that was not studied.
+B46|2|Rejected after measurement: pyannote (needs a token and heavy compute; replaced by ECAPA and clustering, DER 15.8 to 2.25 percent), bge-reranker and MiniLM rerankers (too slow or worse), keyword-only judging (F1 0.24).
+B47|2|The graph is a fixed workflow (mask, extract, judge, score, human review, report) with one interrupt. It is not a free-roaming agent; I call it agentic only because of the LLM judge and the human-in-the-loop pause.
+B48|3|High-severity and low-confidence flags always go to a person. Final decisions on penalties, agent discipline and rule interpretation stay manual.
+B49|2|It uses private rules with verified quotes, deterministic metadata checks, a human review loop and an evaluation harness. A general chatbot has none of these. I did not benchmark against one.
+B50|2|Tokens per call are small (about 1.8k) so a price increase would be tolerable, and keyword mode plus caching works as a fallback. I have not computed unit economics.
+B51|2|Chosen for regulatory risk, data availability and demonstrability. I did not compare alternative use cases on a scorecard.
+B52|3|Must-haves are in REQUIREMENTS.md: ingest audio or transcript, diarise, check against cited rules, risk score, human review, report. Many are covered by tests; the list was not signed off by users.
+B53|3|Cut: Hinglish audio testing, a persistent database, authentication, Docker, load testing, multi-language support, and the test-split run. Effect: results are dev-only and single-user.
+B54|2|Most important non-functional needs: privacy (PII masked before text leaves the machine), explainability (citations), auditability (stored findings). Numbers are not defined, except a few seconds per LLM call.
+B55|3|Late additions (TRAI and DPDP rules, calling number and time, collections) were absorbed by making rules data-driven and adding per-rule fields. Effects were measured: F1 0.93 to 0.84, 46 tests still pass.
+B56|2|Acceptance tests exist as automated tests (46 pass) and dev metrics. They were not signed off by an external owner.
+B57|3|Dependencies that slowed me: Groq free-tier rate limit of 8000 tokens per minute (added throttle and cache), regulation texts only on the official sites (downloaded and read the originals), and CPU-only embeddings.
+B58|2|Milestones followed risk: text pipeline and rulebook, then LLM judge, then speech, then UI, then extra regulators. Each ended with a measured result, recorded in PROJECT_LOG.md.
+B59|2|Pilot would use one team, one product line, English calls, with every flag reviewed. Full rollout needs authentication, persistence, queues, Hinglish support and legal sign-off. Neither stage exists yet.
+B60|2|Declined: producing an agent performance score (high harm, weak evidence), and claiming full compliance certification. The verdict is labelled Provisional until a person reviews it.
+B61|3|A missed critical breach (for example an unlicensed or misleading product pitch) leaving the bank exposed, or a wrong flag leading to unfair action against an agent. Controls: human review for high severity, evidence quotes, a provisional label.
+B62|3|RBI directions on digital lending, KYC, recovery, and fair practices; TRAI TCCCPR 2018 as amended, the 1600 and 1601 directions; DPDP Act 2023 and Rules 2025. I read the originals. A lawyer has not signed off the mappings.
+B63|2|Dataset is synthetic and mine to use. For real calls I would need customer consent or a lawful ground under DPDP, a purpose limit and a processor agreement with the LLM and ASR provider. Not obtained.
+B64|1|No notice to the user is built in. The report carries a disclaimer that it covers only the rules in the rulebook. Customer-facing AI notices are not implemented because no real customers are involved.
+B65|2|A reviewer can reject any flag and the rejection removes it from the score. There is no route for an agent to appeal.
+B66|2|Likely weaker groups: non-native English speakers and noisy calls. Measured so far: compliance results by language on transcripts (English 11 calls F1 0.75, Hinglish 8 calls F1 0.93); speech measured only on clean English audio. No other group slices.
+B67|2|Stated preference: near-zero tolerance for missed critical breaches (recall 1.00), and moderate tolerance for false flags because a human reviews them. Not approved by any owner.
+B68|2|Forbid: automatic penalties or dismissal based on the verdict, use on calls without lawful basis, and use as legal advice. Only the report disclaimer enforces this; nothing is technically enforced.
+B69|0|No one signed off residual risk. The project owner is the only person who has seen it.
+B70|2|Yes: recording and analysing calls can feel like surveillance, and false flags could damage agent trust. Mitigated only by design choices (no agent score, human review).
+B71|2|Today the user uploads a file or pastes a transcript in a web page. A real workflow needs a hook from the telephony or QA system so calls arrive automatically; that is not built.
+B72|1|No formal training. The UI has an input-to-output flow with explanations, and a short guide. A reviewer would need to learn what Provisional and the skipped-checks notice mean.
+B73|0|No active-user data; there are no real users.
+B74|0|No users to ask. Expected reasons would be false flags and manual entry of call time and number.
+B75|1|Not discussed with staff. The tool aims to assist reviewers, not replace them; roles beyond that were not studied.
+B76|2|A reviewer can reject or confirm each finding in the panel. There is no free-text feedback button and no owner for feedback.
+B77|1|Reviews are recorded with the session, but there is no process that converts rejections into rule or prompt changes. The dev error list (missed and false flags) was how I improved it by hand.
+B78|1|A user rewarded for clearing the queue could approve everything. Mitigation idea: track reject and confirm ratios per reviewer. Not built.
+B79|2|Other regions would differ in language (Hindi, Tamil), call types and applicable regulator. The rulebook structure supports other regulators but needs new data and tests.
+B80|2|They would go back if the tool flags too many harmless calls, misses an obvious breach, or needs manual entry of call details.
+B81|1|Direct: commercial speech-analytics vendors (call-QA platforms). Indirect: manual QA teams and scripts. I did not study or compare them.
+B82|2|My advantage in this project is verified Indian-regulation grounding and measured evaluation, not the model. It is not defensible against a vendor with data and distribution.
+B83|0|No market sizing was done.
+B84|1|I would refuse segments that need real-time interception or legal decisions, and any non-Indian regulation without new rules.
+B85|0|Not priced. A per-call fee tied to LLM and ASR cost plus review savings would be the natural model.
+B86|2|A model provider can add call analysis, but the regulation-specific rulebook, quotes and evaluation set remain mine. This is an argument, not tested.
+B87|1|Switching needs call integration and trust in results. Not studied.
+B88|2|Leaving is easy: rules are in JSON, data is local files and SQLite. Export of results is JSON.
+B89|1|I would target a small NBFC or lending app with a compliance officer and 1000+ calls a month, and prove value on their past calls. Nothing arranged.
+B90|3|A competitor would say: synthetic data only, no real users, precision 0.72, test split never run, no persistence or authentication. All fair.
+B91|2|It is a self-directed project with no organisational strategy behind it. For an organisation it would support compliance risk reduction; no stated corporate strategy was used.
+B92|3|Reusable parts: the verified rulebook and documents, the evaluation harness, the speech pipeline and metrics (WER, DER), and the retrieval follow-up method.
+B93|1|Stop criteria I would use: after a pilot, if precision stays below about 0.6 with recall above 0.9, or reviewers reject over half of the flags. Not formally set.
+B94|2|Double budget would go to labelling 100-plus real calls by experts (the main bottleneck), then a paid LLM tier and persistence.
+B95|2|Half budget: keep the rulebook, retrieval and human review, drop the UI polish and the speech batch evaluation.
+B96|3|Order: label TRAI and DPDP cases, tune the judge prompt on dev, run the test split once, add persistence and a job queue, then Hinglish audio and integrations. Order follows risk and evidence.
+B97|2|The rulebook and evaluation harness could serve a second use case (insurance or telecom call compliance); the speech and retrieval parts reuse directly.
+B98|2|At 10 times scale: paid LLM tier, job queue and workers, a database instead of memory, triage by cheap rules first, and cost per call tracked. None is implemented.
+B99|2|Our software checks whether sales calls broke banking, telecom or privacy rules, shows the exact rule and the exact sentence, and sends only the unsure ones to a person. On our test set it caught every violation, but about a quarter of its flags were false alarms. It is a prototype; real calls are the next step.
+B100|2|For: strong grounding, honest measurement, low cost, reusable parts. Against: synthetic data, no users, precision 0.72, one-user design. Recommendation: fund a bounded pilot on real English calls with full human review, not a rollout.

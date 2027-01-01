@@ -1,0 +1,5 @@
+[00:00] Agent: NationalSave branch desk, Priya speaking.
+[00:04] Customer: I want to open a zero-balance Basic Savings Bank Deposit (BSBD) account.
+[00:10] Agent: Sir, we don't offer BSBD accounts to salaried people—you must deposit ₹25,000 minimum balance and buy a ₹1,200 debit card bundle.
+[00:20] Customer: Isn't BSBD a normal banking service available to everyone without minimum balance?
+[00:26] Agent: No sir, only for rural ration-card holders in our branch.

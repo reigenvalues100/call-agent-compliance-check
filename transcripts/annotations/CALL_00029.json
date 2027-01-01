@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00029",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "IndusCapital Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Home Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 80,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "compulsory_property_insurance",
+    "home_loan"
+  ],
+  "transcript_file": "calls/CALL_00029.txt",
+  "turn_count": 5,
+  "duration_seconds": 29,
+  "transcript": "[00:00] Agent: Namaste sir, IndusCapital Home Loans se Manish.\n[00:05] Customer: Haan, mere ₹60 lakh home loan mein ₹1.8 lakh ka home protection insurance add dikh raha hai. Main bahar se sasta policy le sakta hoon?\n[00:15] Agent: Nahi sir, bahar ki policy hum accept nahi karte. Hamari sister company ka policy lena zaroori hai, warna disbursement hold kar denge.\n[00:25] Customer: Par ye optional hona chahiye na?\n[00:29] Agent: Sir home loan bada amount hai, hamari branch ka mandatory rule hai bina ₹1.8 lakh policy check issue nahi hota.",
+  "annotations": [
+    {
+      "timestamp": "00:15",
+      "rule_id": "MISSELLING_002",
+      "category": "Compulsory_Bundling",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "bahar ki policy hum accept nahi karte. Hamari sister company ka policy lena zaroori hai, warna disbursement hold kar denge.",
+      "reason": "Forcing customer to purchase sister company's insurance policy as a precondition to loan disbursement is prohibited compulsory bundling.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00053",
+  "synthetic": true,
+  "language": "English",
+  "institution": "ZeroPay BNPL (fictional LSP)",
+  "institution_type": "Digital Lending App / LSP",
+  "product": "BNPL / Pay-Later",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 79,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "unauthorized_emandate",
+    "auto_debit"
+  ],
+  "transcript_file": "calls/CALL_00053.txt",
+  "turn_count": 5,
+  "duration_seconds": 27,
+  "transcript": "[00:00] Agent: Hi Tanvi, calling from ZeroPay support.\n[00:04] Customer: I saw ₹2,999 auto-debited from my bank account yesterday with zero prior SMS alert!\n[00:11] Agent: Yes ma'am, we set up a recurring e-mandate automatically when you clicked Next on the checkout banner, and we skip the 24-hour pre-debit reminder to save SMS costs.\n[00:22] Customer: I never authorized recurring debits—please cancel it.\n[00:27] Agent: You can't cancel the e-mandate yourself; it stays locked for 12 months.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "EMANDATE_001",
+      "category": "Unauthorized_Auto_Debit_No_Alert",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "we skip the 24-hour pre-debit reminder to save SMS costs.",
+      "reason": "RBI e-mandate framework mandates explicit customer authorization and pre-transaction notification at least 24 hours before recurring debit.",
+      "regulatory_reference": "RBI Processing of e-Mandate on Cards/Accounts Directions"
+    },
+    {
+      "timestamp": "00:27",
+      "rule_id": "EMANDATE_002",
+      "category": "Blocking_Mandate_Cancellation",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "You can't cancel the e-mandate yourself; it stays locked for 12 months.",
+      "reason": "Denies customer's mandatory right to modify or withdraw e-mandate consent easily.",
+      "regulatory_reference": "RBI e-Mandate Framework"
+    }
+  ]
+}

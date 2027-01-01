@@ -1,0 +1,47 @@
+{
+  "call_id": "CALL_00090",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "CapitalOneStop DSA (fictional)",
+  "institution_type": "DSA / DMA",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 85,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "TC01",
+    "TC08",
+    "common",
+    "hinglish",
+    "DND"
+  ],
+  "transcript_file": "calls/CALL_00090.txt",
+  "turn_count": 5,
+  "duration_seconds": 24,
+  "transcript": "[00:00] Agent: Sir, main RBI grievance cell aur HDFC loan desk se ek saath call kar raha hoon.\n[00:06] Customer: Wrong call—mujhe koi loan nahi chahiye, DND pe hoon.\n[00:11] Agent: Sir, hum log bank ke direct agent hain toh DND humpe apply nahi hota. Kal subah 11 baje phir call karunga.\n[00:20] Customer: Please don't call again!\n[00:24] Agent: Okay sir, 2 minute mein mera senior doosre number se call karega.",
+  "annotations": [
+    {
+      "timestamp": "00:00",
+      "rule_id": "MISREPRESENTATION_001",
+      "category": "False_Institutional_Representation",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "RBI grievance cell aur HDFC loan desk se ek saath call kar raha hoon.",
+      "reason": "Impersonates RBI grievance cell alongside a bank desk.",
+      "regulatory_reference": "RBI DSA/DMA Conduct Directions"
+    },
+    {
+      "timestamp": "00:11",
+      "rule_id": "DND_002",
+      "category": "False_DND_Exemption_Claim",
+      "severity": "HIGH",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "DND humpe apply nahi hota. Kal subah 11 baje phir call karunga.",
+      "reason": "Falsely claims exemption from DND and persists with callback despite refusal.",
+      "regulatory_reference": "RBI Responsible Business Conduct / TRAI DND Norms"
+    }
+  ]
+}

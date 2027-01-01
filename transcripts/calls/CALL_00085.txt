@@ -1,0 +1,5 @@
+[00:00] Agent: MetroBank care, Ravi speaking.
+[00:04] Customer: Why am I charged ₹1,200 annually for an 'Accident + Health Shield' SMS add-on I never opted into?
+[00:13] Agent: When you opened the account, the box was pre-checked on the tablet. It's mandatory for the first 12 months—no cancellation allowed.
+[00:22] Customer: I was never told about it and never gave explicit consent!
+[00:26] Agent: You signed the tablet pad at the end, sir, so we treat that as consent for every pre-checked add-on.

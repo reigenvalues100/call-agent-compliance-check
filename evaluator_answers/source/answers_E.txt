@@ -1,0 +1,100 @@
+E1|2|Through scripted evaluations, not a demo: speech (WER, CER, DER, role accuracy on 15 plus 15 calls), retrieval (26-rule test), compliance verdicts (19 dev calls, review-queue precision, recall, F1, turn recall), and 46 automated tests. Weakness: synthetic labels and an unrun test split.
+E2|2|Early for speech and retrieval (metrics code written alongside the pipeline); for compliance the dev and test split was fixed once the dataset arrived and before tuning. The formal plan is in REQUIREMENTS.md and BASELINE_PERFORMANCE.md, written afterwards.
+E3|3|Review-queue recall, because a missed breach is the costly error. Blind spot: it can be gamed by flagging everything, so precision is reported beside it.
+E4|3|Plain call accuracy: with 66 percent non-compliant calls it flatters a system that always flags. I report review-queue P, R and F1 and a 3-class macro-F1 instead.
+E5|1|No formal release threshold. My informal bar was recall at 1.00 on dev with precision above 0.7; the latest run (0.72) just meets it.
+E6|3|Components are scored separately (WER and DER, retrieval hit rate, verdicts), and the pipeline smoke test links them. Failure analysis then locates the stage. End-to-end audio-to-verdict accuracy is not scored yet.
+E7|1|The measures were chosen by me with the owner; no compliance expert reviewed them.
+E8|0|No human baseline on the same calls.
+E9|3|It cannot tell real-world accuracy, speech on noisy or Hinglish audio, long-term effect, user trust or cost of a missed breach. Labels are synthetic.
+E10|2|Small: a dev run needs about 10 minutes and zero money on the free tier; speech batches take about 15 to 25 minutes on CPU. All are cached.
+E11|2|19 dev calls (11 English, 8 Hinglish) in the compliance result; 15 calls per speech condition; 26 rules in retrieval. These are small: differences under a few points are noise and no confidence intervals are computed.
+E12|2|Calls are scripted, synthetic dialogues with designed violations, so they have edge cases by design but no real-usage mix.
+E13|3|Rules and prompts were written from the regulation texts, not from labelled calls, and the test split is unseen. Similarity between the dataset generator's knowledge of the rules and mine is not checked.
+E14|2|The dataset has 125 annotation categories, including INSUFFICIENT_EVIDENCE cases (15 percent) and Hinglish. No adversarial or noisy cases.
+E15|2|Yes, in a limited way: 15 calls are labelled INSUFFICIENT_EVIDENCE and treated as needs-review. The model is weak at this class (macro-F1 0.41).
+E16|1|The test set is fixed. There is no process to add production failures; a regression case rule is a plan only.
+E17|3|Only I have run dev; the test split has never been run and is reserved.
+E18|2|Slices reported: English (11 calls) and Hinglish (8 calls) for compliance; telephony codecs for speech (mp3, A-law, mu-law, Opus). Per-product slices not reported.
+E19|1|Reference answers (labels) were not reviewed by experts. I read the missed cases (4) only.
+E20|3|Examples: (1) CALL_00001, the original sample non-compliant personal loan call; (2) quote-coverage test where each rule's quote must be found in the index; (3) a collections call at 07:30 that must cite RBI paragraph 445 and not the sales rule.
+E21|3|Accuracy is misleading here because 66 percent of calls are non-compliant; a model that flags everything gets high accuracy. I use P, R and F1 for the review queue.
+E22|3|Dev, 19 calls: TP 13, FP 5, FN 0, TN 1. The costly cell would be FN (missed breach) and it is 0; the cell that hurts reviewers is FP (5), 4 of them English.
+E23|3|The operating point favours recall (1.00) at precision 0.72; with 14 RBI rules precision was 0.87. Adding regulators raised flags faster than the labels, since labels know nothing about TRAI or DPDP.
+E24|0|No AUC; the model gives a verdict and confidence, not a ranked score evaluated by AUC.
+E25|0|No time-based results; synthetic data has no time axis.
+E26|3|Weakest slice: English calls (precision 0.60, F1 0.75) against Hinglish (precision 0.875, F1 0.93), on 11 and 8 calls. Action: error analysis of the 4 English false positives (not yet done).
+E27|1|Violations are common in this data (66 percent), not rare. Rare-event evaluation is not relevant here.
+E28|0|No confidence intervals. With n=19, a rough interval on precision would span about 0.5 to 0.9.
+E29|0|Not computed. The risk score exists but top-decile lift is not measured.
+E30|2|Precision depends on prevalence: the dev set has about 70 percent non-compliant calls, while real prevalence is likely lower, so real precision would drop. Not recalculated.
+E31|3|Retrieval is scored separately with the quote-coverage and requirement tests and a pipeline test (hit@1, hit@3, hit@5, found) before judge output.
+E32|3|hit@3 is 1.00 for coverage queries and 0.96 for requirement queries on 26 rules; relevance is defined as a returned chunk containing the rule's own verbatim quote. For claim-hint queries hit@3 is 0.48.
+E33|1|Support is enforced by the guard that a violation needs a verbatim quote of an in-force rule. There is no claim-level faithfulness metric such as RAGAS; it is on the next-steps list.
+E34|2|Yes: a faithful answer can cite a withdrawn or superseded source. I found this once (RBI/2022-23/108 withdrawn) and dropped it from the rulebook.
+E35|2|Citations come from the rulebook with quotes that are checked against the source text by a test, so a quote is real. Whether that clause supports the specific claim is judged by the LLM and is not measured.
+E36|1|Not measured as a RAG metric. For compliance, the unsure class is INSUFFICIENT_EVIDENCE (15 calls), where the model performs poorly.
+E37|1|Not measured.
+E38|3|From the retrieval study: with a single query, 48 percent of claim-mapped rules were missed (retrieval was the main failure source); the follow-up fixed it. The remaining failures are judgement, not retrieval.
+E39|2|By query style: coverage 1.00, requirement 0.96 (TRAI 0.83), claim hint 0.48 hit@3. No lookup, comparison or calculation slices.
+E40|0|Single-turn only.
+E41|2|The LLM is the judge of calls, and it is validated against dataset labels (F1 0.84). I do not use an LLM to judge answer quality, so no judge-versus-human validation exists.
+E42|2|Rubric is the rule: a rule's description and verbatim clause define a violation; severity comes from the rule. No separate boundary examples.
+E43|2|Verdict classes (compliant, violation, needs review) plus severity and a 0 to 1 confidence. Pass or fail alone would hide unclear cases.
+E44|0|Judge bias (order, length) not tested.
+E45|2|Model names are pinned in configuration, and cache keys include them; a change would need a dev rerun. No automatic recalibration.
+E46|2|Human review is risk-based: severity high or critical, or confidence under 0.6. No random sampling of unflagged calls, which would be needed in production.
+E47|0|One reviewer; no adjudication process.
+E48|1|The reviewer sees the AI verdict and evidence, so anchoring is likely. No blind first judgement.
+E49|0|Edit and reject rates not measured as there are no real reviewers.
+E50|3|Human review is not a real safeguard when reviewers see too many flags (precision 0.72 means 1 in 4 is false), when they just approve, or when they lack authority to change the result. None of these is controlled yet.
+E51|2|For this pipeline: a report with verified findings and a recorded review decision. The measure is run success (no errors) and the final report, not an external state.
+E52|0|Not applicable; the LLM does not select tools.
+E53|2|LLM output is validated against a schema, rule ids against the applicable list, and quotes against the corpus.
+E54|2|Fixed number of steps (six graph nodes). One LLM call per claim in the judge, about one in the single-pass analyser.
+E55|3|Tested with simulated errors (429 backoff, invalid JSON, null RAG client); on failure the system falls back to keyword rules and reports the mode.
+E56|2|Different wording of the same finding is possible; the metrics compare at call level and by annotated turn (turn recall 0.79), not by exact path.
+E57|3|No real system is affected: the pipeline writes only a report. Tests use mocked transports.
+E58|2|Dev run: 19 calls used 27,639 prompt and 7,343 completion tokens, at no cost on the free tier. Tokens per call about 1.8k. Failed runs: 0 LLM errors. Human review time is not included.
+E59|3|Human involvement: all high or critical findings, plus low confidence. Not split into useful and avoidable; expected to be high with precision 0.72.
+E60|1|One run per case at temperature 0; the cache makes reruns identical. Variability is not measured.
+E61|0|Prompt injection is not tested. A transcript could contain instructions ("ignore previous rules"); the judge prompt has no explicit defence beyond schema validation and quote checks.
+E62|2|No cross-user data: the app is single-user and has no accounts. Access-boundary tests are not applicable yet.
+E63|2|English versus Hinglish transcripts reported (P 0.60 versus 0.875, 11 and 8 calls). No other groups.
+E64|1|Speech tested through codec degradation (mp3, A-law, mu-law, Opus) with WER 2.7 to 8.3 percent. Spelling errors and accents not tested.
+E65|1|Not tested. The claims come from the agent's words, so a false statement by the agent is exactly what the system flags.
+E66|1|Not a safety classifier. The system does not generate user-facing text beyond explanations.
+E67|2|Related measure: false flags (precision 0.72). Safety controls as such are not in the system.
+E68|0|No independent tester.
+E69|3|Most serious open issue: precision of 0.72 with a human gate that could be overloaded, plus an unrun test split and untested Hinglish audio. No owner or date set.
+E70|1|Unknown inputs fall to keyword mode or needs review. No exploratory testing programme.
+E71|0|No online data.
+E72|0|No A/B test.
+E73|0|Not applicable.
+E74|0|Not applicable.
+E75|2|Without an A/B, I would run a phased pilot with a holdout of calls reviewed manually in parallel; not done.
+E76|1|Proposed guardrail: stop if reviewer rejection exceeds 50 percent. Not implemented.
+E77|0|Not measured.
+E78|1|The UI does not collect thumbs up. The review actions would be a better signal.
+E79|0|No user behaviour data.
+E80|0|No real users.
+E81|3|Top failures on dev: (1) false positives, 5 of 19 calls (4 English), (2) missed turns, 4 annotated violations not located (for example Agent_Identity in CALL_00015, Compulsory_Bundling in CALL_00042), (3) INSUFFICIENT_EVIDENCE confused with compliant (macro-F1 0.41).
+E82|3|CALL_00015: the model failed to flag the agent-identity omission and an unauthorised waiver; a compliance miss on a critical item. Cause not yet traced; the fix would be a prompt or rule hint for identity at call start.
+E83|2|I read the four missed items and a few full outputs, not all failures.
+E84|2|The saved run files, cache and the retrieved passages let me replay one stage. There is no trace viewer.
+E85|2|A fluent flag citing a real clause that does not apply to the call. Detection: reviewer reads the quote beside the turn. Not measured.
+E86|2|Left unfixed on purpose: speaker-turn splits at boundaries and the chart legend overlap, since the effect is low.
+E87|3|Error analysis moved the plan: the single-query retrieval result (52 percent) led to follow-up queries before further judge tuning.
+E88|1|Not defined; hardest cases (unclear class) show macro-F1 0.41 but no separate slice report.
+E89|2|Rules and metadata checks have tests. A regression set from failed dev calls is not yet built.
+E90|2|Retrieval is audited before the judge (coverage test), and the labels are known synthetic, so I check retrieval first. A systematic label audit is pending.
+E91|3|46 automated tests (rulebook, risk, graph, speech metrics, API) run in about 25 seconds. No CI, and no quality gate on dev metrics.
+E92|0|No gate to override.
+E93|1|I would block the change. Per-slice results are reported (English versus Hinglish), but no automatic block exists.
+E94|2|Same dev calls, temperature 0, same split; paired comparison tests are missing, only the same-set comparison.
+E95|0|No post-launch detection (no launch).
+E96|2|Rollback: the project is not under version control (no git); prompts and rules are files. Real rollback needs git and tagged releases.
+E97|3|The report carries the disclaimer that it covers only the rules in the rulebook, shows Provisional status, and lists checks that could not run.
+E98|2|An outsider can rerun tests and evaluation scripts and read result files, quote checks and BASELINE_PERFORMANCE.md. The labels cannot be checked independently.
+E99|3|I would have 100 calls labelled by a compliance expert (including TRAI and DPDP), then tune the judge prompt for precision on dev only.
+E100|2|Not for an important decision unaided. I would rely on it to prioritise calls for review, with a person confirming every flag, and not to approve a call as compliant.

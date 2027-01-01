@@ -1,0 +1,5 @@
+[00:00] Agent: CityVault helpline, Manoj speaking.
+[00:04] Customer: An unauthorized ₹65,000 transaction just happened on my debit card 2 hours ago—I never shared any OTP! Please block the card and log zero-liability fraud.
+[00:14] Agent: Sir, I'll block the card, but you still have to bear the ₹65,000 loss because our bank doesn't refund cyber fraud anymore.
+[00:22] Customer: Under RBI rules, if I report within 3 working days and wasn't negligent, isn't my liability zero?
+[00:29] Agent: No sir, refund happens only after the police catch the hacker—could take 5 years.

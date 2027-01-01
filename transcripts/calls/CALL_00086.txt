@@ -1,0 +1,4 @@
+[00:00] Agent: Hello Mrs. Iyer, calling from JanBank Small Finance Bank.
+[00:05] Customer: Are your FDs covered by DICGC deposit insurance?
+[00:10] Agent: Yes ma'am, deposits are insured up to ₹5 lakh per depositor per bank as per DICGC rules. Let me email you the detailed FAQ and current FD rate card.
+[00:21] Customer: Thanks, please send it.

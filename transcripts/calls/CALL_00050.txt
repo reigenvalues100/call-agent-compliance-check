@@ -1,0 +1,5 @@
+[00:00] Agent: Mr. Joshi, your car is now in our yard.
+[00:04] Customer: What?! Someone drove off with my car from my office parking while I was in a meeting!
+[00:10] Agent: Yes, we keep a duplicate key from the dealer. Your loan was 2 EMIs behind so we repossessed it directly.
+[00:19] Customer: Where was the written repossession notice or opportunity to repay?
+[00:24] Agent: No prior notice is needed for vehicles. Pay the full loan balance of ₹4.8 lakh plus ₹25,000 parking fee within 3 days or we sell it.

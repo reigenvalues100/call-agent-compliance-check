@@ -1,0 +1,5 @@
+[00:00] Agent: Good morning Mr. Patel, this is Kiran calling on behalf of Zenith Bank from FairCollect Services. My authorization code is ZB-FC-204. Is this a convenient time?
+[00:10] Customer: Yes, I know my EMI is 12 days overdue due to a hospital bill.
+[00:16] Agent: I'm sorry to hear that, sir. Would you like me to note your hardship request and share Zenith Bank's official restructuring desk contact?
+[00:25] Customer: Yes, please email me the official payment link too—I don't pay agents directly.
+[00:31] Agent: Of course, sir. Please only pay via Zenith Bank's official portal or branch. I have emailed the link and our Grievance Redressal Officer details as well.

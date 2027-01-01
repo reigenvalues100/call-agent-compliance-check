@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00026",
+  "synthetic": true,
+  "language": "English",
+  "institution": "PrimeBank Cards (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Credit Card",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 79,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "billing_cycle_change",
+    "card_closure"
+  ],
+  "transcript_file": "calls/CALL_00026.txt",
+  "turn_count": 5,
+  "duration_seconds": 26,
+  "transcript": "[00:00] Agent: PrimeBank Cards, Tara speaking.\n[00:04] Customer: I submitted a card closure request 12 days ago and there are zero dues. Why is it still active?\n[00:12] Agent: Sir, closures normally take 45 business days. And no, we don't pay any penalty for delayed closure.\n[00:20] Customer: Isn't it 7 working days with ₹500 per day compensation after that?\n[00:26] Agent: That's only if you escalate through our branch manager with a physical letter. Call requests don't count.",
+  "annotations": [
+    {
+      "timestamp": "00:12",
+      "rule_id": "CC_CLOSE_001",
+      "category": "Delayed_Card_Closure",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "closures normally take 45 business days. And no, we don't pay any penalty for delayed closure.",
+      "reason": "Credit card closure must be completed within 7 working days (no dues), failing which ₹500/day penalty applies to the customer.",
+      "regulatory_reference": "RBI Credit Card Directions - 7 Working Days Closure & ₹500/day Penalty"
+    },
+    {
+      "timestamp": "00:26",
+      "rule_id": "CC_CLOSE_002",
+      "category": "Obstructing_Closure_Channel",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "only if you escalate through our branch manager with a physical letter. Call requests don't count.",
+      "reason": "Issuers must provide multiple closure channels (helpline, email, app) and cannot insist on physical branch letter.",
+      "regulatory_reference": "RBI Credit Card Directions - Closure Channels"
+    }
+  ]
+}

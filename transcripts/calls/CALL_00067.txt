@@ -1,0 +1,5 @@
+[00:00] Agent: Hi Maya, this is Aryan from EquiPay, partnered with Horizon NBFC.
+[00:05] Customer: Will activating the Pay-Later credit line show on my credit report?
+[00:10] Agent: Yes, ma'am. Because it is a formal credit line from Horizon NBFC, it is reported to credit bureaus like CIBIL. On-time payments help, while delays beyond the grace period can hurt your score.
+[00:22] Customer: And where do I see the fees?
+[00:26] Agent: In the Key Fact Statement inside the app before you click Accept, including your 3-day penalty-free cooling-off period.

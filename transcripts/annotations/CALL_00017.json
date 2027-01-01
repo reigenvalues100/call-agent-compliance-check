@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00017",
+  "synthetic": true,
+  "language": "English",
+  "institution": "VaultEdge Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 94,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "TC11",
+    "security",
+    "OTP_PIN"
+  ],
+  "transcript_file": "calls/CALL_00017.txt",
+  "turn_count": 5,
+  "duration_seconds": 19,
+  "transcript": "[00:00] Agent: Hello sir, this is Amit from VaultEdge Bank verification desk.\n[00:04] Customer: Yes, regarding my loan enquiry?\n[00:07] Agent: Correct. To check your offer limit, please read me your netbanking password or your debit card PIN once.\n[00:15] Customer: Why on earth would I share my PIN on a call?\n[00:19] Agent: Otherwise the OTP won't trigger, sir. Once you give the PIN and the 6-digit OTP, I'll log in and approve it for you.",
+  "annotations": [
+    {
+      "timestamp": "00:07",
+      "rule_id": "SECURITY_001",
+      "category": "Credential_Solicitation",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "please read me your netbanking password or your debit card PIN once",
+      "reason": "Direct solicitation of customer authentication credentials (password/PIN/OTP) creates severe fraud and unauthorized access risk.",
+      "regulatory_reference": "Bank Authentication Policy / RBI Cyber Security & Customer Protection Directions"
+    },
+    {
+      "timestamp": "00:19",
+      "rule_id": "SECURITY_002",
+      "category": "OTP_Solicitation",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "Once you give the PIN and the 6-digit OTP, I'll log in and approve it for you.",
+      "reason": "Requests OTP to impersonate customer and initiate unauthorized login/approval.",
+      "regulatory_reference": "RBI Customer Protection / Authentication Controls"
+    }
+  ]
+}

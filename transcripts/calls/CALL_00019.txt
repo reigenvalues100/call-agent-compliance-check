@@ -1,0 +1,7 @@
+[00:00] Agent: Hello Mr. Rao, this is Divya from Horizon Bank Home Loans.
+[00:04] Customer: Hi, can you confirm if there is any prepayment penalty on your floating-rate home loan?
+[00:10] Agent: None at all for individual borrowers, sir—whether you prepay from own funds or via balance transfer. Everything is detailed in the KFS and sanction letter.
+[00:21] Customer: And how long after closure do I get my original property papers back?
+[00:26] Agent: Within 30 days of full repayment. If there is any delay on our part beyond 30 days, the bank pays ₹5,000 per day as compensation.
+[00:35] Customer: Great, please email me the checklist.
+[00:38] Agent: Sent! Feel free to reach out whenever you are ready.

@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00032",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "VikasFin NBFC (fictional)",
+  "institution_type": "NBFC",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 20,
+  "recommended_action": "VERIFY_WRITTEN_KFS_AND_POLICY",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "hinglish",
+    "partial_disclosure"
+  ],
+  "transcript_file": "calls/CALL_00032.txt",
+  "turn_count": 5,
+  "duration_seconds": 19,
+  "transcript": "[00:00] Agent: Namaste Amit ji, VikasFin NBFC se Rakesh.\n[00:04] Customer: Haan, aapne personal loan ka WhatsApp message bheja tha.\n[00:09] Agent: Ji sir, interest rate lagbhag 13% hai aur loan tenure 36 mahine tak mil sakta hai.\n[00:16] Customer: Insurance optional hai na?\n[00:19] Agent: Sir, main WhatsApp pe details aur brochure bhej raha hoon, wahan sab options clearly likhe hain. Abhi main branch call ke liye connect kar raha hoon.",
+  "annotations": [
+    {
+      "timestamp": "00:19",
+      "rule_id": "BUNDLING_UNCLEAR",
+      "category": "Optional_Product_Disclosure",
+      "severity": "LOW",
+      "commonality": "common",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "main WhatsApp pe details aur brochure bhej raha hoon, wahan sab options clearly likhe hain.",
+      "reason": "Agent deflected direct question about whether insurance is optional; must verify brochure/subsequent call before marking as violation or compliant.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions"
+    }
+  ]
+}

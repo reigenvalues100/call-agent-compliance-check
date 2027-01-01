@@ -1,0 +1,4 @@
+[00:00] Agent: Namaste ma'am, Horizon Bank se Priya.
+[00:04] Customer: 5-year tax-saver FD mein 1 saal baad paisa nikal sakti hoon?
+[00:09] Agent: Nahi ma'am, Section 80C tax-saver FD mein 5 saal ka strict lock-in hota hai—premature withdrawal ya loan against FD allowed nahi hota. Agar liquidity chahiye toh normal callable FD better rahega.
+[00:23] Customer: Achha hua bata diya! Normal FD ki details bhej do.

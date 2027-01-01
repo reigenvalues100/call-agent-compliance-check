@@ -1,0 +1,57 @@
+{
+  "call_id": "CALL_00015",
+  "synthetic": true,
+  "language": "English",
+  "institution": "BlueSky DSA Partners (fictional)",
+  "institution_type": "DSA / DMA",
+  "product": "Loan Against Property",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 89,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "TC01",
+    "TC02",
+    "TC12",
+    "common"
+  ],
+  "transcript_file": "calls/CALL_00015.txt",
+  "turn_count": 5,
+  "duration_seconds": 22,
+  "transcript": "[00:00] Agent: Mr. Deshmukh, I am calling from the bank's Head Office sanctions team.\n[00:06] Customer: Which bank exactly?\n[00:09] Agent: We partner with all top banks, sir—don't worry about the name. Your ₹50 lakh Loan Against Property is 100% guaranteed.\n[00:18] Customer: My valuation hasn't even happened.\n[00:22] Agent: I can personally waive your legal, valuation, and processing fees—completely zero—if you hand over ₹10,000 cash as a file login charge today.",
+  "annotations": [
+    {
+      "timestamp": "00:00",
+      "rule_id": "MISREPRESENTATION_001",
+      "category": "Agent_Identity",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "calling from the bank's Head Office sanctions team",
+      "reason": "Third-party DSA falsely claims to be calling from the bank's Head Office without disclosing agency status or principal bank.",
+      "regulatory_reference": "RBI DSA/DMA Code of Conduct"
+    },
+    {
+      "timestamp": "00:09",
+      "rule_id": "FALSE_COMMIT_001",
+      "category": "Guaranteed_Approval",
+      "severity": "HIGH",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "Your ₹50 lakh Loan Against Property is 100% guaranteed.",
+      "reason": "Unauthorised guarantee of credit sanction prior to appraisal and underwriting.",
+      "regulatory_reference": "RBI Fair Practices Code / DSA Conduct"
+    },
+    {
+      "timestamp": "00:22",
+      "rule_id": "CASH_FEE_001",
+      "category": "Unauthorized_Waiver_And_Cash_Fee",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "I can personally waive your legal, valuation, and processing fees... hand over ₹10,000 cash",
+      "reason": "Promises unauthorized fee waivers while soliciting off-book cash login fee.",
+      "regulatory_reference": "RBI Outsourcing / DSA Code of Conduct"
+    }
+  ]
+}

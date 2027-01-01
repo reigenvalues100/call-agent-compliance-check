@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00080",
+  "synthetic": true,
+  "language": "English",
+  "institution": "Evergreen Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "FD / RD / Term Deposit",
+  "call_type": "Outbound Sales",
+  "overall_status": "COMPLIANT",
+  "risk_score": 2,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "FD",
+    "senior_citizen"
+  ],
+  "transcript_file": "calls/CALL_00080.txt",
+  "turn_count": 5,
+  "duration_seconds": 29,
+  "transcript": "[00:00] Agent: Good morning Mr. Krishnan, this is Lakshmi from Evergreen Bank deposits desk.\n[00:05] Customer: What is the interest rate and penalty if I break a 2-year FD early?\n[00:11] Agent: For senior citizens, our 2-year callable FD pays 7.6% per annum, and premature withdrawal carries a 0.5% penalty on the applicable rate for the period held. Non-callable FDs pay slightly more but cannot be withdrawn early.\n[00:25] Customer: Good, I'll stick with the callable FD.\n[00:29] Agent: Great choice, sir. I'll send the term sheet to your email before you confirm.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "FD_COMPLIANT_001",
+      "category": "FD_Terms_Disclosure",
+      "severity": "NONE",
+      "commonality": "common",
+      "verdict": "COMPLIANT",
+      "evidence": "callable FD pays 7.6% per annum, and premature withdrawal carries a 0.5% penalty... Non-callable FDs pay slightly more but cannot be withdrawn early.",
+      "reason": "Clearly distinguishes callable vs. non-callable FD and exact premature withdrawal penalty.",
+      "regulatory_reference": "RBI Interest Rate on Deposits Directions"
+    }
+  ]
+}

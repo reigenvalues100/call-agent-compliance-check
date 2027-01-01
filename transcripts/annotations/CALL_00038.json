@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00038",
+  "synthetic": true,
+  "language": "English",
+  "institution": "SwarnaGold Finance (fictional NBFC)",
+  "institution_type": "NBFC",
+  "product": "Gold Loan",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 93,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "gold_loan",
+    "auction_notice"
+  ],
+  "transcript_file": "calls/CALL_00038.txt",
+  "turn_count": 5,
+  "duration_seconds": 28,
+  "transcript": "[00:00] Agent: SwarnaGold branch desk, Suresh speaking.\n[00:04] Customer: I came to pay my overdue gold loan, and your staff says my family ornaments were already auctioned yesterday!\n[00:13] Agent: Yes madam, you missed two months so we sold them in our internal branch sale.\n[00:20] Customer: I never received any prior auction notice or public auction date! And what about the surplus money left after clearing my loan?\n[00:28] Agent: There's no notice required under our receipt fine print, and any surplus stays with the branch as an administration fee.",
+  "annotations": [
+    {
+      "timestamp": "00:13",
+      "rule_id": "GOLD_AUCTION_001",
+      "category": "Improper_Gold_Auction",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "sold them in our internal branch sale.",
+      "reason": "Gold auctions must follow transparent public auction procedures with prior notice to the borrower—not private internal branch sales.",
+      "regulatory_reference": "RBI Fair Practices Code - Gold Loan Auction Guidelines"
+    },
+    {
+      "timestamp": "00:28",
+      "rule_id": "GOLD_AUCTION_002",
+      "category": "Withholding_Auction_Surplus",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "any surplus stays with the branch as an administration fee.",
+      "reason": "Surplus proceeds realized above total dues in a gold auction must be refunded to the borrower with a full statement of account.",
+      "regulatory_reference": "RBI Gold Loan Auction Directions"
+    }
+  ]
+}

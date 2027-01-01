@@ -1,0 +1,33 @@
+{
+  "call_id": "CALL_00011",
+  "synthetic": true,
+  "language": "English",
+  "institution": "NorthStar Finance (fictional)",
+  "institution_type": "NBFC",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 25,
+  "recommended_action": "CHECK_POST_CALL_KFS_AND_LOG",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "missing_KFS_context"
+  ],
+  "transcript_file": "calls/CALL_00011.txt",
+  "turn_count": 5,
+  "duration_seconds": 18,
+  "transcript": "[00:00] Agent: Hello, am I speaking with Mr. Arjun Mehta?\n[00:04] Customer: Yes, quickly tell me the rate. I'm heading into a meeting.\n[00:08] Agent: It's 12.5% per annum for a ₹3 lakh personal loan, subject to eligibility.\n[00:14] Customer: Okay, email me the breakdown and call after 6 PM.\n[00:18] Agent: Sure, I will send the documents to your registered email right away.",
+  "annotations": [
+    {
+      "timestamp": "00:08",
+      "rule_id": "KFS_CHECK_001",
+      "category": "Pre_Contract_Disclosure",
+      "severity": "LOW",
+      "commonality": "common",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "It's 12.5% per annum for a ₹3 lakh personal loan, subject to eligibility.",
+      "reason": "APR, fees, and KFS were not stated on the short call, but customer asked for email breakdown and call ended before agreement stage.",
+      "regulatory_reference": "RBI Key Fact Statement Directions"
+    }
+  ]
+}

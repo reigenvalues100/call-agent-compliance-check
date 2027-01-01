@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00073",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "GlobalSwipe Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Forex / Prepaid Card",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 77,
+  "recommended_action": "MANUAL_REVIEW",
+  "scenario_tags": [
+    "uncommon",
+    "forex_markup",
+    "hidden_fees"
+  ],
+  "transcript_file": "calls/CALL_00073.txt",
+  "turn_count": 5,
+  "duration_seconds": 27,
+  "transcript": "[00:00] Agent: Hello Rohan sir, GlobalSwipe se Neha. Aap Europe jaa rahe ho—hamara Zero-Markup Forex Card le lo.\n[00:07] Customer: Sach mein zero markup hai? Card rate pe exact euro milega?\n[00:13] Agent: Bilkul zero charge sir, koi conversion spread nahi, koi ATM fee nahi, koi inactivity charge nahi!\n[00:21] Customer: Brochure pe chhote letters mein ₹3.5% DCC aur $5 ATM withdrawal likha hai—wo kya hai?\n[00:27] Agent: Woh bas formality ke liye likha hota hai sir, active nahi hota jab tak aap airport pe swipe na karo.",
+  "annotations": [
+    {
+      "timestamp": "00:13",
+      "rule_id": "FOREX_FEE_001",
+      "category": "Hidden_Forex_Markup_And_Charges",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "Bilkul zero charge sir, koi conversion spread nahi, koi ATM fee nahi, koi inactivity charge nahi!",
+      "reason": "Falsely advertises zero charges while minimizing active ATM, DCC, and forex fees.",
+      "regulatory_reference": "RBI Responsible Business Conduct / Prepaid & Forex Card Disclosures"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00046",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "ShopLater Pay (fictional LSP)",
+  "institution_type": "Digital Lending App / LSP",
+  "product": "BNPL / Pay-Later",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 83,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "BNPL",
+    "undisclosed_CIC_reporting"
+  ],
+  "transcript_file": "calls/CALL_00046.txt",
+  "turn_count": 5,
+  "duration_seconds": 25,
+  "transcript": "[00:00] Agent: ShopLater customer support, Rishi speaking.\n[00:04] Customer: Maine app pe ₹3,000 pay-later use kiya tha—ye mere CIBIL report mein 'personal loan' banke kaise aa gaya?\n[00:13] Agent: Sir, piche NBFC credit line hoti hai, jo loan ki tarah hi report hoti hai.\n[00:19] Customer: Sign-up pe likha tha 'wallet limit, no credit check'. Aur mujhe KFS bhi nahi mila.\n[00:25] Agent: Marketing banner pe alag likha rehta hai sir, chhote ₹3,000 checkout mein hum KFS nahi bhejte.",
+  "annotations": [
+    {
+      "timestamp": "00:25",
+      "rule_id": "BNPL_KFS_001",
+      "category": "Missing_KFS_And_Credit_Line_Misrep",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "chhote ₹3,000 checkout mein hum KFS nahi bhejte.",
+      "reason": "Omits mandatory KFS and lender disclosure for small-ticket digital credit/BNPL facility reported to credit bureaus.",
+      "regulatory_reference": "RBI Digital Lending Directions - KFS & CIC Reporting"
+    }
+  ]
+}

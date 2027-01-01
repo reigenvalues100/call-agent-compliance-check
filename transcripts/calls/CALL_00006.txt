@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Mr. Nair, this is Arjun from CrestCard Bank.
+[00:04] Customer: Hi, I received a Platinum credit card by courier today. I never applied for one.
+[00:11] Agent: Congratulations, sir! We upgraded eligible salary account holders automatically. I have already activated it on our end with an annual fee of ₹2,999.
+[00:22] Customer: I did not give consent for any card or ₹2,999 fee!
+[00:27] Agent: Sir, just keep it for one year and use it once. If you cancel now, ₹1,500 closure charges will apply.

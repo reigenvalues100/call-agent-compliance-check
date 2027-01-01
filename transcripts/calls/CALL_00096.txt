@@ -1,0 +1,4 @@
+[00:00] Agent: MetroTrust Grievance Desk, Meera speaking.
+[00:04] Customer: I'd like to convert my savings account to a zero-balance BSBD account and get a complaint number for last month's SMS fee.
+[00:13] Agent: Certainly sir. I've registered complaint MT-88219—you'll get a written resolution within 30 days, and if you aren't satisfied you may escalate free of cost to the RBI Integrated Ombudsman. I can also initiate the BSBD conversion with zero minimum balance.
+[00:29] Customer: Thank you, that was very clear.

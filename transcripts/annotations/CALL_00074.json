@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00074",
+  "synthetic": true,
+  "language": "English",
+  "institution": "NationalSave Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Savings / Salary Account",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 79,
+  "recommended_action": "MANUAL_REVIEW",
+  "scenario_tags": [
+    "uncommon",
+    "BSBD_account",
+    "minimum_balance"
+  ],
+  "transcript_file": "calls/CALL_00074.txt",
+  "turn_count": 5,
+  "duration_seconds": 26,
+  "transcript": "[00:00] Agent: NationalSave branch desk, Priya speaking.\n[00:04] Customer: I want to open a zero-balance Basic Savings Bank Deposit (BSBD) account.\n[00:10] Agent: Sir, we don't offer BSBD accounts to salaried people—you must deposit ₹25,000 minimum balance and buy a ₹1,200 debit card bundle.\n[00:20] Customer: Isn't BSBD a normal banking service available to everyone without minimum balance?\n[00:26] Agent: No sir, only for rural ration-card holders in our branch.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "BSBD_001",
+      "category": "BSBD_Account_Denial",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "don't offer BSBD accounts to salaried people—you must deposit ₹25,000 minimum balance",
+      "reason": "BSBD account must be offered as a normal banking service available to all without minimum balance requirements or bundled paid add-ons.",
+      "regulatory_reference": "RBI Master Circular on Customer Service - BSBD Account"
+    }
+  ]
+}

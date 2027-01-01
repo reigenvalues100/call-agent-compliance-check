@@ -1,0 +1,35 @@
+{
+  "call_id": "CALL_00088",
+  "synthetic": true,
+  "language": "English",
+  "institution": "PrimeBank India (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Insurance / ULIP Cross-Sell",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 82,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "common",
+    "uncommon",
+    "influencer_affiliate_sales",
+    "guaranteed_return"
+  ],
+  "transcript_file": "calls/CALL_00088.txt",
+  "turn_count": 5,
+  "duration_seconds": 26,
+  "transcript": "[00:00] Agent: Hey Rohan! Calling from FinGuruVIP partner desk—saw you clicked our Instagram reel about 'double your money in 3 years'.\n[00:09] Customer: Is this an RBI-guaranteed bank bond?\n[00:13] Agent: Yes bro, 100% safe bank product with guaranteed 24% annual return! Just pay ₹2 lakh today through this payment link.\n[00:22] Customer: Which regulated company is actually issuing this?\n[00:26] Agent: Just pay first, the policy PDF comes next week.",
+  "annotations": [
+    {
+      "timestamp": "00:13",
+      "rule_id": "MISSELLING_RETURN_001",
+      "category": "Unrealistic_Guaranteed_Return",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "100% safe bank product with guaranteed 24% annual return!",
+      "reason": "Unrealistic guaranteed return claim for an undisclosed third-party investment product via affiliate marketing.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions - Digital Marketing & Affiliates"
+    }
+  ]
+}

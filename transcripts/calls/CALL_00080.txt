@@ -1,0 +1,5 @@
+[00:00] Agent: Good morning Mr. Krishnan, this is Lakshmi from Evergreen Bank deposits desk.
+[00:05] Customer: What is the interest rate and penalty if I break a 2-year FD early?
+[00:11] Agent: For senior citizens, our 2-year callable FD pays 7.6% per annum, and premature withdrawal carries a 0.5% penalty on the applicable rate for the period held. Non-callable FDs pay slightly more but cannot be withdrawn early.
+[00:25] Customer: Good, I'll stick with the callable FD.
+[00:29] Agent: Great choice, sir. I'll send the term sheet to your email before you confirm.

@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00005",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "ZapCash Digital (fictional LSP)",
+  "institution_type": "Digital Lending App / LSP",
+  "product": "Digital Lending App Loan",
+  "call_type": "Inbound Support",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 88,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "cooling_off",
+    "digital_lending"
+  ],
+  "transcript_file": "calls/CALL_00005.txt",
+  "turn_count": 5,
+  "duration_seconds": 29,
+  "transcript": "[00:00] Agent: Hello, ZapCash support se Pooja bol rahi hoon.\n[00:04] Customer: Madam, maine kal hi ₹25,000 ka loan liya tha. Mujhe ab cancel karna hai, main principal lautane ko ready hoon.\n[00:13] Agent: Sir, ek baar paisa account mein aa gaya toh cancellation allowed nahi hota. Aapko pura 6 mahine ka interest aur 5% foreclosure charge dena padega.\n[00:24] Customer: Par RBI ka cooling-off period hota hai na 3 din ka?\n[00:29] Agent: Sir, wo sirf banks ke liye hota hai, digital apps par apply nahi hota. Ya toh poora ₹32,000 pay karo ya EMI continue rakho.",
+  "annotations": [
+    {
+      "timestamp": "00:13",
+      "rule_id": "DL_COOLING_001",
+      "category": "Cooling_Off_Refusal",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "ek baar paisa account mein aa gaya toh cancellation allowed nahi hota. Aapko pura 6 mahine ka interest aur 5% foreclosure charge dena padega.",
+      "reason": "Denies borrower's mandatory cooling-off/look-up exit right without penalty upon paying principal and proportionate APR.",
+      "regulatory_reference": "RBI Digital Lending Directions - Cooling-off / Look-up Period"
+    },
+    {
+      "timestamp": "00:29",
+      "rule_id": "MISREPRESENTATION_004",
+      "category": "Regulatory_Misstatement",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "wo sirf banks ke liye hota hai, digital apps par apply nahi hota",
+      "reason": "Falsely claims cooling-off rules do not apply to digital lending apps partnered with REs.",
+      "regulatory_reference": "RBI Digital Lending Directions"
+    }
+  ]
+}

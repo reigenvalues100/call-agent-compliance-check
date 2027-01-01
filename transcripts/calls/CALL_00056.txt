@@ -1,0 +1,5 @@
+[00:00] Agent: PrimeGold desk, Harish speaking.
+[00:04] Customer: I paid off my entire gold loan 38 days ago. Why isn't my necklace returned yet?
+[00:11] Agent: Sir, we moved your packet to our regional vault during renovation. It will take another 3 weeks.
+[00:19] Customer: What about the ₹5,000 per day compensation for delay beyond 30 days?
+[00:25] Agent: That rule is only for house title deeds, sir, not for gold jewelry.

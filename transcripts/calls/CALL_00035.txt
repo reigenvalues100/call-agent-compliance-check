@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Manoj ji, EasyEMI se Deepak.
+[00:04] Customer: Sir mera pichhla ₹2 lakh loan ka 2 EMI pending hai, main thoda tight hoon.
+[00:11] Agent: Bilkul tension mat lo! Main naya ₹3 lakh loan approve kar deta hoon—purana overdue usi se adjust kar denge aur ₹1 lakh cash mil jayega.
+[00:22] Customer: Par mera burden aur interest double nahi ho jayega?
+[00:27] Agent: Abhi CIBIL bachana hai toh yahi ek raasta hai, sign kar do turant.

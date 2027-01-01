@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00033",
+  "synthetic": true,
+  "language": "English",
+  "institution": "SilverLine Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Credit Card",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 71,
+  "recommended_action": "MANUAL_REVIEW",
+  "scenario_tags": [
+    "uncommon",
+    "co_branded_misrep",
+    "consent"
+  ],
+  "transcript_file": "calls/CALL_00033.txt",
+  "turn_count": 5,
+  "duration_seconds": 23,
+  "transcript": "[00:00] Agent: Hi Kavya, this is Rohan calling from FlyEasy Airlines.\n[00:05] Customer: Wait, are you calling about my flight booking?\n[00:09] Agent: Actually it's a co-branded FlyEasy-SilverLine credit card. Your points will get locked if you don't sign up for this ₹5,000 fee card.\n[00:19] Customer: My frequent flyer miles will expire?\n[00:23] Agent: Yes ma'am, that's the new airline partner policy.",
+  "annotations": [
+    {
+      "timestamp": "00:00",
+      "rule_id": "MISREPRESENTATION_005",
+      "category": "Co_Brand_Identity_Misrepresentation",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "calling from FlyEasy Airlines.",
+      "reason": "Sales agent selling bank credit card disguises identity as airline support.",
+      "regulatory_reference": "RBI Credit Card Directions / Co-branding Conduct"
+    },
+    {
+      "timestamp": "00:09",
+      "rule_id": "COERCION_004",
+      "category": "False_Loss_Threat",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "Your points will get locked if you don't sign up for this ₹5,000 fee card.",
+      "reason": "Misleading threat of losing earned loyalty points to force card purchase.",
+      "regulatory_reference": "RBI Mis-selling Directions"
+    }
+  ]
+}

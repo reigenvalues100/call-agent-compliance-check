@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00020",
+  "synthetic": true,
+  "language": "English",
+  "institution": "CashBridge Digital (fictional LSP)",
+  "institution_type": "Digital Lending App / LSP",
+  "product": "Digital Lending App Loan",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 87,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "grievance_redressal",
+    "digital_lending"
+  ],
+  "transcript_file": "calls/CALL_00020.txt",
+  "turn_count": 5,
+  "duration_seconds": 23,
+  "transcript": "[00:00] Agent: CashBridge helpdesk, Vivek speaking.\n[00:03] Customer: Who is the actual NBFC lender behind my loan? And please share your Grievance Redressal Officer's email.\n[00:11] Agent: Sir, our lender partner is confidential. You only talk to CashBridge.\n[00:16] Customer: I need to file a formal complaint. Can I escalate to the RBI Ombudsman if it's unresolved in 30 days?\n[00:23] Agent: No sir, RBI Ombudsman doesn't take app complaints. You must wait 6 months and pay ₹500 ticket fee to reopen your complaint.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "DL_GRO_001",
+      "category": "Hidden_RE_And_GRO",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "our lender partner is confidential. You only talk to CashBridge.",
+      "reason": "LSPs must disclose the Regulated Entity name upfront and publish GRO contact details prominently.",
+      "regulatory_reference": "RBI Digital Lending Directions - Grievance Redressal & Disclosures"
+    },
+    {
+      "timestamp": "00:23",
+      "rule_id": "DL_GRO_002",
+      "category": "Blocking_Ombudsman_Escalation",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "RBI Ombudsman doesn't take app complaints. You must wait 6 months and pay ₹500 ticket fee",
+      "reason": "Misstates borrower's right to escalate free of cost to RBI Integrated Ombudsman after 30 days.",
+      "regulatory_reference": "Reserve Bank - Integrated Ombudsman Scheme, 2021"
+    }
+  ]
+}

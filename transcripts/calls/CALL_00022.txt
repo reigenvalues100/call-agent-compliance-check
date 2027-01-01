@@ -1,0 +1,5 @@
+[00:00] Agent: Hello, am I speaking with Mr. Sandeep Joshi?
+[00:04] Customer: No, I am his brother-in-law. Sandeep left his phone here.
+[00:09] Agent: Oh okay, can you tell him his ₹6 lakh personal loan EMI of ₹18,400 bounced last week, and his CIBIL dropped to 612?
+[00:19] Customer: Wait, I didn't know he had a loan!
+[00:23] Agent: Yes, he also has an overdue credit card of ₹45,000. Please remind him to pay before Friday.

@@ -1,0 +1,5 @@
+[00:00] Agent: Good afternoon Ms. Kulkarni, this is Meera from SummitCard Services.
+[00:05] Customer: Hi, I got an SMS saying my credit limit jumped from ₹1 lakh to ₹3.5 lakh.
+[00:11] Agent: Yes ma'am, we have already permanently increased your limit without waiting for your request because your spending is high.
+[00:19] Customer: Wait, I specifically told you last month I want to keep my limit capped at ₹1 lakh.
+[00:25] Agent: Don't worry, it's already active. Keeping a higher limit is compulsory for our Rewards tier now.

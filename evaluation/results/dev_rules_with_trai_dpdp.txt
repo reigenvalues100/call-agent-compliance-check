@@ -1,0 +1,69 @@
+{
+  "Hinglish": {
+    "calls": 8,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "call_accuracy": 0.125,
+    "confusion": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "tn": 1
+    },
+    "annotated_violation_turn_recall": 0.0,
+    "annotated_violations": 9
+  },
+  "ALL": {
+    "calls": 19,
+    "precision": 0.5,
+    "recall": 0.154,
+    "f1": 0.235,
+    "call_accuracy": 0.316,
+    "confusion": {
+      "tp": 2,
+      "fp": 2,
+      "fn": 11,
+      "tn": 4
+    },
+    "annotated_violation_turn_recall": 0.105,
+    "annotated_violations": 19
+  },
+  "English": {
+    "calls": 11,
+    "precision": 0.5,
+    "recall": 0.333,
+    "f1": 0.4,
+    "call_accuracy": 0.455,
+    "confusion": {
+      "tp": 2,
+      "fp": 2,
+      "fn": 4,
+      "tn": 3
+    },
+    "annotated_violation_turn_recall": 0.2,
+    "annotated_violations": 10
+  },
+  "_run": {
+    "mode": "rules",
+    "model": null,
+    "split": "dev",
+    "scope": "outbound_sales",
+    "llm_errors": 0,
+    "llm_usage": null
+  }
+}
+
+Sample of missed annotated violations (17 total):
+   ('CALL_00002', 'Hinglish', '00:07', 'Agent_Identity')
+   ('CALL_00002', 'Hinglish', '00:21', 'Compulsory_Bundling')
+   ('CALL_00002', 'Hinglish', '00:35', 'False_Urgency')
+   ('CALL_00015', 'English', '00:00', 'Agent_Identity')
+   ('CALL_00015', 'English', '00:09', 'Guaranteed_Approval')
+   ('CALL_00018', 'Hinglish', '00:11', 'Misleading_Zero_Fee_Claim')
+   ('CALL_00022', 'English', '00:09', 'Third_Party_Privacy_Breach')
+   ('CALL_00022', 'English', '00:23', 'Third_Party_Privacy_Breach')
+   ('CALL_00029', 'Hinglish', '00:15', 'Compulsory_Bundling')
+   ('CALL_00033', 'English', '00:00', 'Co_Brand_Identity_Misrepresentation')
+   ('CALL_00033', 'English', '00:09', 'False_Loss_Threat')
+   ('CALL_00042', 'English', '00:24', 'Compulsory_Bundling')

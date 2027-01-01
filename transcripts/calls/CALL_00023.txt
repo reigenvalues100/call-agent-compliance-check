@@ -1,0 +1,5 @@
+[00:00] Agent: Good morning, am I speaking with Ms. Ritu Sharma?
+[00:04] Customer: Yes, hi.
+[00:07] Agent: I am calling from SafeCredit NBFC regarding your inquiry for a personal loan.
+[00:12] Customer: Sorry, I am entering an elevator—hello? Can you hear me?
+[00:17] Agent: Hello ma'am? I will call you back later when you have signal.

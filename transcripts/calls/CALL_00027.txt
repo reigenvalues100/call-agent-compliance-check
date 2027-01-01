@@ -1,0 +1,5 @@
+[00:00] Agent: Hello sir, ShreeCredit se Pawan. ₹4 lakh loan ready hai.
+[00:05] Customer: Nahi chahiye bhai, mera number list se hata do please.
+[00:10] Agent: Sir, refuse karoge toh hum system mein 'customer declined credit' mark kar denge aur aapka CIBIL 50 point gir jayega.
+[00:19] Customer: Ye kya bakwas hai? Mujhe dobara call mat karna.
+[00:24] Agent: Thik hai, par meri partner team 4 baje call karegi confirmation ke liye.

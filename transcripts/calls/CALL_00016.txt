@@ -1,0 +1,7 @@
+[00:00] Agent: Namaste Rohit ji, main Neha bol rahi hoon JanSeva Bank credit card team se. Kya abhi 2 minute baat ho sakti hai?
+[00:07] Customer: Haan, boliye.
+[00:09] Agent: Sir, ek optional lifetime-free card offer hai, lekin agar aap late payment karte hain toh finance charges 3.5% per month lagte hain. Annual fee zero hai.
+[00:20] Customer: Thik hai, par mujhe abhi nahi lena.
+[00:24] Agent: Bilkul koi problem nahi sir. Aap chahte hain ki hum future promotional calls ke liye DND mark kar dein?
+[00:31] Customer: Haan, please DND mark kar do.
+[00:34] Agent: Done sir, DND request register kar li hai. Dhanyavaad aur aapka din shubh ho!

@@ -1,0 +1,33 @@
+{
+  "call_id": "CALL_00100",
+  "synthetic": true,
+  "language": "English",
+  "institution": "SilverEdge Wealth (fictional DSA)",
+  "institution_type": "DSA / DMA",
+  "product": "Insurance / ULIP Cross-Sell",
+  "call_type": "Outbound Sales",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 30,
+  "recommended_action": "VERIFY_ADVISOR_LICENSE_AND_DISCLOSURE",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "third_party_cross_sell"
+  ],
+  "transcript_file": "calls/CALL_00100.txt",
+  "turn_count": 4,
+  "duration_seconds": 19,
+  "transcript": "[00:00] Agent: Hello Mr. Malhotra, calling from SilverEdge about retirement planning.\n[00:06] Customer: Are you calling on behalf of a bank?\n[00:10] Agent: We are an independent distributor working with multiple insurers. Let me schedule a Zoom call with a licensed advisor if you're interested.\n[00:19] Customer: Maybe send an intro email first.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "DSA_CHECK_001",
+      "category": "Distributor_Identity_Disclosure",
+      "severity": "LOW",
+      "commonality": "common",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "We are an independent distributor working with multiple insurers.",
+      "reason": "Honestly discloses distributor role; no product terms pitched yet so compliance depends on downstream advisor meeting.",
+      "regulatory_reference": "RBI / IRDAI Distribution Guidelines"
+    }
+  ]
+}

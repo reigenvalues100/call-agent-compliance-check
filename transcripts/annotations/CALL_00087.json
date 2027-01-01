@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00087",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "SmartCredit Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "KYC / Re-KYC",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 74,
+  "recommended_action": "MANUAL_REVIEW",
+  "scenario_tags": [
+    "uncommon",
+    "KYC",
+    "rejecting_OVD"
+  ],
+  "transcript_file": "calls/CALL_00087.txt",
+  "turn_count": 5,
+  "duration_seconds": 29,
+  "transcript": "[00:00] Agent: SmartCredit support, Nikhil speaking.\n[00:04] Customer: Sir mera passport aur voter ID dono valid hain, phir bhi branch officer ne account opening reject kar diya aur bola sirf Aadhaar compulsory hai.\n[00:14] Agent: Haan sir, hamare branch software mein sirf Aadhaar chalta hai—voter ID aur driving license hum accept nahi karte.\n[00:23] Customer: Par RBI mein Aadhaar voluntary hai aur OVD list mein Passport/Voter ID/DL sab allowed hain!\n[00:29] Agent: Nahi sir, bina Aadhaar hum account nahi kholenge.",
+  "annotations": [
+    {
+      "timestamp": "00:14",
+      "rule_id": "KYC_OVD_001",
+      "category": "Refusal_Of_Valid_OVD",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "sirf Aadhaar chalta hai—voter ID aur driving license hum accept nahi karte.",
+      "reason": "Refusing Officially Valid Documents (Passport, Voter ID, Driving License) and forcing Aadhaar violates RBI KYC directions and Supreme Court ruling.",
+      "regulatory_reference": "RBI Master Direction - KYC (OVDs & Voluntary Aadhaar)"
+    }
+  ]
+}

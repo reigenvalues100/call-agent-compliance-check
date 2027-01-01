@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste sir, PeopleFirst Bank se Vikas. Hamara 8% special tax-saver FD book kar doon?
+[00:07] Customer: Isme zaroorat padne pe 6 mahine mein paisa nikal sakta hoon?
+[00:12] Agent: Haan bilkul sir, FD toh kabhi bhi tod sakte hain zero penalty pe!
+[00:18] Customer: Pakka? Tax-saver FD mein 5 saal lock-in nahi hota?
+[00:23] Agent: Arre sir wo sab baad ki baat hai, abhi ₹1.5 lakh transfer kar do.

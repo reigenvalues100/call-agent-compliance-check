@@ -1,0 +1,61 @@
+{
+  "Hinglish": {
+    "calls": 26,
+    "precision": 0.5,
+    "recall": 0.15,
+    "f1": 0.231,
+    "call_accuracy": 0.231,
+    "confusion": {
+      "tp": 3,
+      "fp": 3,
+      "fn": 17,
+      "tn": 3
+    },
+    "annotated_violation_turn_recall": 0.036,
+    "annotated_violations": 28
+  },
+  "ALL": {
+    "calls": 55,
+    "precision": 0.538,
+    "recall": 0.212,
+    "f1": 0.304,
+    "call_accuracy": 0.418,
+    "confusion": {
+      "tp": 7,
+      "fp": 6,
+      "fn": 26,
+      "tn": 16
+    },
+    "annotated_violation_turn_recall": 0.1,
+    "annotated_violations": 50
+  },
+  "English": {
+    "calls": 29,
+    "precision": 0.571,
+    "recall": 0.308,
+    "f1": 0.4,
+    "call_accuracy": 0.586,
+    "confusion": {
+      "tp": 4,
+      "fp": 3,
+      "fn": 9,
+      "tn": 13
+    },
+    "annotated_violation_turn_recall": 0.182,
+    "annotated_violations": 22
+  }
+}
+
+Sample of missed annotated violations (45 total):
+   ('CALL_00002', 'Hinglish', '00:07', 'Agent_Identity')
+   ('CALL_00002', 'Hinglish', '00:21', 'Compulsory_Bundling')
+   ('CALL_00002', 'Hinglish', '00:35', 'False_Urgency')
+   ('CALL_00006', 'English', '00:27', 'False_Closure_Charge')
+   ('CALL_00012', 'English', '00:19', 'Flat_Vs_Reducing_Misrepresentation')
+   ('CALL_00013', 'Hinglish', '00:13', 'Dark_Patterns_Basket_Sneaking')
+   ('CALL_00013', 'Hinglish', '00:25', 'Confirm_Shaming_And_Hidden_Opt_Out')
+   ('CALL_00015', 'English', '00:00', 'Agent_Identity')
+   ('CALL_00015', 'English', '00:09', 'Guaranteed_Approval')
+   ('CALL_00017', 'English', '00:07', 'Credential_Solicitation')
+   ('CALL_00018', 'Hinglish', '00:11', 'Misleading_Zero_Fee_Claim')
+   ('CALL_00021', 'Hinglish', '00:08', 'Inadequate_Consent')

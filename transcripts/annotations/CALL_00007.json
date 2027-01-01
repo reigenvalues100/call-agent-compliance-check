@@ -1,0 +1,35 @@
+{
+  "call_id": "CALL_00007",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "UnityBank Cards (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Credit Card",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 82,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "grace_period",
+    "credit_card",
+    "CIC_reporting"
+  ],
+  "transcript_file": "calls/CALL_00007.txt",
+  "turn_count": 5,
+  "duration_seconds": 27,
+  "transcript": "[00:00] Agent: UnityBank Cards helpline, Nitin speaking.\n[00:04] Customer: Bhai, mera due date 10 tareek tha, maine 12 tareek ko full payment kar diya. Phir bhi ₹1,200 late fee aur CIBIL report kar diya?\n[00:14] Agent: Sir, payment 2 din late tha. System 11 tareek subah hi late fee laga deta hai aur credit bureau ko report bhej deta hai.\n[00:23] Customer: 3 din ka grace period nahi milta kya?\n[00:27] Agent: Nahi sir, due date cross hote hi penalty aur past-due reporting compulsory hai.",
+  "annotations": [
+    {
+      "timestamp": "00:14",
+      "rule_id": "CC_GRACE_001",
+      "category": "Grace_Period_Violation",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "System 11 tareek subah hi late fee laga deta hai aur credit bureau ko report bhej deta hai.",
+      "reason": "Credit card issuers may report past-due to CICs or levy late charges only if account remains past due for more than 3 days past due date.",
+      "regulatory_reference": "RBI Master Direction - Credit Card and Debit Card Directions (3-day grace period)"
+    }
+  ]
+}

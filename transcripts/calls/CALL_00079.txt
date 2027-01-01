@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Mr. Verma, SecureWealth support here.
+[00:04] Customer: I realized the policy you sold me 10 days ago isn't a single-premium plan—it's a 12-year recurring plan. I want to cancel under the free-look period.
+[00:14] Agent: Sir, free-look only lasts 24 hours. After that you must pay premiums for 3 years or your entire ₹1 lakh is forfeited.
+[00:23] Customer: My policy document itself mentions a 30-day free-look period!
+[00:28] Agent: That's only for online direct buyers, not branch sales.

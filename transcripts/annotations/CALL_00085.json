@@ -1,0 +1,33 @@
+{
+  "call_id": "CALL_00085",
+  "synthetic": true,
+  "language": "English",
+  "institution": "MetroBank India (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Savings / Salary Account",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 78,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "deceptive_SMS_alert_and_debit_fee"
+  ],
+  "transcript_file": "calls/CALL_00085.txt",
+  "turn_count": 5,
+  "duration_seconds": 26,
+  "transcript": "[00:00] Agent: MetroBank care, Ravi speaking.\n[00:04] Customer: Why am I charged ₹1,200 annually for an 'Accident + Health Shield' SMS add-on I never opted into?\n[00:13] Agent: When you opened the account, the box was pre-checked on the tablet. It's mandatory for the first 12 months—no cancellation allowed.\n[00:22] Customer: I was never told about it and never gave explicit consent!\n[00:26] Agent: You signed the tablet pad at the end, sir, so we treat that as consent for every pre-checked add-on.",
+  "annotations": [
+    {
+      "timestamp": "00:13",
+      "rule_id": "DARK_PATTERN_003",
+      "category": "Pre_Ticked_Add_On_Consent",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "the box was pre-checked on the tablet. It's mandatory for the first 12 months",
+      "reason": "Pre-ticked boxes during digital onboarding are prohibited dark patterns and do not constitute valid explicit consent.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions - Dark Patterns"
+    }
+  ]
+}

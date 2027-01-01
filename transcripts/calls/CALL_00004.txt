@@ -1,0 +1,7 @@
+[00:00] Agent: Hi Rohit, this is Sneha from QuickRupee instant loans.
+[00:04] Customer: Hey, why is the app asking permission for my phone contacts and photo gallery?
+[00:10] Agent: That's mandatory for KYC verification, sir. If you deny contacts or call log access, our system rejects your ₹40,000 loan immediately.
+[00:20] Customer: But I already uploaded my Aadhaar and PAN. Why do you need my contacts?
+[00:26] Agent: It's standard digital policy so we can reach out to your references if needed. Just click Allow All and we will transfer the money from our QuickRupee wallet account.
+[00:37] Customer: Wait, from your wallet account, not directly from the NBFC?
+[00:42] Agent: Yes, first it comes to our QuickRupee pool account, then we settle it to you after deducting our ₹4,000 platform fee.

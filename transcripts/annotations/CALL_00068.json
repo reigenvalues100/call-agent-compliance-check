@@ -1,0 +1,33 @@
+{
+  "call_id": "CALL_00068",
+  "synthetic": true,
+  "language": "English",
+  "institution": "ApexGold NBFC (fictional)",
+  "institution_type": "NBFC",
+  "product": "Gold Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 25,
+  "recommended_action": "CHECK_APPRAISAL_AND_KFS",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "gold_loan"
+  ],
+  "transcript_file": "calls/CALL_00068.txt",
+  "turn_count": 4,
+  "duration_seconds": 18,
+  "transcript": "[00:00] Agent: Hello Mrs. Nair, calling from ApexGold about our branch gold-loan camp.\n[00:06] Customer: What interest rate do you give for ₹2 lakh?\n[00:10] Agent: Schemes range between 11.5% and 18% depending on tenure and monthly vs. bullet repayment.\n[00:18] Customer: Okay, I'll stop by the branch tomorrow to see the exact sheet.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "GOLD_EVAL_001",
+      "category": "Rate_Range_Disclosure",
+      "severity": "LOW",
+      "commonality": "common",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "Schemes range between 11.5% and 18% depending on tenure and monthly vs. bullet repayment.",
+      "reason": "Gives broad indicative range before physical appraisal; final KFS disclosures occur at branch visit.",
+      "regulatory_reference": "RBI Gold Loan / KFS Directions"
+    }
+  ]
+}

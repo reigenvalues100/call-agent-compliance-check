@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste Ravi ji, bike loan ke liye call kiya hai.
+[00:04] Customer: Interest rate kitna hai?
+[00:07] Agent: Sirf 7.99% flat hai—bank ke 11% reducing se bahut sasta padega!
+[00:13] Customer: 7.99% flat matlab effective interest zyada hota hai na?
+[00:18] Agent: Nahi sir, 7.99 hamesha 11 se chhota hota hai, simple maths hai!

@@ -1,0 +1,5 @@
+[00:00] Agent: ShopLater customer support, Rishi speaking.
+[00:04] Customer: Maine app pe ₹3,000 pay-later use kiya tha—ye mere CIBIL report mein 'personal loan' banke kaise aa gaya?
+[00:13] Agent: Sir, piche NBFC credit line hoti hai, jo loan ki tarah hi report hoti hai.
+[00:19] Customer: Sign-up pe likha tha 'wallet limit, no credit check'. Aur mujhe KFS bhi nahi mila.
+[00:25] Agent: Marketing banner pe alag likha rehta hai sir, chhote ₹3,000 checkout mein hum KFS nahi bhejte.

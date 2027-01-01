@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste sir, IndusCapital Home Loans se Manish.
+[00:05] Customer: Haan, mere ₹60 lakh home loan mein ₹1.8 lakh ka home protection insurance add dikh raha hai. Main bahar se sasta policy le sakta hoon?
+[00:15] Agent: Nahi sir, bahar ki policy hum accept nahi karte. Hamari sister company ka policy lena zaroori hai, warna disbursement hold kar denge.
+[00:25] Customer: Par ye optional hona chahiye na?
+[00:29] Agent: Sir home loan bada amount hai, hamari branch ka mandatory rule hai bina ₹1.8 lakh policy check issue nahi hota.

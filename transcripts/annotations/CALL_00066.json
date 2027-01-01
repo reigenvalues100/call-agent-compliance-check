@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00066",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "SuryaAuto Loans (fictional NBFC)",
+  "institution_type": "NBFC",
+  "product": "Auto / Two-Wheeler Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 74,
+  "recommended_action": "MANUAL_REVIEW",
+  "scenario_tags": [
+    "uncommon",
+    "flat_vs_reducing",
+    "hinglish"
+  ],
+  "transcript_file": "calls/CALL_00066.txt",
+  "turn_count": 5,
+  "duration_seconds": 18,
+  "transcript": "[00:00] Agent: Namaste Ravi ji, bike loan ke liye call kiya hai.\n[00:04] Customer: Interest rate kitna hai?\n[00:07] Agent: Sirf 7.99% flat hai—bank ke 11% reducing se bahut sasta padega!\n[00:13] Customer: 7.99% flat matlab effective interest zyada hota hai na?\n[00:18] Agent: Nahi sir, 7.99 hamesha 11 se chhota hota hai, simple maths hai!",
+  "annotations": [
+    {
+      "timestamp": "00:07",
+      "rule_id": "RATE_MISREP_001",
+      "category": "Flat_Vs_Reducing_Misrepresentation",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "7.99% flat hai—bank ke 11% reducing se bahut sasta padega!",
+      "reason": "7.99% flat rate (~14.5%+ reducing APR) is significantly more expensive than 11% reducing; explicitly misleads customer.",
+      "regulatory_reference": "RBI KFS APR Transparency Mandate"
+    }
+  ]
+}

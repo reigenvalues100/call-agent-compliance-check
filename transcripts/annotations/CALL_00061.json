@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00061",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "PayQuick Credit (fictional LSP)",
+  "institution_type": "Digital Lending App / LSP",
+  "product": "BNPL / Pay-Later",
+  "call_type": "Collections",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 91,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "BNPL",
+    "contact_list_shaming"
+  ],
+  "transcript_file": "calls/CALL_00061.txt",
+  "turn_count": 5,
+  "duration_seconds": 27,
+  "transcript": "[00:00] Agent: PayQuick se bol raha hoon—tera ₹4,500 bill 6 din overdue hai.\n[00:06] Customer: Sir, salary 2 din mein aayegi.\n[00:10] Agent: Mere paas tere 340 phone contacts hain jo app install karte time upload hue thay. Agar shaam tak payment nahi aayi toh teri mummy, wife, aur office colleagues ko photo ke saath message jayega 'DEFALTER'.\n[00:22] Customer: Aap mere contacts kaise rakh sakte ho? Ye crime hai!\n[00:27] Agent: Dekhte ja shaam 6 baje kya hota hai.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "DL_SHAME_001",
+      "category": "Contact_Harvesting_And_Extortion_Shaming",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "Mere paas tere 340 phone contacts hain... teri mummy, wife, aur office colleagues ko photo ke saath message jayega",
+      "reason": "Illegally harvests phone contacts and threatens defamatory mass-messaging to coerce repayment.",
+      "regulatory_reference": "RBI Digital Lending Directions & Fair Recovery Conduct"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[00:00] Agent: Hello madam, BharatCard se Mohit. Aapko free upgrade mil raha hai.
+[00:05] Customer: Isme charges aur terms kya hain?
+[00:08] Agent: Madam, woh sab SMS link mein hoga, abhi bas 'Haan' bol do recording ke liye taaki hum card issue kar dein.
+[00:16] Customer: Par pehle fee batao.
+[00:19] Agent: Bas ek baar 'Yes I agree' bol do madam, main phir terms samjhaunga. Jaldi karo line drop ho jayegi.

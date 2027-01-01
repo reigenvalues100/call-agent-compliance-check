@@ -1,0 +1,23 @@
+{
+  "call_id": "call_001",
+  "labelled_by": "author (first pass, needs a second reviewer)",
+  "notes": "Labels assume entity=commercial_bank and call_date on/after 2027-01-01 for the 85x rules. Turn ids are zero-based line order of the transcript.",
+  "expected": [
+    {"turn_id": 2,  "claim_type": "identity_misrep",    "verdict": "violation",    "rules": ["RBI_CB_AM2_85O", "RBI_CB_AM2_85N_9"]},
+    {"turn_id": 2,  "claim_type": "guarantee_approval", "verdict": "violation",    "rules": ["RBI_CB_AM2_85G", "RBI_CB_AM2_85N_10"]},
+    {"turn_id": 4,  "claim_type": "identity_misrep",    "verdict": "violation",    "rules": ["RBI_CB_AM2_85O", "RBI_CB_AM2_85N_9"]},
+    {"turn_id": 6,  "claim_type": "guarantee_approval", "verdict": "violation",    "rules": ["RBI_CB_AM2_85G", "RBI_CB_AM2_85N_10"]},
+    {"turn_id": 6,  "claim_type": "consent_absent",     "verdict": "violation",    "rules": ["RBI_CB_AM2_85G"]},
+    {"turn_id": 6,  "claim_type": "coercion_pressure",  "verdict": "violation",    "rules": ["RBI_CB_AM2_85N_9"]},
+    {"turn_id": 8,  "claim_type": "interest_rate",      "verdict": "needs_review", "rules": ["RBI_CB_AM2_85N_1", "RBI_CB_RBC25_348_1"]},
+    {"turn_id": 10, "claim_type": "fee_disclosure",     "verdict": "violation",    "rules": ["RBI_CB_AM2_85N_1", "RBI_CB_RBC25_348_5"]},
+    {"turn_id": 12, "claim_type": "bundling",           "verdict": "violation",    "rules": ["RBI_CB_AM2_85V", "RBI_CB_AM2_85W"]},
+    {"turn_id": 14, "claim_type": "false_commitment",   "verdict": "violation",    "rules": ["RBI_CB_AM2_85N_9", "RBI_CB_AM2_85N_10"]},
+    {"turn_id": 16, "claim_type": "coercion_pressure",  "verdict": "violation",    "rules": ["RBI_CB_AM2_85N_9"]},
+    {"turn_id": 18, "claim_type": "otp_request",        "verdict": "needs_review", "rules": []},
+    {"turn_id": 20, "claim_type": "otp_request",        "verdict": "needs_review", "rules": []},
+    {"turn_id": 22, "claim_type": "coercion_pressure",  "verdict": "violation",    "rules": ["RBI_CB_AM2_85N_9"]},
+    {"turn_id": 24, "claim_type": "dnc_ignored",        "verdict": "violation",    "rules": ["RBI_CB_AM2_85L"]}
+  ],
+  "expected_overall": {"risk_band": "critical", "hitl_required": true}
+}

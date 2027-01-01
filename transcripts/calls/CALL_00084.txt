@@ -1,0 +1,4 @@
+[00:00] Agent: Namaste Sneha ji, TrustFin Forex desk se Kabir.
+[00:04] Customer: Agar main US dollar card pe Euro mein swipe karoon toh markup kitna lagega?
+[00:10] Agent: Madam, cross-currency conversion pe 3% markup plus GST lagta hai, aur foreign ATMs apna operator surcharge le sakte hain. Main full fee schedule aapke email par bhej raha hoon.
+[00:22] Customer: Okay, thank you for telling clearly!

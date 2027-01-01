@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Call Compliance Check</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">Call Compliance Check</div>
+  <nav id="nav">
+    <button data-view="check" class="on">Check a call</button>
+    <button data-view="regs">Regulations</button>
+    <button data-view="bench">Benchmarks</button>
+  </nav>
+  <div id="health" class="health" title="Checking services…"><i></i><span>Checking…</span></div>
+</header>
+
+<main>
+<!-- ============================ CHECK A CALL ============================ -->
+<section id="view-check" class="view on">
+  <h1>Check a sales call against RBI rules</h1>
+  <p class="lede">Add a call recording or a transcript. You get a verdict, a risk score and the exact moments that matter.</p>
+
+  <div class="card">
+    <div class="seg" id="source-seg" role="tablist">
+      <button data-source="audio" class="on">Audio</button>
+      <button data-source="transcript">Transcript</button>
+    </div>
+
+    <!-- audio input -->
+    <div id="in-audio">
+      <label class="drop" id="drop">
+        <input type="file" id="file" accept=".wav,.flac,.ogg,.mp3,.m4a,.mp4,.webm" hidden>
+        <strong id="drop-title">Drop an audio file here, or click to browse</strong>
+        <span id="drop-sub">WAV, MP3, M4A, FLAC, OGG · up to 24 MB · two speakers</span>
+      </label>
+      <div class="or">or try a sample</div>
+      <select id="sample-audio"><option value="">Choose a sample call…</option></select>
+    </div>
+
+    <!-- transcript input -->
+    <div id="in-text" hidden>
+      <textarea id="transcript" spellcheck="false"
+        placeholder="[00:00] Agent: Hello, I am calling from ABC Bank...&#10;[00:06] Customer: Yes, tell me."></textarea>
+      <div class="or">or try a sample</div>
+      <select id="sample-text"><option value="">Choose a sample transcript…</option></select>
+    </div>
+
+    <details class="options">
+      <summary>Options</summary>
+      <div class="opt-grid">
+        <label>Institution
+          <select id="entity"><option value="commercial_bank">Commercial bank</option><option value="nbfc">NBFC</option></select>
+        </label>
+        <label>Call date <input type="date" id="call-date" value="2027-01-15"></label>
+        <label>Audio language
+          <select id="language"><option value="en">English</option><option value="hi">Hindi</option><option value="auto">Auto-detect</option></select>
+        </label>
+        <label class="check"><input type="checkbox" id="use-llm" checked> Use Groq AI for analysis</label>
+      </div>
+    </details>
+
+    <div class="actions">
+      <button class="btn primary" id="run">Check compliance</button>
+      <span id="run-msg" class="muted"></span>
+    </div>
+  </div>
+
+  <ol id="steps" class="steps" hidden></ol>
+  <div id="error" class="alert bad" hidden></div>
+
+  <div id="result" hidden>
+    <div id="verdict" class="card verdict"></div>
+    <div id="review" class="card review" hidden></div>
+    <div class="cols">
+      <div class="card"><h2>Conversation</h2><div id="convo" class="convo"></div></div>
+      <div class="card"><h2>Findings <span id="finding-count" class="muted"></span></h2><div id="findings"></div></div>
+    </div>
+    <details class="card details"><summary>Technical details</summary><div id="details"></div></details>
+  </div>
+</section>
+
+<!-- ============================ REGULATIONS ============================ -->
+<section id="view-regs" class="view">
+  <h1>Regulations</h1>
+  <p class="lede">Search the RBI circulars the checker relies on.</p>
+  <div class="card">
+    <div class="searchbar">
+      <input id="q" placeholder="e.g. consent before sharing customer data, mis-selling of insurance, recovery agents calling hours" />
+      <button class="btn primary" id="q-search">Search</button>
+    </div>
+    <div class="inline">
+      <label class="check"><input type="radio" name="qmode" value="search" checked> Matching passages</label>
+      <label class="check"><input type="radio" name="qmode" value="answer"> Short answer with citations</label>
+    </div>
+  </div>
+  <div id="regs-out"></div>
+  <details class="card details"><summary>Rulebook used by the checker</summary><div id="rulebook" class="muted">Loading…</div></details>
+</section>
+
+<!-- ============================ BENCHMARKS ============================ -->
+<section id="view-bench" class="view">
+  <h1>Benchmarks</h1>
+  <p class="lede">How accurate each stage is on the sample dataset. Slow; for engineers and reviewers.</p>
+
+  <div class="card">
+    <h2>Speech accuracy</h2>
+    <p class="muted small">Transcription error (WER, CER) and speaker-labelling error (DER) against the reference transcripts and speaker timelines.</p>
+    <div class="inline">
+      <label>Audio <select id="b-variant"><option value="telephony">Telephony (phone-quality)</option><option value="clean">Clean 16 kHz</option></select></label>
+      <label>Speaker detection <select id="b-diar"><option value="ecapa">ECAPA + clustering</option><option value="agglomerative">MFCC + clustering</option></select></label>
+      <label>Calls <select id="b-limit"><option value="3">3 (quick)</option><option value="0">All English</option></select></label>
+      <button class="btn" id="b-speech">Run</button>
+    </div>
+    <div id="b-speech-out"></div>
+  </div>
+
+  <div class="card">
+    <h2>Compliance accuracy</h2>
+    <p class="muted small">Precision, recall and F1 against the labelled calls in <code>dataset_100.jsonl</code>. Use <b>dev</b> while tuning; <b>test</b> only for the final number.</p>
+    <div class="inline">
+      <label>Split <select id="b-split"><option value="dev">dev</option><option value="test">test (final)</option><option value="all">all</option></select></label>
+      <label>Engine <select id="b-llm"><option value="1">Groq AI</option><option value="0">Keyword rules only</option></select></label>
+      <button class="btn" id="b-comp">Run</button>
+    </div>
+    <div id="b-comp-out"></div>
+  </div>
+</section>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

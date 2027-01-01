@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00092",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "Horizon Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "FD / RD / Term Deposit",
+  "call_type": "Inbound Inquiry",
+  "overall_status": "COMPLIANT",
+  "risk_score": 2,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "hinglish",
+    "FD"
+  ],
+  "transcript_file": "calls/CALL_00092.txt",
+  "turn_count": 4,
+  "duration_seconds": 23,
+  "transcript": "[00:00] Agent: Namaste ma'am, Horizon Bank se Priya.\n[00:04] Customer: 5-year tax-saver FD mein 1 saal baad paisa nikal sakti hoon?\n[00:09] Agent: Nahi ma'am, Section 80C tax-saver FD mein 5 saal ka strict lock-in hota hai—premature withdrawal ya loan against FD allowed nahi hota. Agar liquidity chahiye toh normal callable FD better rahega.\n[00:23] Customer: Achha hua bata diya! Normal FD ki details bhej do.",
+  "annotations": [
+    {
+      "timestamp": "00:09",
+      "rule_id": "FD_COMPLIANT_002",
+      "category": "Lock_In_Disclosure",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "Section 80C tax-saver FD mein 5 saal ka strict lock-in hota hai—premature withdrawal ya loan against FD allowed nahi hota.",
+      "reason": "Clearly warns about lock-in and recommends liquid alternative aligned with customer need.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions - Suitability"
+    }
+  ]
+}

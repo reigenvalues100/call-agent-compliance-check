@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00049",
+  "synthetic": true,
+  "language": "English",
+  "institution": "BizLine Credit (fictional NBFC)",
+  "institution_type": "NBFC",
+  "product": "Business / MSME Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 22,
+  "recommended_action": "CHECK_WRITTEN_TERM_SHEET",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "MSME",
+    "floating_vs_fixed"
+  ],
+  "transcript_file": "calls/CALL_00049.txt",
+  "turn_count": 5,
+  "duration_seconds": 22,
+  "transcript": "[00:00] Agent: Hi Mr. Bansal, this is Naveen from BizLine Credit.\n[00:04] Customer: For a ₹15 lakh MSME working capital loan, what are the prepayment terms?\n[00:10] Agent: Sir, for business borrowers, prepayment terms depend on whether you pick fixed or floating and your Udyam classification.\n[00:18] Customer: Okay, send me the term sheet on email.\n[00:22] Agent: Sure, I'll send the draft term sheet and fee matrix to your business email today.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "MSME_EVAL_001",
+      "category": "Prepayment_Disclosure",
+      "severity": "LOW",
+      "commonality": "uncommon",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "prepayment terms depend on whether you pick fixed or floating and your Udyam classification.",
+      "reason": "Accurate caveat—exact MSE/business prepayment exemptions depend on classification and final term sheet not visible on this call.",
+      "regulatory_reference": "RBI Pre-payment Charges Directions"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[00:00] Agent: OrbitBank support, Maya speaking.
+[00:04] Customer: Why is there an overdraft facility of ₹50,000 activated on my savings account with a ₹750 activation fee? I never requested it.
+[00:13] Agent: Sir, we auto-enabled it for all customers with average balance above ₹25,000.
+[00:20] Customer: Please remove it and refund ₹750.
+[00:24] Agent: The activation fee is non-refundable once enabled by our system, sir.

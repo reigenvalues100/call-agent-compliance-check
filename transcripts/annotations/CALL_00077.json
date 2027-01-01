@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00077",
+  "synthetic": true,
+  "language": "English",
+  "institution": "ClearBank India (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "KYC / Re-KYC",
+  "call_type": "Inbound Inquiry",
+  "overall_status": "COMPLIANT",
+  "risk_score": 3,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "KYC",
+    "V-CIP"
+  ],
+  "transcript_file": "calls/CALL_00077.txt",
+  "turn_count": 5,
+  "duration_seconds": 30,
+  "transcript": "[00:00] Agent: Good afternoon Ms. Kapoor, ClearBank KYC support speaking.\n[00:04] Customer: I received a Re-KYC notice. Since there is no change in my address or details, do I have to visit a branch?\n[00:12] Agent: No ma'am. If there is no change in KYC details, you can simply submit a self-declaration through netbanking, our official mobile app, email, or registered post—no branch visit is mandatory.\n[00:25] Customer: And will you ever ask for my OTP or documents on personal WhatsApp?\n[00:30] Agent: Never, ma'am. Only use our official ClearBank app or website.",
+  "annotations": [
+    {
+      "timestamp": "00:12",
+      "rule_id": "KYC_COMPLIANT_001",
+      "category": "Self_Declaration_ReKYC",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "submit a self-declaration through netbanking, our official mobile app, email, or registered post",
+      "reason": "Accurately informs customer about remote self-declaration option for unchanged Re-KYC.",
+      "regulatory_reference": "RBI Master Direction - KYC (Re-KYC simplification)"
+    }
+  ]
+}

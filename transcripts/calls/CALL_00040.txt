@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Sunita didi, GraminSathi field officer Vijay speaking.
+[00:05] Customer: Bhaiya, mere paas paisa aa gaya hai, main apna ₹40,000 JLG loan poora band karna chahti hoon.
+[00:12] Agent: Didi, beech mein band karogi toh 4% prepayment penalty deni padegi—RBI ne sirf home loans pe maaf kiya hai.
+[00:21] Customer: Aur mujhe loan card bhi nahi diya tha pichhli meeting mein.
+[00:26] Agent: Loan card sabko nahi milta, bas mere group diary mein sign kar dena.

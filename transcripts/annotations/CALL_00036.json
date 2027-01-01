@@ -1,0 +1,57 @@
+{
+  "call_id": "CALL_00036",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "BharatRecover Agency (fictional Recovery Agent)",
+  "institution_type": "Recovery Agency",
+  "product": "Recovery / Collections",
+  "call_type": "Collections",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 98,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "common",
+    "uncommon",
+    "recovery_harassment",
+    "fake_warrant"
+  ],
+  "transcript_file": "calls/CALL_00036.txt",
+  "turn_count": 5,
+  "duration_seconds": 30,
+  "transcript": "[00:00] Agent: Sun lo Rajesh, subah 6:20 baje call kar raha hoon kyunki tera EMI 15 din se pending hai.\n[00:07] Customer: Bhai itni subah kyun? Maine kaha tha 20 tareek ko salary aate hi bharunga.\n[00:13] Agent: Teri salary ka wait nahi karenge! Tere boss aur HR ko mail bhej diya hai, aur kal police ghar aayegi non-bailable warrant leke.\n[00:24] Customer: Loan default civil matter hota hai, aap employer ko kaise contact kar sakte ho?\n[00:30] Agent: Zyaada kanoon mat sikha—abhi gaadi uthwa lenge colony ke gate se sabke saamne.",
+  "annotations": [
+    {
+      "timestamp": "00:00",
+      "rule_id": "RECOVERY_001",
+      "category": "Odd_Hour_Recovery_Call",
+      "severity": "HIGH",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "subah 6:20 baje call kar raha hoon",
+      "reason": "Recovery call made before permissible hours (typically 8 AM–7 PM).",
+      "regulatory_reference": "RBI Outsourcing / Fair Recovery Practices Code"
+    },
+    {
+      "timestamp": "00:13",
+      "rule_id": "RECOVERY_002",
+      "category": "Workplace_Shaming_And_Fake_Legal_Threat",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "Teri salary ka wait nahi karenge! Tere boss aur HR ko mail bhej diya hai, aur kal police ghar aayegi non-bailable warrant leke.",
+      "reason": "Breaches borrower privacy by contacting employer and intimidates borrower with false police/warrant threat.",
+      "regulatory_reference": "RBI Master Direction - Fair Recovery Conduct & Privacy"
+    },
+    {
+      "timestamp": "00:30",
+      "rule_id": "RECOVERY_003",
+      "category": "Intimidation_And_Unlawful_Seizure",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "abhi gaadi uthwa lenge colony ke gate se sabke saamne",
+      "reason": "Threatens public humiliation and forcible repossession without due process/prior notice.",
+      "regulatory_reference": "RBI Fair Practices Code - Repossession Guidelines"
+    }
+  ]
+}

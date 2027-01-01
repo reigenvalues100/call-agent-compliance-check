@@ -1,0 +1,5 @@
+[00:00] Agent: CashBridge helpdesk, Vivek speaking.
+[00:03] Customer: Who is the actual NBFC lender behind my loan? And please share your Grievance Redressal Officer's email.
+[00:11] Agent: Sir, our lender partner is confidential. You only talk to CashBridge.
+[00:16] Customer: I need to file a formal complaint. Can I escalate to the RBI Ombudsman if it's unresolved in 30 days?
+[00:23] Agent: No sir, RBI Ombudsman doesn't take app complaints. You must wait 6 months and pay ₹500 ticket fee to reopen your complaint.

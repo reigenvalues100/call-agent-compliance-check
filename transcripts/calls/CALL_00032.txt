@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste Amit ji, VikasFin NBFC se Rakesh.
+[00:04] Customer: Haan, aapne personal loan ka WhatsApp message bheja tha.
+[00:09] Agent: Ji sir, interest rate lagbhag 13% hai aur loan tenure 36 mahine tak mil sakta hai.
+[00:16] Customer: Insurance optional hai na?
+[00:19] Agent: Sir, main WhatsApp pe details aur brochure bhej raha hoon, wahan sab options clearly likhe hain. Abhi main branch call ke liye connect kar raha hoon.

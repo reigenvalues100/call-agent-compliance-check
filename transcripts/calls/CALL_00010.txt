@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste madam, ApnaGhar Retention Team se Sumit.
+[00:05] Customer: Mera individual floating-rate home loan hai. Main balance transfer karna chahti hoon, foreclosure charges kitne lagenge?
+[00:14] Agent: Madam, balance transfer karne par 3% foreclosure penalty lagegi—matlab ₹1.2 lakh extra dene padenge.
+[00:23] Customer: Lekin floating rate individual home loan par penalty zero hoti hai na?
+[00:28] Agent: Agar aap khud ke paison se band karo tab shayad waiver mile, par doosre bank mein transfer karne par 3% charge fix hai.

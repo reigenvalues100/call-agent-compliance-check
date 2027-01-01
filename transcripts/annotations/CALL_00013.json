@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00013",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "KisanMitra Lending (fictional LSP)",
+  "institution_type": "Digital Lending App / LSP",
+  "product": "Digital Lending App Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 86,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "dark_patterns",
+    "basket_sneaking"
+  ],
+  "transcript_file": "calls/CALL_00013.txt",
+  "turn_count": 5,
+  "duration_seconds": 25,
+  "transcript": "[00:00] Agent: Hello Suresh ji, app par aapne loan start kiya hai na?\n[00:05] Customer: Haan par checkout par ₹1,999 credit score booster aur ₹2,499 health plan already ticked hain.\n[00:13] Agent: Sir, unhe mat chhedo, untick karoge toh error aayega aur loan reject ho sakta hai. Checkout button bada wala dabao.\n[00:22] Customer: Mujhe dono nahi chahiye.\n[00:25] Agent: Chhota grey skip link last page par chhupa hai, par sir sab log rakh lete hain—smart customers reject nahi karte.",
+  "annotations": [
+    {
+      "timestamp": "00:13",
+      "rule_id": "DARK_PATTERN_001",
+      "category": "Dark_Patterns_Basket_Sneaking",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "already ticked hain... untick karoge toh error aayega aur loan reject ho sakta hai",
+      "reason": "Pre-ticked add-ons (basket sneaking) and discouraging opt-out constitute prohibited dark patterns.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions - Dark Patterns Prohibition"
+    },
+    {
+      "timestamp": "00:25",
+      "rule_id": "DARK_PATTERN_002",
+      "category": "Confirm_Shaming_And_Hidden_Opt_Out",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "Chhota grey skip link last page par chhupa hai, par sir sab log rakh lete hain—smart customers reject nahi karte.",
+      "reason": "Obscured opt-out path combined with confirm-shaming undermines informed customer consent.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions - Dark Patterns Prohibition"
+    }
+  ]
+}

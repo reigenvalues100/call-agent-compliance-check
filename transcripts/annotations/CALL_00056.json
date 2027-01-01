@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00056",
+  "synthetic": true,
+  "language": "English",
+  "institution": "PrimeGold FinCorp (fictional)",
+  "institution_type": "NBFC",
+  "product": "Gold Loan",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 81,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "gold_loan",
+    "delayed_release"
+  ],
+  "transcript_file": "calls/CALL_00056.txt",
+  "turn_count": 5,
+  "duration_seconds": 25,
+  "transcript": "[00:00] Agent: PrimeGold desk, Harish speaking.\n[00:04] Customer: I paid off my entire gold loan 38 days ago. Why isn't my necklace returned yet?\n[00:11] Agent: Sir, we moved your packet to our regional vault during renovation. It will take another 3 weeks.\n[00:19] Customer: What about the ₹5,000 per day compensation for delay beyond 30 days?\n[00:25] Agent: That rule is only for house title deeds, sir, not for gold jewelry.",
+  "annotations": [
+    {
+      "timestamp": "00:25",
+      "rule_id": "DOC_RELEASE_003",
+      "category": "Gold_Collateral_Release_Delay",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "That rule is only for house title deeds, sir, not for gold jewelry.",
+      "reason": "RBI's 30-day release mandate and ₹5,000/day penalty cover BOTH movable and immovable property documents/collateral charges.",
+      "regulatory_reference": "RBI Responsible Lending Conduct - Release of Movable/Immovable Documents (2023)"
+    }
+  ]
+}

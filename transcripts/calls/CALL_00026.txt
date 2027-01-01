@@ -1,0 +1,5 @@
+[00:00] Agent: PrimeBank Cards, Tara speaking.
+[00:04] Customer: I submitted a card closure request 12 days ago and there are zero dues. Why is it still active?
+[00:12] Agent: Sir, closures normally take 45 business days. And no, we don't pay any penalty for delayed closure.
+[00:20] Customer: Isn't it 7 working days with ₹500 per day compensation after that?
+[00:26] Agent: That's only if you escalate through our branch manager with a physical letter. Call requests don't count.

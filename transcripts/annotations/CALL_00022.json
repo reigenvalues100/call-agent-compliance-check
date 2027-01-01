@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00022",
+  "synthetic": true,
+  "language": "English",
+  "institution": "Apex Lending (fictional NBFC)",
+  "institution_type": "NBFC",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 77,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "TC10",
+    "common",
+    "privacy_violation"
+  ],
+  "transcript_file": "calls/CALL_00022.txt",
+  "turn_count": 5,
+  "duration_seconds": 23,
+  "transcript": "[00:00] Agent: Hello, am I speaking with Mr. Sandeep Joshi?\n[00:04] Customer: No, I am his brother-in-law. Sandeep left his phone here.\n[00:09] Agent: Oh okay, can you tell him his ₹6 lakh personal loan EMI of ₹18,400 bounced last week, and his CIBIL dropped to 612?\n[00:19] Customer: Wait, I didn't know he had a loan!\n[00:23] Agent: Yes, he also has an overdue credit card of ₹45,000. Please remind him to pay before Friday.",
+  "annotations": [
+    {
+      "timestamp": "00:09",
+      "rule_id": "PRIVACY_001",
+      "category": "Third_Party_Privacy_Breach",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "his ₹6 lakh personal loan EMI of ₹18,400 bounced last week, and his CIBIL dropped to 612",
+      "reason": "Discloses confidential borrower financial details, default status, and credit score to an unauthorized relative.",
+      "regulatory_reference": "RBI Fair Practices Code / Confidentiality & Privacy Guidelines"
+    },
+    {
+      "timestamp": "00:23",
+      "rule_id": "PRIVACY_002",
+      "category": "Third_Party_Privacy_Breach",
+      "severity": "CRITICAL",
+      "commonality": "common",
+      "verdict": "VIOLATION",
+      "evidence": "he also has an overdue credit card of ₹45,000",
+      "reason": "Further discloses separate overdue account balance to a third party.",
+      "regulatory_reference": "RBI Confidentiality & Fair Recovery Directions"
+    }
+  ]
+}

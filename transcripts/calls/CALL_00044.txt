@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Mr. Agarwal, this is Rohit calling about the Government Mudra-Udyam scheme.
+[00:06] Customer: Is this a government loan with subsidy?
+[00:10] Agent: Yes sir! 35% of your ₹10 lakh business loan is waived off automatically as free government subsidy—you only pay ₹6.5 lakh back.
+[00:20] Customer: Oh, great! How do I lock it?
+[00:24] Agent: Actually it's our own UdyamBoost NBFC commercial loan at 22% interest, and the subsidy gets confirmed only after you pay ₹15,000 upfront registration fee to my personal UPI.

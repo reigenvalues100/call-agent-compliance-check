@@ -1,0 +1,5 @@
+[00:00] Agent: PrimeBank servicing, Kavita speaking.
+[00:04] Customer: My ₹800 late payment charge got added into my loan principal, and now you're charging interest on that ₹800 too.
+[00:13] Agent: Yes sir, penal interest automatically capitalizes into your principal balance and compounds every month until cleared.
+[00:21] Customer: Didn't RBI stop compounding penal charges?
+[00:26] Agent: We haven't changed our legacy system yet, sir. You have to pay the compounded amount.

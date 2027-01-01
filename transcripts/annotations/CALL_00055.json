@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00055",
+  "synthetic": true,
+  "language": "English",
+  "institution": "TrustWheels Finance (fictional NBFC)",
+  "institution_type": "NBFC",
+  "product": "Auto / Two-Wheeler Loan",
+  "call_type": "Inbound Complaint",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 30,
+  "recommended_action": "AUDIT_DEALER_INVOICE_AND_SANCTION",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "auto_loan",
+    "dealer_vs_lender"
+  ],
+  "transcript_file": "calls/CALL_00055.txt",
+  "turn_count": 4,
+  "duration_seconds": 22,
+  "transcript": "[00:00] Agent: TrustWheels support, Neha speaking.\n[00:04] Customer: The showroom salesman told me paint-protection coating was compulsory for my car loan.\n[00:11] Agent: Sir, our NBFC does not mandate paint-protection coating. That may have been a showroom offer—could you email your invoice and WhatsApp chat so we can investigate?\n[00:22] Customer: Okay, I'll forward the invoice tonight.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "DEALER_CHECK_001",
+      "category": "Third_Party_Bundling_Investigation",
+      "severity": "LOW",
+      "commonality": "common",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "our NBFC does not mandate paint-protection coating... email your invoice and WhatsApp chat so we can investigate",
+      "reason": "Support agent responds compliantly, but alleged violation occurred offline at showroom; insufficient evidence on this call alone.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions"
+    }
+  ]
+}

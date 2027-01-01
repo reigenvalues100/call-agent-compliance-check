@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Kamala ji, aaj center meeting mein aap nahi aayi, ₹1,450 installment pending hai.
+[00:07] Customer: Sir, mere bete ko fever tha, main Friday tak bhar doongi.
+[00:12] Agent: Friday tak ruke toh main baaki 8 group women ke ghar pe postar chipka doonga aur aapka naam mandir ke loudspeaker par bolunga.
+[00:22] Customer: Aisa mat kijiye sir, bahut beizzti hogi!
+[00:26] Agent: Toh aaj sham 5 baje tak cash collect karwane kisi ko bhej raha hoon, interest double karke.

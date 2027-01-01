@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste sir, MetroEdu se Kunal.
+[00:04] Customer: Mere bete ke ₹12 lakh education loan mein ₹45,000 term insurance kyun joda hai?
+[00:11] Agent: Sir, student bahar ja raha hai—ye hamara insurance mandatory hai, warna sanction letter reject ho jayega.
+[00:20] Customer: Par humare paas pehle se uska health aur life cover hai!
+[00:25] Agent: Nahi chalta sir, hamare tie-up insurer se naya cover lena compulsory hai.

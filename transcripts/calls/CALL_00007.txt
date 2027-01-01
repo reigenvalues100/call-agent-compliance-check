@@ -1,0 +1,5 @@
+[00:00] Agent: UnityBank Cards helpline, Nitin speaking.
+[00:04] Customer: Bhai, mera due date 10 tareek tha, maine 12 tareek ko full payment kar diya. Phir bhi ₹1,200 late fee aur CIBIL report kar diya?
+[00:14] Agent: Sir, payment 2 din late tha. System 11 tareek subah hi late fee laga deta hai aur credit bureau ko report bhej deta hai.
+[00:23] Customer: 3 din ka grace period nahi milta kya?
+[00:27] Agent: Nahi sir, due date cross hote hi penalty aur past-due reporting compulsory hai.

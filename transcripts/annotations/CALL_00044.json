@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00044",
+  "synthetic": true,
+  "language": "English",
+  "institution": "UdyamBoost NBFC (fictional)",
+  "institution_type": "NBFC",
+  "product": "Business / MSME Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 84,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "MSME",
+    "government_subsidy_misrep"
+  ],
+  "transcript_file": "calls/CALL_00044.txt",
+  "turn_count": 5,
+  "duration_seconds": 24,
+  "transcript": "[00:00] Agent: Hello Mr. Agarwal, this is Rohit calling about the Government Mudra-Udyam scheme.\n[00:06] Customer: Is this a government loan with subsidy?\n[00:10] Agent: Yes sir! 35% of your ₹10 lakh business loan is waived off automatically as free government subsidy—you only pay ₹6.5 lakh back.\n[00:20] Customer: Oh, great! How do I lock it?\n[00:24] Agent: Actually it's our own UdyamBoost NBFC commercial loan at 22% interest, and the subsidy gets confirmed only after you pay ₹15,000 upfront registration fee to my personal UPI.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "MSME_SUBSIDY_001",
+      "category": "False_Govt_Subsidy_Claim",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "35% of your ₹10 lakh business loan is waived off automatically as free government subsidy",
+      "reason": "Misrepresents a high-interest private NBFC loan as a government-subsidized scheme.",
+      "regulatory_reference": "RBI NBFC Responsible Business Conduct / Mis-selling Directions"
+    },
+    {
+      "timestamp": "00:24",
+      "rule_id": "PERSONAL_UPI_001",
+      "category": "Personal_UPI_Fee_Solicitation",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "pay ₹15,000 upfront registration fee to my personal UPI.",
+      "reason": "Directs borrower to transfer upfront fee to an agent's personal UPI ID—severe fraud and conduct violation.",
+      "regulatory_reference": "RBI Outsourcing / Fraud Prevention Controls"
+    }
+  ]
+}

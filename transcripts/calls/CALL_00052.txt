@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Mr. Subramanian, this is Kavitha from BrightFuture Education Loans.
+[00:05] Customer: Does interest accrue during the study moratorium?
+[00:10] Agent: Yes sir, simple interest accrues during the course plus the 1-year grace period. We do not compound it during moratorium. Servicing it voluntarily during study also qualifies for a 1% interest concession.
+[00:23] Customer: Please share the full KFS and collateral options.
+[00:27] Agent: Sent to your email! Take your time comparing offers before signing.

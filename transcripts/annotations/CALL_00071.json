@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00071",
+  "synthetic": true,
+  "language": "English",
+  "institution": "MetroTrust Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Insurance / ULIP Cross-Sell",
+  "call_type": "Post-Sale Verification",
+  "overall_status": "COMPLIANT",
+  "risk_score": 4,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "30_day_verification",
+    "free_look"
+  ],
+  "transcript_file": "calls/CALL_00071.txt",
+  "turn_count": 5,
+  "duration_seconds": 35,
+  "transcript": "[00:00] Agent: Hello Mrs. Rao, this is Sanjay from MetroTrust Bank's independent verification desk—not the sales team.\n[00:07] Customer: Yes, I bought a 10-year endowment plan at the branch 5 days ago.\n[00:13] Agent: We call within 30 days of every third-party sale to confirm: do you understand this is an insurance policy—not a bank FD—requiring annual premiums of ₹50,000 for 10 years, and that you have a 30-day free-look period to cancel for a full refund if you change your mind?\n[00:29] Customer: Yes, the relationship manager explained that clearly and gave me the illustration sheet.\n[00:35] Agent: Thank you for confirming. Here is our helpline if you ever need to exercise the free-look cancellation.",
+  "annotations": [
+    {
+      "timestamp": "00:13",
+      "rule_id": "POSTSALE_COMPLIANT_001",
+      "category": "Post_Sale_Verification_30_Day",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "call within 30 days of every third-party sale to confirm: do you understand this is an insurance policy—not a bank FD",
+      "reason": "Conducts independent 30-day verification confirming informed consent, product type, tenure, and free-look right.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions - Post-Sale Verification"
+    }
+  ]
+}

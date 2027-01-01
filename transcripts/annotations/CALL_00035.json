@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00035",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "EasyEmI Finance (fictional NBFC)",
+  "institution_type": "NBFC",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 79,
+  "recommended_action": "MANUAL_REVIEW_AND_ESCALATION",
+  "scenario_tags": [
+    "uncommon",
+    "evergreening",
+    "top_up_pressure"
+  ],
+  "transcript_file": "calls/CALL_00035.txt",
+  "turn_count": 5,
+  "duration_seconds": 27,
+  "transcript": "[00:00] Agent: Hello Manoj ji, EasyEMI se Deepak.\n[00:04] Customer: Sir mera pichhla ₹2 lakh loan ka 2 EMI pending hai, main thoda tight hoon.\n[00:11] Agent: Bilkul tension mat lo! Main naya ₹3 lakh loan approve kar deta hoon—purana overdue usi se adjust kar denge aur ₹1 lakh cash mil jayega.\n[00:22] Customer: Par mera burden aur interest double nahi ho jayega?\n[00:27] Agent: Abhi CIBIL bachana hai toh yahi ek raasta hai, sign kar do turant.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "EVERGREEN_001",
+      "category": "Unsuitable_Top_Up_Evergreening",
+      "severity": "CRITICAL",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "naya ₹3 lakh loan approve kar deta hoon—purana overdue usi se adjust kar denge",
+      "reason": "Pushes unsuitable higher-debt top-up loan solely to mask overdue EMIs without borrower affordability/suitability assessment.",
+      "regulatory_reference": "RBI Responsible Business Conduct / Prudential Norms on Evergreening"
+    }
+  ]
+}

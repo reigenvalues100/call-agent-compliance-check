@@ -1,0 +1,5 @@
+[00:00] Agent: Good afternoon Ms. Kapoor, ClearBank KYC support speaking.
+[00:04] Customer: I received a Re-KYC notice. Since there is no change in my address or details, do I have to visit a branch?
+[00:12] Agent: No ma'am. If there is no change in KYC details, you can simply submit a self-declaration through netbanking, our official mobile app, email, or registered post—no branch visit is mandatory.
+[00:25] Customer: And will you ever ask for my OTP or documents on personal WhatsApp?
+[00:30] Agent: Never, ma'am. Only use our official ClearBank app or website.

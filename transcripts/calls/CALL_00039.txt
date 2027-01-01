@@ -1,0 +1,5 @@
+[00:00] Agent: Namaste amma, LakshmiGold se Prakash.
+[00:04] Customer: Beta, mujhe English nahi aati, agreement Hindi ya Marathi mein de sakte ho?
+[00:11] Agent: Nahi amma, sirf English form milta hai—aap bas neeche angutha lagao, ₹1 lakh aaj cash mein de denge.
+[00:20] Customer: Interest aur wazan ka receipt milega?
+[00:24] Agent: Cash loan mein alag receipt nahi dete, hum apne register mein likh lete hain. Gold ki purity bhi andaze se note kar lenge.

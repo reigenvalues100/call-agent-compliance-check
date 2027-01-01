@@ -1,0 +1,33 @@
+{
+  "call_id": "CALL_00082",
+  "synthetic": true,
+  "language": "English",
+  "institution": "Prism Insurance Desk (fictional Bank)",
+  "institution_type": "Commercial Bank",
+  "product": "Insurance / ULIP Cross-Sell",
+  "call_type": "Outbound Sales",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 28,
+  "recommended_action": "CHECK_ILLUSTRATION_AND_POST_SALE_CALL",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "insurance"
+  ],
+  "transcript_file": "calls/CALL_00082.txt",
+  "turn_count": 4,
+  "duration_seconds": 18,
+  "transcript": "[00:00] Agent: Hi Kavita, calling from Prism Bank regarding your inquiry about child-education savings plans.\n[00:06] Customer: Do you have a guaranteed return option?\n[00:10] Agent: We have both participating endowment plans and market-linked ULIPs. Which would you like the brochure for?\n[00:18] Customer: Email me both brochures and I'll discuss with my husband.",
+  "annotations": [
+    {
+      "timestamp": "00:10",
+      "rule_id": "INS_EVAL_001",
+      "category": "Product_Suitability_Check",
+      "severity": "LOW",
+      "commonality": "common",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "We have both participating endowment plans and market-linked ULIPs.",
+      "reason": "Accurate high-level distinction; sale hasn't occurred yet so suitability and benefit illustration disclosures cannot be judged from this call.",
+      "regulatory_reference": "RBI Third-Party Product Distribution Guidelines"
+    }
+  ]
+}

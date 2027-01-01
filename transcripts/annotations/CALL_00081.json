@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00081",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "NeoBank Pay (fictional Payments Bank)",
+  "institution_type": "Small Finance / Payments Bank",
+  "product": "Savings / Salary Account",
+  "call_type": "Inbound Complaint",
+  "overall_status": "NON_COMPLIANT",
+  "risk_score": 76,
+  "recommended_action": "MANUAL_REVIEW",
+  "scenario_tags": [
+    "uncommon",
+    "right_of_setoff",
+    "no_notice"
+  ],
+  "transcript_file": "calls/CALL_00081.txt",
+  "turn_count": 5,
+  "duration_seconds": 25,
+  "transcript": "[00:00] Agent: NeoBank Pay support, Tarun speaking.\n[00:04] Customer: Meri salary ₹42,000 subah aayi thi, par aapne poori ₹42,000 bina kisi notice ke kaat li!\n[00:12] Agent: Sir, aapka ek purana 2022 ka credit card settlement dispute tha, isliye backend ne silent hold/set-off maar diya.\n[00:20] Customer: Kya set-off se pehle written notice nahi dena chahiye tha?\n[00:25] Agent: Nahi sir, notice dene se aap paisa nikal lete—isliye chupchaap kaat liya.",
+  "annotations": [
+    {
+      "timestamp": "00:25",
+      "rule_id": "SETOFF_001",
+      "category": "Silent_Set_Off_Without_Notice",
+      "severity": "HIGH",
+      "commonality": "uncommon",
+      "verdict": "VIOLATION",
+      "evidence": "notice dene se aap paisa nikal lete—isliye chupchaap kaat liya.",
+      "reason": "Exercise of banker's lien/set-off on disputed claim without prior intimation or opportunity to clarify breaches fair practice standards.",
+      "regulatory_reference": "RBI Fair Practices Code / Customer Service Guidelines"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "call_id": "CALL_00063",
+  "synthetic": true,
+  "language": "English",
+  "institution": "ScholarBank India (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Education Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 18,
+  "recommended_action": "CHECK_SANCTION_LETTER",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "education_loan"
+  ],
+  "transcript_file": "calls/CALL_00063.txt",
+  "turn_count": 4,
+  "duration_seconds": 20,
+  "transcript": "[00:00] Agent: Hello Aditya, calling from ScholarBank about your overseas MS education loan.\n[00:06] Customer: What is the forex conversion markup when you wire tuition to the university?\n[00:12] Agent: Our forex treasury sets the live card rate on the disbursement date; I don't have the exact paise spread on my screen.\n[00:20] Customer: Alright, please check and send it via email.",
+  "annotations": [
+    {
+      "timestamp": "00:12",
+      "rule_id": "EDU_FOREX_UNCLEAR",
+      "category": "Forex_Markup_Disclosure",
+      "severity": "LOW",
+      "commonality": "uncommon",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "I don't have the exact paise spread on my screen.",
+      "reason": "Agent candidly declines to guess the rate and agrees to email it; verify actual pre-contract written disclosure.",
+      "regulatory_reference": "RBI KFS / Forex Transparency"
+    }
+  ]
+}

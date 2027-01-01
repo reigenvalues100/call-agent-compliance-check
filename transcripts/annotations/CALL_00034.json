@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00034",
+  "synthetic": true,
+  "language": "English",
+  "institution": "EquiHome HFC (fictional)",
+  "institution_type": "Housing Finance Company",
+  "product": "Home Loan",
+  "call_type": "Inbound Complaint",
+  "overall_status": "COMPLIANT",
+  "risk_score": 5,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "home_loan",
+    "lost_document_policy"
+  ],
+  "transcript_file": "calls/CALL_00034.txt",
+  "turn_count": 5,
+  "duration_seconds": 27,
+  "transcript": "[00:00] Agent: EquiHome Grievance Desk, Priya speaking.\n[00:04] Customer: My home loan is closed, and you mentioned one annexure page was misplaced in transit.\n[00:11] Agent: We sincerely apologize, sir. Under RBI rules, EquiHome is assisting you at our full cost to obtain certified duplicate copies within 30 days.\n[00:22] Customer: What if it goes beyond 60 days total from loan closure?\n[00:27] Agent: Then ₹5,000 per day delay compensation automatically kicks in until delivery. Your tracking ID is EH-2026-441.",
+  "annotations": [
+    {
+      "timestamp": "00:11",
+      "rule_id": "HL_LOST_DOC_COMPLIANT",
+      "category": "Lost_Property_Document_Handling",
+      "severity": "NONE",
+      "commonality": "uncommon",
+      "verdict": "COMPLIANT",
+      "evidence": "EquiHome is assisting you at our full cost to obtain certified duplicate copies within 30 days.",
+      "reason": "Complies with RBI rules for lost/damaged original property documents and 60-day total window before ₹5,000/day penalty.",
+      "regulatory_reference": "RBI Responsible Lending Conduct (2023)"
+    }
+  ]
+}

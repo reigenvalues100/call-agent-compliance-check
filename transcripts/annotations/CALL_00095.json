@@ -1,0 +1,34 @@
+{
+  "call_id": "CALL_00095",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "BharatTrust NBFC (fictional)",
+  "institution_type": "NBFC",
+  "product": "Personal Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "risk_score": 32,
+  "recommended_action": "VERIFY_FEE_SCHEDULE_AND_KFS",
+  "scenario_tags": [
+    "insufficient_evidence",
+    "hinglish",
+    "partial_rate"
+  ],
+  "transcript_file": "calls/CALL_00095.txt",
+  "turn_count": 4,
+  "duration_seconds": 19,
+  "transcript": "[00:00] Agent: Namaste Vikas ji, BharatTrust NBFC se Aman.\n[00:04] Customer: Personal loan chahiye ₹3 lakh—rate kya chal raha hai?\n[00:09] Agent: Sir aapke CIBIL ke hisaab se 13% se 17% reducing rate mil sakta hai. Final offer aur saare charges KFS mein dikhenge login ke baad.\n[00:19] Customer: Chalo link bhej do, main dekh leta hoon.",
+  "annotations": [
+    {
+      "timestamp": "00:09",
+      "rule_id": "RATE_STAGE_001",
+      "category": "Indicative_Pre_Credit_Quote",
+      "severity": "LOW",
+      "commonality": "common",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "evidence": "13% se 17% reducing rate mil sakta hai. Final offer aur saare charges KFS mein dikhenge",
+      "reason": "Gives reducing-balance range pending bureau pull; cannot verify final KFS or APR delivery from call alone.",
+      "regulatory_reference": "RBI KFS Directions"
+    }
+  ]
+}

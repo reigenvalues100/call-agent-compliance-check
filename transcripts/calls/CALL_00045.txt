@@ -1,0 +1,5 @@
+[00:00] Agent: Hello Mrs. Menon, calling from EduRise regarding your daughter's ₹20 lakh MBA loan.
+[00:06] Customer: Will interest accumulate during the 2-year study moratorium?
+[00:12] Agent: No ma'am, moratorium means totally zero interest for 2 years—it's completely free until she starts earning.
+[00:20] Customer: Really? So after 2 years the loan balance is still ₹20 lakh?
+[00:25] Agent: Yes ma'am, don't worry about the fine print in the sanction letter about simple interest accrual.

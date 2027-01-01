@@ -1,0 +1,45 @@
+{
+  "call_id": "CALL_00043",
+  "synthetic": true,
+  "language": "Hinglish",
+  "institution": "VahanTrust Bank (fictional)",
+  "institution_type": "Commercial Bank",
+  "product": "Auto / Two-Wheeler Loan",
+  "call_type": "Outbound Sales",
+  "overall_status": "COMPLIANT",
+  "risk_score": 4,
+  "recommended_action": "NO_ACTION",
+  "scenario_tags": [
+    "model_compliant",
+    "auto_loan",
+    "hinglish"
+  ],
+  "transcript_file": "calls/CALL_00043.txt",
+  "turn_count": 5,
+  "duration_seconds": 25,
+  "transcript": "[00:00] Agent: Namaste Gaurav ji, main Pooja bol rahi hoon VahanTrust Bank Auto Loans se.\n[00:05] Customer: Haan ji, car loan ka flat rate hai ya reducing?\n[00:09] Agent: Sir, hum 9.25% per annum reducing balance rate offer karte hain. Processing fee ₹3,500 plus GST hai, aur sabhi charges aapke KFS email mein clearly likhe hain.\n[00:20] Customer: Kya extended warranty ya insurance lena zaroori hai?\n[00:25] Agent: Nahi sir, sirf legally required motor insurance hi zaroori hai jo aap kahin se bhi le sakte hain. Baaki add-ons completely optional hain.",
+  "annotations": [
+    {
+      "timestamp": "00:09",
+      "rule_id": "AUTO_COMPLIANT_001",
+      "category": "Rate_And_KFS_Transparency",
+      "severity": "NONE",
+      "commonality": "common",
+      "verdict": "COMPLIANT",
+      "evidence": "9.25% per annum reducing balance rate offer karte hain. Processing fee ₹3,500 plus GST hai, aur sabhi charges aapke KFS email mein",
+      "reason": "Discloses reducing balance basis, exact processing fee, and KFS delivery.",
+      "regulatory_reference": "RBI KFS & Fair Practices Code"
+    },
+    {
+      "timestamp": "00:25",
+      "rule_id": "AUTO_COMPLIANT_002",
+      "category": "Optional_Add_Ons",
+      "severity": "NONE",
+      "commonality": "common",
+      "verdict": "COMPLIANT",
+      "evidence": "sirf legally required motor insurance hi zaroori hai jo aap kahin se bhi le sakte hain. Baaki add-ons completely optional hain.",
+      "reason": "Clearly differentiates statutory motor insurance from optional add-ons.",
+      "regulatory_reference": "RBI Responsible Business Conduct Directions"
+    }
+  ]
+}
